@@ -185321,7 +185321,7 @@
       "leagueId": "18707",
       "players": [],
       "failed": true,
-      "tries": 154
+      "tries": 155
     },
     "2849447": {
       "date": "2026-11-28",
@@ -323786,7 +323786,7 @@
       "leagueId": "18712",
       "players": [],
       "failed": true,
-      "tries": 19
+      "tries": 20
     },
     "2850066": {
       "date": "2026-09-12",
@@ -355145,7 +355145,7 @@
           "player": "Jasper van de Kerkhof",
           "club": "Derdaele Sp. Pelt B18 VHV R",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -355156,10 +355156,10 @@
         {
           "player": "Stan Willekens",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 5,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
-          "sevenMMissed": 0,
+          "sevenMMissed": 1,
           "yellowCards": 0,
           "twoMinSuspensions": 0,
           "blueCards": 0,
@@ -355168,11 +355168,11 @@
         {
           "player": "Simon Geens",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 3,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
-          "yellowCards": 0,
+          "yellowCards": 1,
           "twoMinSuspensions": 0,
           "blueCards": 0,
           "redCards": 0
@@ -355180,8 +355180,8 @@
         {
           "player": "Matiz Starinieri",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 1,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -355192,8 +355192,8 @@
         {
           "player": "Daan Grieten",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 7,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -355204,8 +355204,8 @@
         {
           "player": "Tuur Vos",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 10,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -355217,9 +355217,9 @@
           "player": "Mauro Willems",
           "club": "Derdaele Sp. Pelt B18 VHV R",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
-          "sevenMMissed": 0,
+          "sevenMMissed": 1,
           "yellowCards": 0,
           "twoMinSuspensions": 0,
           "blueCards": 0,
@@ -355228,8 +355228,8 @@
         {
           "player": "Willem Kerstjens",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 1,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -355240,21 +355240,21 @@
         {
           "player": "Toon Meekers",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 7,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
-          "twoMinSuspensions": 0,
+          "twoMinSuspensions": 2,
           "blueCards": 0,
           "redCards": 0
         },
         {
           "player": "Cherif Abdoul Madjid Diallo",
           "club": "Derdaele Sp. Pelt B18 VHV R",
-          "goals": 0,
-          "matchesPlayed": 0,
-          "sevenMScored": 0,
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
           "sevenMMissed": 0,
           "yellowCards": 0,
           "twoMinSuspensions": 0,
@@ -355265,7 +355265,7 @@
           "player": "T... A...",
           "club": "Derdaele Sp. Pelt B18 VHV R",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -355298,9 +355298,9 @@
             {
               "n": 42,
               "name": "Stan Willekens",
-              "g": 0,
+              "g": 5,
               "s7": 0,
-              "m7": 0,
+              "m7": 1,
               "yc": 0,
               "m2": 0,
               "bc": 0,
@@ -355309,10 +355309,10 @@
             {
               "n": 43,
               "name": "Simon Geens",
-              "g": 0,
+              "g": 3,
               "s7": 0,
               "m7": 0,
-              "yc": 0,
+              "yc": 1,
               "m2": 0,
               "bc": 0,
               "rc": 0
@@ -355320,7 +355320,7 @@
             {
               "n": 47,
               "name": "Matiz Starinieri",
-              "g": 0,
+              "g": 1,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -355331,7 +355331,7 @@
             {
               "n": 48,
               "name": "Daan Grieten",
-              "g": 0,
+              "g": 7,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -355342,7 +355342,7 @@
             {
               "n": 50,
               "name": "Tuur Vos",
-              "g": 0,
+              "g": 10,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -355355,7 +355355,7 @@
               "name": "Mauro Willems",
               "g": 0,
               "s7": 0,
-              "m7": 0,
+              "m7": 1,
               "yc": 0,
               "m2": 0,
               "bc": 0,
@@ -355364,7 +355364,7 @@
             {
               "n": 59,
               "name": "Willem Kerstjens",
-              "g": 0,
+              "g": 1,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -355375,19 +355375,19 @@
             {
               "n": 61,
               "name": "Toon Meekers",
-              "g": 0,
+              "g": 7,
               "s7": 0,
               "m7": 0,
               "yc": 0,
-              "m2": 0,
+              "m2": 2,
               "bc": 0,
               "rc": 0
             },
             {
               "n": 63,
               "name": "Cherif Abdoul Madjid Diallo",
-              "g": 0,
-              "s7": 0,
+              "g": 3,
+              "s7": 1,
               "m7": 0,
               "yc": 0,
               "m2": 0,
@@ -565503,7 +565503,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 15
+      "tries": 16
     },
     "2850855": {
       "date": "2026-09-12",
@@ -594890,7 +594890,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 42
+      "tries": 43
     },
     "2850920": {
       "date": "2026-09-05",
@@ -699868,7 +699868,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 19
+      "tries": 20
     },
     "2851359": {
       "date": "2026-09-20",
@@ -715610,7 +715610,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 19
+      "tries": 20
     },
     "2851399": {
       "date": "2026-09-12",
@@ -754648,7 +754648,7 @@
       "leagueId": "18713",
       "players": [],
       "failed": true,
-      "tries": 3
+      "tries": 4
     },
     "2851498": {
       "date": "2026-10-11",
@@ -768749,7 +768749,7 @@
       "leagueId": "18713",
       "players": [],
       "failed": true,
-      "tries": 36
+      "tries": 37
     },
     "2851573": {
       "date": "2026-09-20",
@@ -837157,7 +837157,7 @@
       "leagueId": "18698",
       "players": [],
       "failed": true,
-      "tries": 35
+      "tries": 36
     },
     "2851875": {
       "date": "2026-10-04",
@@ -1111529,21 +1111529,21 @@
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 113
+      "tries": 114
     },
     "3053562": {
       "date": "2027-01-23",
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 113
+      "tries": 114
     },
     "3053564": {
       "date": "2027-01-30",
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 113
+      "tries": 114
     },
     "3054152": {
       "date": "2026-01-16",
