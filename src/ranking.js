@@ -6,8 +6,8 @@
 //   1. points
 //   2. wins
 //   3. head-to-head among the teams still tied on 1 and 2, but ONLY if every
-//      pair in that group has met (a single incidental result must not split
-//      teams that never got the chance to play each other):
+//      pair in that group has played ALL its scheduled games against each other
+//      (home and away): after one game of two, the result must not split them:
 //        head-to-head points, then head-to-head goal difference,
 //        then goals scored away in those head-to-head games
 //   4. overall goal difference

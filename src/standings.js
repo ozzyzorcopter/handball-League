@@ -52,12 +52,22 @@ export function calcStats(teams, fixtures, ranking) {
     if (isNaN(hg) || isNaN(ag)) return;
     const hi = idxById.get(teams[f.homeIdx]?.id), ai = idxById.get(teams[f.awayIdx]?.id);
     if (hi == null || ai == null) return;
-    met[hi * n + ai] = met[ai * n + hi] = 1;
     h2hGF[hi * n + ai] += hg; h2hGF[ai * n + hi] += ag; h2hAwayGF[ai * n + hi] += ag;
     if (hg > ag) h2hPts[hi * n + ai] += 2;
     else if (hg < ag) h2hPts[ai * n + hi] += 2;
     else { h2hPts[hi * n + ai]++; h2hPts[ai * n + hi]++; }
   });
+  // Head-to-head only counts for a pair once EVERY scheduled game between them has been played
+  // (home and away): after one game of two, the result says little about who is really better.
+  const scheduled = new Int32Array(n * n), done = new Int32Array(n * n);
+  fixtures.forEach(f => {
+    const hi = idxById.get(teams[f.homeIdx]?.id), ai = idxById.get(teams[f.awayIdx]?.id);
+    if (hi == null || ai == null) return;
+    const isDone = f.played && f.homeScore != null && f.awayScore != null && !isNaN(+f.homeScore) && !isNaN(+f.awayScore);
+    scheduled[hi * n + ai]++; scheduled[ai * n + hi]++;
+    if (isDone) { done[hi * n + ai]++; done[ai * n + hi]++; }
+  });
+  for (let k = 0; k < n * n; k++) met[k] = scheduled[k] > 0 && done[k] === scheduled[k] ? 1 : 0;
   const order = rankIndices(n, {
     pts: rows.map(r => r.totalPts), wins: rows.map(r => r.W), gf: rows.map(r => r.GF), ga: rows.map(r => r.GA),
     h2hPts, h2hGF, h2hAwayGF, met,

@@ -70,3 +70,16 @@ test("three teams level: the one split off first, the other two ranked by their 
   const order = rankIndices(n, d, (a, b) => (a === 0 ? -1 : b === 0 ? 1 : 0)); // fallback would favour Thor
   assert.deepEqual(order, [2, 1, 0]);
 });
+
+test("table: head-to-head only counts once every game between the two teams has been played", async () => {
+  const { calcStats } = await import("../src/standings.js");
+  const teams = ["A", "B", "C", "D"].map((name, i) => ({ id: "t" + i, name, points: 0 }));
+  const g = (h, a, hs, as) => ({ homeIdx: h, awayIdx: a, played: hs != null, homeScore: hs, awayScore: as });
+  const base = [g(0, 1, 25, 20), g(2, 0, 30, 20), g(1, 3, 30, 20), g(2, 3, 30, 20)];
+  // A beat B once, the return game is still to play: no head-to-head, goal difference puts B first
+  const one = calcStats(teams, [...base, g(1, 0, null, null)]).map(r => r.name);
+  assert.ok(one.indexOf("B") < one.indexOf("A"));
+  // both games played (the return was a draw): A has the better head-to-head, so A is first
+  const both = calcStats(teams, [...base, g(1, 0, 20, 20)]).map(r => r.name);
+  assert.ok(both.indexOf("A") < both.indexOf("B"));
+});
