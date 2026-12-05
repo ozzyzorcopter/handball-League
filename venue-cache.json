@@ -2360,9 +2360,10 @@
     },
     "uilenspiegel u16 vhv q": {
       "name": "Uilenspiegel U16 VHV Q",
-      "address": null,
-      "lat": null,
-      "lon": null
+      "address": "7-9 Koningin Elisabethstraat, 2610, Antwerpen",
+      "lat": 51.1707469,
+      "lon": 4.3913332,
+      "source": "clubee"
     },
     "h. bilzen g16 vhv r 2": {
       "name": "H. Bilzen G16 VHV R 2",
@@ -3549,9 +3550,10 @@
     },
     "eeklo 1": {
       "name": "Eeklo 1",
-      "address": null,
-      "lat": null,
-      "lon": null
+      "address": "B.L. Pussemierstraat 157, 9900, Eeklo",
+      "lat": 51.1846757,
+      "lon": 3.5789773,
+      "source": "clubee"
     },
     "heist o/d berg 2": {
       "name": "Heist o/d Berg 2",
@@ -4959,6 +4961,11 @@
     "evergem d1 w vhv|gbsk d1 w vhv": 64.7591,
     "hhv meeuwen d m vhv lim 2|sezoens achilles bocholt d m vhv lim": 12.543899999999999,
     "eynatten-raeren promo lg 2|villers-amay promo lg": 71.6556,
-    "sprimont promo lg|visé bm promo lg": 37.1202
+    "sprimont promo lg|visé bm promo lg": 37.1202,
+    "eynatten-raeren g16 lfh|fémina visé g16 lfh": 43.9313,
+    "eynatten-raeren b18 lfh|united brussels b18 lfh": 133.2441,
+    "malmedy u16 lg|union beynoise u16 lg": 0,
+    "sezoens achilles bocholt u16 vhv q|uilenspiegel u16 vhv q": 94.4542,
+    "schoten d1 m vhv|uilenspiegel d1 m vhv 1": 16.0325
   }
 }

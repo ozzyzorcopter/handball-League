@@ -188907,7 +188907,7 @@
       "leagueId": "18707",
       "players": [],
       "failed": true,
-      "tries": 183
+      "tries": 184
     },
     "2849447": {
       "date": "2026-11-28",
@@ -201448,6 +201448,713 @@
             {
               "name": "Luca Van Damme",
               "role": "Assistant Coach"
+            }
+          ],
+          "captain": ""
+        }
+      ]
+    },
+    "2849489": {
+      "date": "2026-12-03",
+      "leagueId": "18707",
+      "players": [
+        {
+          "player": "Laurens Verborgt",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Cas Jagers",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Simon Bammens",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Kilian Nederhand",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Qamar Trari",
+          "club": "Schoten D1 M VHV",
+          "goals": 7,
+          "matchesPlayed": 1,
+          "sevenMScored": 2,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Badr Al Din Trari",
+          "club": "Schoten D1 M VHV",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sean Mertens",
+          "club": "Schoten D1 M VHV",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 1,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jannes Van den Audenaerde",
+          "club": "Schoten D1 M VHV",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Thibaut Meerbergen",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Yoni Van Linden",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Dirk Claessens",
+          "club": "Schoten D1 M VHV",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Quinten Jans",
+          "club": "Schoten D1 M VHV",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jens Boden",
+          "club": "Schoten D1 M VHV",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Niels De Jaeger",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Warre Goossens",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Vadim Van Landeghem",
+          "club": "Schoten D1 M VHV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Cas Van Borm",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Eliot Baert",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Elliot Doms",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 1,
+          "yellowCards": 0,
+          "twoMinSuspensions": 2,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ilias Kiebooms",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nils Meyvis",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Tibe Van Osselaer",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Tybe Bortolin",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Stijn Van de Vliet",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 1,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Thibault Bortolin",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Cedric Grosjean",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Louis Massinon",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Liam Luyten",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Luis Manuel Teixeira Matos Da Costa",
+          "club": "Uilenspiegel D1 M VHV 1",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Schoten D1 M VHV",
+          "players": [
+            {
+              "n": 4,
+              "name": "Laurens Verborgt",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Cas Jagers",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Simon Bammens",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Kilian Nederhand",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Qamar Trari",
+              "g": 7,
+              "s7": 2,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Badr Al Din Trari",
+              "g": 4,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Sean Mertens",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 1,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Jannes Van den Audenaerde",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Thibaut Meerbergen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "Yoni Van Linden",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Dirk Claessens",
+              "g": 6,
+              "s7": 1,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 23,
+              "name": "Quinten Jans",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 29,
+              "name": "Jens Boden",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 31,
+              "name": "Niels De Jaeger",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 36,
+              "name": "Warre Goossens",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 44,
+              "name": "Vadim Van Landeghem",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Sven Peeters",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Roel Van Beeck",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": "Jens Boden"
+        },
+        {
+          "club": "Uilenspiegel D1 M VHV 1",
+          "players": [
+            {
+              "n": 1,
+              "name": "Cas Van Borm",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Eliot Baert",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Elliot Doms",
+              "g": 1,
+              "s7": 0,
+              "m7": 1,
+              "yc": 0,
+              "m2": 2,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Ilias Kiebooms",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Nils Meyvis",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 17,
+              "name": "Tibe Van Osselaer",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 23,
+              "name": "Tybe Bortolin",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 24,
+              "name": "Stijn Van de Vliet",
+              "g": 1,
+              "s7": 0,
+              "m7": 1,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 28,
+              "name": "Thibault Bortolin",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 29,
+              "name": "Cedric Grosjean",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 71,
+              "name": "Louis Massinon",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 77,
+              "name": "Liam Luyten",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 85,
+              "name": "Luis Manuel Teixeira Matos Da Costa",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Wouter Van Put",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Lucien Vercauteren",
+              "role": "Head Coach"
             }
           ],
           "captain": ""
@@ -328333,7 +329040,7 @@
       "leagueId": "18712",
       "players": [],
       "failed": true,
-      "tries": 48
+      "tries": 49
     },
     "2850066": {
       "date": "2026-09-12",
@@ -571894,7 +572601,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 44
+      "tries": 45
     },
     "2850855": {
       "date": "2026-09-12",
@@ -601281,7 +601988,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 71
+      "tries": 72
     },
     "2850920": {
       "date": "2026-09-05",
@@ -706259,7 +706966,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 48
+      "tries": 49
     },
     "2851359": {
       "date": "2026-09-20",
@@ -716461,6 +717168,13 @@
         }
       ]
     },
+    "2851378": {
+      "date": "2026-11-29",
+      "leagueId": "18716",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
     "2851379": {
       "date": "2026-09-12",
       "leagueId": "18716",
@@ -718684,6 +719398,606 @@
             }
           ],
           "captain": "Lien Van De Walle"
+        }
+      ]
+    },
+    "2851383": {
+      "date": "2026-12-04",
+      "leagueId": "18716",
+      "players": [
+        {
+          "player": "Meyssa Karkachi",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lore Goeman",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Fien Keymolen",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Britt Van Hout",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Juline Geerinck",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emma Dierickx",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 8,
+          "matchesPlayed": 1,
+          "sevenMScored": 2,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Caro De Witte",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Flo Boelaert",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ava Brys Mettepenningen",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Yana De Landsheer",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nora Van Hoorick",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Loucka Van Den Abbeele",
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Marie Heuvink",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nore Nuyttens",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nel Deruyck",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Kaat Declerck",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Hanne Lambrecht",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Laura Staelens",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 2,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Elena Reynaert",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nel Vanhaverbeke",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Laure Deprez",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Aube Buyse",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jutta Declerck",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Asa Bouckaert",
+          "club": "Besox Izegem D W VHV OWV",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "DHC Waasmunster D W VHV OWV-B",
+          "players": [
+            {
+              "n": 1,
+              "name": "Meyssa Karkachi",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 2,
+              "name": "Lore Goeman",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Fien Keymolen",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Britt Van Hout",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Juline Geerinck",
+              "g": 2,
+              "s7": 1,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Emma Dierickx",
+              "g": 8,
+              "s7": 2,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Caro De Witte",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Flo Boelaert",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 23,
+              "name": "Ava Brys Mettepenningen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 24,
+              "name": "Yana De Landsheer",
+              "g": 6,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 75,
+              "name": "Nora Van Hoorick",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 76,
+              "name": "Loucka Van Den Abbeele",
+              "g": 4,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Thijs De Both",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Lisa Dierickx",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Lise Van Nuffel",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Marie De Keyser",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": "Flo Boelaert"
+        },
+        {
+          "club": "Besox Izegem D W VHV OWV",
+          "players": [
+            {
+              "n": 1,
+              "name": "Marie Heuvink",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 2,
+              "name": "Nore Nuyttens",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 6,
+              "name": "Nel Deruyck",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Kaat Declerck",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Hanne Lambrecht",
+              "g": 4,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Laura Staelens",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 2,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Elena Reynaert",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 23,
+              "name": "Nel Vanhaverbeke",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 25,
+              "name": "Laure Deprez",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 27,
+              "name": "Aube Buyse",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 33,
+              "name": "Jutta Declerck",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 34,
+              "name": "Asa Bouckaert",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Yves Deprez",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Quentin Delroeux",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
         }
       ]
     },
@@ -742841,6 +744155,13 @@
           "captain": "E... S..."
         }
       ]
+    },
+    "2851443": {
+      "date": "2026-11-29",
+      "leagueId": "18729",
+      "players": [],
+      "failed": true,
+      "tries": 1
     },
     "2851444": {
       "date": "2026-09-20",
@@ -869990,6 +871311,502 @@
         }
       ]
     },
+    "2851995": {
+      "date": "2026-12-05",
+      "leagueId": "18739",
+      "players": [
+        {
+          "player": "Charly Demonceau",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ethan Nerrinck",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Achille Wegnez",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Alexis Gelmini",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Judith Hossay",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Romain Lennerts",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Zoéline Dubois",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emile Herbecq",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Noah Chevalier",
+          "club": "Union Beynoise U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Eliot Simon",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sacha Perings",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nathan Laurent",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "V... M...",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Antoine Dekrock",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Tom Molinghen",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Louis Dewalque",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sasha CREMER",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Eliot Vicqueray",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Antoine Maréchal",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Eliott Dumont",
+          "club": "Malmedy U16 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Union Beynoise U16 Lg",
+          "players": [
+            {
+              "n": 2,
+              "name": "Charly Demonceau",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "Ethan Nerrinck",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Achille Wegnez",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 6,
+              "name": "Alexis Gelmini",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Judith Hossay",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Romain Lennerts",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Zoéline Dubois",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Emile Herbecq",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "Noah Chevalier",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Gaëlle Frenay",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Pierre Clermont",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": ""
+        },
+        {
+          "club": "Malmedy U16 Lg",
+          "players": [
+            {
+              "n": 2,
+              "name": "Eliot Simon",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "Sacha Perings",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Nathan Laurent",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 6,
+              "name": "V... M...",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Antoine Dekrock",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Tom Molinghen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Louis Dewalque",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Sasha CREMER",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 30,
+              "name": "Eliot Vicqueray",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 45,
+              "name": "Antoine Maréchal",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 66,
+              "name": "Eliott Dumont",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Mario Perings",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
+        }
+      ]
+    },
     "2852003": {
       "date": "2026-09-13",
       "leagueId": "18739",
@@ -903217,6 +905034,424 @@
         }
       ]
     },
+    "2852131": {
+      "date": "2026-12-05",
+      "leagueId": "18740",
+      "players": [
+        {
+          "player": "Nolann Vandermolen",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Maxence Noiset",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Gabriel Higny",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Arthur Vercauteren Schreurs",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Maximilien Glodkiewicz",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lucas Liu",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Maël Charlier",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Noémie Neufcourt",
+          "club": "Villers-Amay U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "A... B...",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "MAXIMES MINOCCI",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "MAXENCE DETHIER",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Samy Sahibi",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Issam Amraoui",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "SYLVAIN QUOIDBACH",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "TOM LLAMAS MARTINEZ",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Antoine Frippiat",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emile Vicqueray",
+          "club": "Verviers U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Villers-Amay U14 Lg",
+          "players": [
+            {
+              "n": 10,
+              "name": "Nolann Vandermolen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Maxence Noiset",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Gabriel Higny",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Arthur Vercauteren Schreurs",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 40,
+              "name": "Maximilien Glodkiewicz",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 43,
+              "name": "Lucas Liu",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 47,
+              "name": "Maël Charlier",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 48,
+              "name": "Noémie Neufcourt",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [],
+          "captain": ""
+        },
+        {
+          "club": "Verviers U14 Lg",
+          "players": [
+            {
+              "n": 7,
+              "name": "A... B...",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "MAXIMES MINOCCI",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "MAXENCE DETHIER",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Samy Sahibi",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Issam Amraoui",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 25,
+              "name": "SYLVAIN QUOIDBACH",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 30,
+              "name": "TOM LLAMAS MARTINEZ",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 40,
+              "name": "Antoine Frippiat",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 42,
+              "name": "Emile Vicqueray",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Malo Degrande",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
+        }
+      ]
+    },
     "2852132": {
       "date": "2026-09-06",
       "leagueId": "18740",
@@ -929247,6 +931482,525 @@
             }
           ],
           "staff": [],
+          "captain": ""
+        }
+      ]
+    },
+    "2852542": {
+      "date": "2026-12-05",
+      "leagueId": "18696",
+      "players": [
+        {
+          "player": "Ida Lausberg",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Melodie Reichelt",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lena Cuturic",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "L... S...",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Marie-Jolie Volders",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Anna Metzler",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ellen Goor",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "N’nah Gouly Fofana",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Elena Latus",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Alicia Dethier",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "L... W...",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Setayesch Mohamadi",
+          "club": "Eynatten-Raeren G16 LFH",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ringnyu Naomi Martha Ndamsah",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Anaya Labrozzo",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Pauline Haufroid",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 7,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Anaël Milet",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ellie Phillipkin",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Eva Philippot",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Maëlle Dorthu",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 7,
+          "matchesPlayed": 1,
+          "sevenMScored": 2,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Elyne Schepers",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Janelle Jadoul",
+          "club": "Fémina Visé G16 LFH",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Eynatten-Raeren G16 LFH",
+          "players": [
+            {
+              "n": 1,
+              "name": "Ida Lausberg",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Melodie Reichelt",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 6,
+              "name": "Lena Cuturic",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "L... S...",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Marie-Jolie Volders",
+              "g": 1,
+              "s7": 1,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Anna Metzler",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 11,
+              "name": "Ellen Goor",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "N’nah Gouly Fofana",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Elena Latus",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Alicia Dethier",
+              "g": 6,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "L... W...",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 26,
+              "name": "Setayesch Mohamadi",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Julia Hagelstein",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Lea Hennen",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
+        },
+        {
+          "club": "Fémina Visé G16 LFH",
+          "players": [
+            {
+              "n": 1,
+              "name": "Ringnyu Naomi Martha Ndamsah",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 2,
+              "name": "Anaya Labrozzo",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Pauline Haufroid",
+              "g": 7,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Anaël Milet",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Ellie Phillipkin",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Eva Philippot",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 11,
+              "name": "Maëlle Dorthu",
+              "g": 7,
+              "s7": 2,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Elyne Schepers",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Janelle Jadoul",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Lionel Vancosen",
+              "role": "Head Coach"
+            }
+          ],
           "captain": ""
         }
       ]
@@ -975558,14 +978312,14 @@
       "leagueId": "18743",
       "players": [],
       "failed": true,
-      "tries": 2
+      "tries": 3
     },
     "2852653": {
       "date": "2026-08-29",
       "leagueId": "18743",
       "players": [],
       "failed": true,
-      "tries": 2
+      "tries": 3
     },
     "2852655": {
       "date": "2026-08-29",
@@ -1010893,6 +1013647,479 @@
             }
           ],
           "captain": ""
+        }
+      ]
+    },
+    "2853459": {
+      "date": "2026-12-05",
+      "leagueId": "18734",
+      "players": [
+        {
+          "player": "Lina Vos",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Chimamanda Edemobi",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Josefien Dams",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sofia Rasadeanu",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Julie Cox",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Roxanna Faraji",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Abbeygail Van Bueren",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Charlotte Vaesen",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Louise Vaes Boelaers",
+          "club": "DHC Overpelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ella Verhoeven",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Doutzen Aegten",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Marta Peters",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nora Renckens",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Zehra Önlen",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ella Marie Ziyan",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Fé Huygen",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "E... B...",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Hannelore Vanherck",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nore Jacobs",
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "DHC Overpelt G12 VHV C",
+          "players": [
+            {
+              "n": 2,
+              "name": "Lina Vos",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "Chimamanda Edemobi",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Josefien Dams",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Sofia Rasadeanu",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Julie Cox",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Roxanna Faraji",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 11,
+              "name": "Abbeygail Van Bueren",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Charlotte Vaesen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Louise Vaes Boelaers",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Sara Palmans",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Kaatje Boonen",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": "Chimamanda Edemobi"
+        },
+        {
+          "club": "Derdaele Sp. Pelt G12 VHV C",
+          "players": [
+            {
+              "n": 13,
+              "name": "Ella Verhoeven",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 50,
+              "name": "Doutzen Aegten",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 55,
+              "name": "Marta Peters",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 56,
+              "name": "Nora Renckens",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 61,
+              "name": "Zehra Önlen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 62,
+              "name": "Ella Marie Ziyan",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 63,
+              "name": "Fé Huygen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 64,
+              "name": "E... B...",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 65,
+              "name": "Hannelore Vanherck",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 66,
+              "name": "Nore Jacobs",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Nathalie D&#x27;Hondt",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": "Ella Verhoeven"
         }
       ]
     },
@@ -1121423,6 +1124650,13 @@
       "players": [],
       "failed": true,
       "tries": 5
+    },
+    "3054616": {
+      "date": "2026-04-17",
+      "leagueId": "18716",
+      "players": [],
+      "failed": true,
+      "tries": 1
     }
   }
 }
