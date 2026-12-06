@@ -356218,7 +356218,7 @@
       "leagueId": "18712",
       "players": [],
       "failed": true,
-      "tries": 110
+      "tries": 111
     },
     "2850066": {
       "date": "2026-09-12",
@@ -456035,7 +456035,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 14
+      "tries": 15
     },
     "2850400": {
       "date": "2026-11-21",
@@ -574005,7 +574005,7 @@
       "leagueId": "18718",
       "players": [],
       "failed": true,
-      "tries": 14
+      "tries": 15
     },
     "2850784": {
       "date": "2026-09-27",
@@ -605232,7 +605232,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 106
+      "tries": 107
     },
     "2850855": {
       "date": "2026-09-12",
@@ -634619,7 +634619,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 133
+      "tries": 134
     },
     "2850920": {
       "date": "2026-09-05",
@@ -739597,7 +739597,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 110
+      "tries": 111
     },
     "2851359": {
       "date": "2026-09-20",
@@ -750434,7 +750434,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 62
+      "tries": 63
     },
     "2851379": {
       "date": "2026-09-12",
@@ -798235,7 +798235,7 @@
       "leagueId": "18713",
       "players": [],
       "failed": true,
-      "tries": 20
+      "tries": 21
     },
     "2851498": {
       "date": "2026-10-11",
@@ -807876,6 +807876,644 @@
           ],
           "staff": [],
           "captain": "Till Dhaene"
+        }
+      ]
+    },
+    "2851546": {
+      "date": "2026-12-06",
+      "leagueId": "18713",
+      "players": [
+        {
+          "player": "Joske Ghijselinck",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Niels claerhout",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emiel Huyghe",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sem Declercq",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nicolas Tack",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lucas Vanhoutteghem",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Rune Hellings",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jari Van Moorleghem",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Joren Vanthournout",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Arthur Hellings",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jelle Lefebvre",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Olivier Priem",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Benoit Gryp",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Leo Soens",
+          "club": "Desselgemse D M VHV OWV-B",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Elmer Cappelle",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jarne Vansteenkiste",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Arthur Dehouck",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emiel Vanaudenaerde",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Aimé Buyck",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emile Desmedt",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Andreas Desmedt",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Michiel Deschuymer",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Mohamed Boukassal",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Timo Declercq",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Levi Vandekerkhove",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Tjorre Mommerency",
+          "club": "Roeselare D M VHV OWV-B 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Desselgemse D M VHV OWV-B",
+          "players": [
+            {
+              "n": 2,
+              "name": "Joske Ghijselinck",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "Niels claerhout",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Emiel Huyghe",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Sem Declercq",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 6,
+              "name": "Nicolas Tack",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Lucas Vanhoutteghem",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Rune Hellings",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Jari Van Moorleghem",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Joren Vanthournout",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 11,
+              "name": "Arthur Hellings",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Jelle Lefebvre",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Olivier Priem",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 22,
+              "name": "Benoit Gryp",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 24,
+              "name": "Leo Soens",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Mathis Vanhoutteghem",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Dimitri Denys",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": "Jari Van Moorleghem"
+        },
+        {
+          "club": "Roeselare D M VHV OWV-B 2",
+          "players": [
+            {
+              "n": 2,
+              "name": "Elmer Cappelle",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Jarne Vansteenkiste",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Arthur Dehouck",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Emiel Vanaudenaerde",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 17,
+              "name": "Aimé Buyck",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Emile Desmedt",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Andreas Desmedt",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 24,
+              "name": "Michiel Deschuymer",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 30,
+              "name": "Mohamed Boukassal",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 32,
+              "name": "Timo Declercq",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 37,
+              "name": "Levi Vandekerkhove",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 38,
+              "name": "Tjorre Mommerency",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Kevin Soenen",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Guillaume Mahieu",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": ""
         }
       ]
     },
@@ -868824,7 +869462,7 @@
           "player": "Noa Hansoulle",
           "club": "Visé BM Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868835,11 +869473,11 @@
         {
           "player": "Rémy Delvaux",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
-          "sevenMScored": 0,
-          "sevenMMissed": 0,
-          "yellowCards": 0,
+          "goals": 8,
+          "matchesPlayed": 1,
+          "sevenMScored": 2,
+          "sevenMMissed": 1,
+          "yellowCards": 1,
           "twoMinSuspensions": 0,
           "blueCards": 0,
           "redCards": 0
@@ -868847,8 +869485,8 @@
         {
           "player": "Nicolas Menendez Estevez",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 4,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868859,8 +869497,8 @@
         {
           "player": "Ayrton Nicolas",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 2,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868872,7 +869510,7 @@
           "player": "Valentin Halmans",
           "club": "Visé BM Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868883,8 +869521,8 @@
         {
           "player": "Gabriel Oger",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 2,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868895,8 +869533,8 @@
         {
           "player": "Elias Santamaria",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 1,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868907,10 +869545,10 @@
         {
           "player": "Sacha Roberfroid",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 2,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
-          "sevenMMissed": 0,
+          "sevenMMissed": 1,
           "yellowCards": 0,
           "twoMinSuspensions": 0,
           "blueCards": 0,
@@ -868919,9 +869557,9 @@
         {
           "player": "Andrés Casali",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
-          "sevenMScored": 0,
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
           "sevenMMissed": 0,
           "yellowCards": 0,
           "twoMinSuspensions": 0,
@@ -868932,7 +869570,7 @@
           "player": "Olivier Braine",
           "club": "Visé BM Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868943,8 +869581,8 @@
         {
           "player": "Jeremy Faway",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 3,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868955,8 +869593,8 @@
         {
           "player": "Mathis Lourtie",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 1,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868967,12 +869605,12 @@
         {
           "player": "Arthur Bruckwilder",
           "club": "Visé BM Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 2,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
-          "twoMinSuspensions": 0,
+          "twoMinSuspensions": 1,
           "blueCards": 0,
           "redCards": 0
         },
@@ -868980,7 +869618,7 @@
           "player": "Sargon Gabriel",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -868992,7 +869630,7 @@
           "player": "Joseph Obert",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869003,12 +869641,12 @@
         {
           "player": "Xavier Davison",
           "club": "JS Herstal Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 7,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
-          "sevenMMissed": 0,
+          "sevenMMissed": 1,
           "yellowCards": 0,
-          "twoMinSuspensions": 0,
+          "twoMinSuspensions": 1,
           "blueCards": 0,
           "redCards": 0
         },
@@ -869016,7 +869654,7 @@
           "player": "Régis VRANCKEN",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869028,7 +869666,7 @@
           "player": "Jérémy Wuyts",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869040,7 +869678,7 @@
           "player": "Anthony Pousset",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869051,11 +869689,11 @@
         {
           "player": "Raphaël Angelini",
           "club": "JS Herstal Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 4,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
-          "yellowCards": 0,
+          "yellowCards": 1,
           "twoMinSuspensions": 0,
           "blueCards": 0,
           "redCards": 0
@@ -869064,7 +869702,7 @@
           "player": "T... H...",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869076,7 +869714,7 @@
           "player": "Erkan Tozkoparan",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869087,10 +869725,10 @@
         {
           "player": "Lenny Pousset",
           "club": "JS Herstal Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
-          "sevenMScored": 0,
-          "sevenMMissed": 0,
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 1,
           "yellowCards": 0,
           "twoMinSuspensions": 0,
           "blueCards": 0,
@@ -869100,11 +869738,11 @@
           "player": "Azad ozturk",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
-          "twoMinSuspensions": 0,
+          "twoMinSuspensions": 1,
           "blueCards": 0,
           "redCards": 0
         },
@@ -869112,7 +869750,7 @@
           "player": "Sofiane Baraka",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869123,12 +869761,12 @@
         {
           "player": "Julian Oppong Kyei",
           "club": "JS Herstal Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 2,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
-          "twoMinSuspensions": 0,
+          "twoMinSuspensions": 1,
           "blueCards": 0,
           "redCards": 0
         },
@@ -869136,19 +869774,19 @@
           "player": "Chahid Amrani",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
-          "twoMinSuspensions": 0,
+          "twoMinSuspensions": 1,
           "blueCards": 0,
           "redCards": 0
         },
         {
           "player": "Alexandre François",
           "club": "JS Herstal Promo Lg",
-          "goals": 0,
-          "matchesPlayed": 0,
+          "goals": 1,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869160,7 +869798,7 @@
           "player": "Michaël Hanon",
           "club": "JS Herstal Promo Lg",
           "goals": 0,
-          "matchesPlayed": 0,
+          "matchesPlayed": 1,
           "sevenMScored": 0,
           "sevenMMissed": 0,
           "yellowCards": 0,
@@ -869187,10 +869825,10 @@
             {
               "n": 41,
               "name": "Rémy Delvaux",
-              "g": 0,
-              "s7": 0,
-              "m7": 0,
-              "yc": 0,
+              "g": 8,
+              "s7": 2,
+              "m7": 1,
+              "yc": 1,
               "m2": 0,
               "bc": 0,
               "rc": 0
@@ -869198,7 +869836,7 @@
             {
               "n": 45,
               "name": "Nicolas Menendez Estevez",
-              "g": 0,
+              "g": 4,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -869209,7 +869847,7 @@
             {
               "n": 49,
               "name": "Ayrton Nicolas",
-              "g": 0,
+              "g": 2,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -869231,7 +869869,7 @@
             {
               "n": 58,
               "name": "Gabriel Oger",
-              "g": 0,
+              "g": 2,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -869242,7 +869880,7 @@
             {
               "n": 60,
               "name": "Elias Santamaria",
-              "g": 0,
+              "g": 1,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -869253,9 +869891,9 @@
             {
               "n": 62,
               "name": "Sacha Roberfroid",
-              "g": 0,
+              "g": 2,
               "s7": 0,
-              "m7": 0,
+              "m7": 1,
               "yc": 0,
               "m2": 0,
               "bc": 0,
@@ -869264,8 +869902,8 @@
             {
               "n": 70,
               "name": "Andrés Casali",
-              "g": 0,
-              "s7": 0,
+              "g": 4,
+              "s7": 1,
               "m7": 0,
               "yc": 0,
               "m2": 0,
@@ -869286,7 +869924,7 @@
             {
               "n": 86,
               "name": "Jeremy Faway",
-              "g": 0,
+              "g": 3,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -869297,7 +869935,7 @@
             {
               "n": 88,
               "name": "Mathis Lourtie",
-              "g": 0,
+              "g": 1,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -869308,11 +869946,11 @@
             {
               "n": 92,
               "name": "Arthur Bruckwilder",
-              "g": 0,
+              "g": 2,
               "s7": 0,
               "m7": 0,
               "yc": 0,
-              "m2": 0,
+              "m2": 1,
               "bc": 0,
               "rc": 0
             }
@@ -869365,11 +870003,11 @@
             {
               "n": 3,
               "name": "Xavier Davison",
-              "g": 0,
+              "g": 7,
               "s7": 0,
-              "m7": 0,
+              "m7": 1,
               "yc": 0,
-              "m2": 0,
+              "m2": 1,
               "bc": 0,
               "rc": 0
             },
@@ -869409,10 +870047,10 @@
             {
               "n": 10,
               "name": "Raphaël Angelini",
-              "g": 0,
+              "g": 4,
               "s7": 0,
               "m7": 0,
-              "yc": 0,
+              "yc": 1,
               "m2": 0,
               "bc": 0,
               "rc": 0
@@ -869442,9 +870080,9 @@
             {
               "n": 14,
               "name": "Lenny Pousset",
-              "g": 0,
-              "s7": 0,
-              "m7": 0,
+              "g": 5,
+              "s7": 1,
+              "m7": 1,
               "yc": 0,
               "m2": 0,
               "bc": 0,
@@ -869457,7 +870095,7 @@
               "s7": 0,
               "m7": 0,
               "yc": 0,
-              "m2": 0,
+              "m2": 1,
               "bc": 0,
               "rc": 0
             },
@@ -869475,11 +870113,11 @@
             {
               "n": 18,
               "name": "Julian Oppong Kyei",
-              "g": 0,
+              "g": 2,
               "s7": 0,
               "m7": 0,
               "yc": 0,
-              "m2": 0,
+              "m2": 1,
               "bc": 0,
               "rc": 0
             },
@@ -869490,14 +870128,14 @@
               "s7": 0,
               "m7": 0,
               "yc": 0,
-              "m2": 0,
+              "m2": 1,
               "bc": 0,
               "rc": 0
             },
             {
               "n": 21,
               "name": "Alexandre François",
-              "g": 0,
+              "g": 1,
               "s7": 0,
               "m7": 0,
               "yc": 0,
@@ -1167216,7 +1167854,7 @@
       "leagueId": "18734",
       "players": [],
       "failed": true,
-      "tries": 14
+      "tries": 15
     },
     "3012894": {
       "date": "2026-12-05",
