@@ -66,17 +66,19 @@ export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
   // added by .github/scripts/priors.js, carried over at 70%) a longer pull is better (K = 3).
   const K = 1, K_PRIOR = 3, CARRY = 0.7;
   const rate = idx => {
-    let gf = 0, ga = 0, n = 0;
+    let gf = 0, ga = 0, n = 0, ra = 0, rd = 0;
     played.forEach(f => {
-      if (f.homeIdx === idx) { gf += +f.homeScore; ga += +f.awayScore; n++; }
-      else if (f.awayIdx === idx) { gf += +f.awayScore; ga += +f.homeScore; n++; }
+      if (f.homeIdx === idx) { gf += +f.homeScore; ga += +f.awayScore; n++; ra += +f.homeScore / lgH; rd += +f.awayScore / lgA; }
+      else if (f.awayIdx === idx) { gf += +f.awayScore; ga += +f.homeScore; n++; ra += +f.awayScore / lgA; rd += +f.homeScore / lgH; }
     });
     const pr = teams[idx] && teams[idx].prior;
     const hasPrior = !!(pr && isFinite(pr.att) && isFinite(pr.def));
     const start = hasPrior ? { att: 1 + (pr.att - 1) * CARRY, def: 1 + (pr.def - 1) * CARRY } : { att: 1, def: 1 };
     const k = pr ? K_PRIOR : K;
     const w = n / (n + k);
-    const rawAtt = n ? gf / n / lg : null, rawDef = n ? ga / n / lg : null;
+    // Every game is judged against the average of its own venue (home goals against the home average,
+    // away goals against the away average), so a team with many home games is not flattered.
+    const rawAtt = n ? ra / n : null, rawDef = n ? rd / n : null;
     return {
       n, gfPg: n ? gf / n : null, gaPg: n ? ga / n : null, rawAtt, rawDef, start, hasPrior, k, w,
       att: start.att + ((n ? rawAtt : start.att) - start.att) * w,

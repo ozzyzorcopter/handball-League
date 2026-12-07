@@ -70,7 +70,7 @@ export function PredictionSheet({ fixture, teams, fixtures, onClose }) {
                 </tbody>
               </table>
             </div>
-            <div className="muted pr-note">{t("1.00 = league average. Attack above 1 scores more than average; defence above 1 concedes more.")}</div>
+            <div className="muted pr-note">{t("1.00 = league average. Every game is compared with the average of its own venue (home goals with the home average, away goals with the away average). Attack above 1 scores more than average; defence above 1 concedes more.")}</div>
             {shrink({ ...x.home, name: hn })}
             {shrink({ ...x.away, name: an })}
             <div className="pr-sec">{t("3. Expected goals")}</div>
