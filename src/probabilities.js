@@ -88,7 +88,9 @@ export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
   const mu = eh - ea;
   const draw = normCdf((0.5 - mu) / sd) - normCdf((-0.5 - mu) / sd);
   const homeWin = 1 - normCdf((0.5 - mu) / sd);
-  return { nPlayed: played.length, lgH, lgA, lg, sd, home: h, away: a, eh, ea, mu, draw, homeWin, awayWin: Math.max(0, 1 - homeWin - draw) };
+  const zHi = (0.5 - mu) / sd, zLo = (-0.5 - mu) / sd;
+  return { nPlayed: played.length, lgH, lgA, lg, sd, home: h, away: a, eh, ea, mu, draw, homeWin, awayWin: Math.max(0, 1 - homeWin - draw),
+    zHi, zLo, cdfHi: normCdf(zHi), cdfLo: normCdf(zLo) };
 }
 export function predictMatch(homeIdx, awayIdx, teams, fixtures) {
   const x = explainMatch(homeIdx, awayIdx, teams, fixtures);

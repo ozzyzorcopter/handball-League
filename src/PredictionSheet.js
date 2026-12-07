@@ -8,6 +8,7 @@ const { useMemo } = React;
 
 const n2 = v => (v == null ? "–" : (Math.round(v * 100) / 100).toFixed(2));
 const n1 = v => (v == null ? "–" : (Math.round(v * 10) / 10).toFixed(1));
+const n3 = v => (Math.round(v * 1000) / 1000).toFixed(3);
 const pc = v => Math.round(v * 100) + "%";
 
 function Strength({ name, r, t }) {
@@ -78,10 +79,16 @@ export function PredictionSheet({ fixture, teams, fixtures, onClose }) {
             <div className="pr-calc">{an}: {n2(x.lgA)} × {n2(x.away.att)} × {n2(x.home.def)} = <b>{n1(x.ea)}</b></div>
             <div className="pr-sec">{t("4. Chances")}</div>
             <div className="pr-p">
-              {t("Expected margin")}: <b>{n1(x.eh)} − {n1(x.ea)} = {n1(x.mu)}</b> · {t("Typical spread of results")}: <b>{n1(x.sd)}</b> {t("goals")}
+              {t("Expected margin")}: <b>{n1(x.eh)} − {n1(x.ea)} = {n1(x.mu)}</b>
             </div>
-            <div className="pr-calc">{t("Home win")} {pc(x.homeWin)} · {t("Draw")} {pc(x.draw)} · {t("Away win")} {Math.max(0, 100 - Math.round(x.homeWin * 100) - Math.round(x.draw * 100))}%</div>
-            <div className="muted pr-note">{t("A draw is a margin between −0.5 and +0.5; the rest is split into a home and an away win.")}</div>
+            <div className="pr-p">
+              {t("Typical spread of results")}: <b>{n1(x.sd)}</b> {t("goals")} <span className="muted">({t("spread of the goal difference in all played games of this league")})</span>
+            </div>
+            <div className="pr-p">{t("The result is assumed to follow a bell curve around the expected margin. Φ(z) is the chance that the margin ends up below z spreads from the expected one.")}</div>
+            <div className="pr-calc">{t("Home win")}: z = (0.5 − {n1(x.mu)}) / {n1(x.sd)} = {n2(x.zHi)} → 1 − Φ({n2(x.zHi)}) = 1 − {n3(x.cdfHi)} = <b>{pc(x.homeWin)}</b></div>
+            <div className="pr-calc">{t("Draw")}: z = (−0.5 − {n1(x.mu)}) / {n1(x.sd)} = {n2(x.zLo)} → Φ({n2(x.zHi)}) − Φ({n2(x.zLo)}) = {n3(x.cdfHi)} − {n3(x.cdfLo)} = <b>{pc(x.draw)}</b></div>
+            <div className="pr-calc">{t("Away win")}: Φ({n2(x.zLo)}) = {n3(x.cdfLo)} = <b>{Math.max(0, 100 - Math.round(x.homeWin * 100) - Math.round(x.draw * 100))}%</b></div>
+            <div className="muted pr-note">{t("A draw is a margin between −0.5 and +0.5; the rest is split into a home and an away win.")} {t("Shown percentages are rounded; the away win takes what is left so the three add up to 100%.")}</div>
           </>
         )}
       </div>

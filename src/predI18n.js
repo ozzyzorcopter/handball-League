@@ -15,6 +15,9 @@ export const PRED_NL = {
   "goals": "doelpunten", "A draw is a margin between −0.5 and +0.5; the rest is split into a home and an away win.": "Een gelijkspel is een verschil tussen −0,5 en +0,5; de rest is thuis- of uitwinst.",
   "Home win": "Thuiswinst", "Draw": "Gelijkspel", "Away win": "Uitwinst",
   "Not enough played games yet for the goal model (it needs 6).": "Nog te weinig gespeelde wedstrijden voor het doelpuntenmodel (6 nodig).",
+  "spread of the goal difference in all played games of this league": "spreiding van het doelsaldo in alle gespeelde wedstrijden van deze reeks",
+  "The result is assumed to follow a bell curve around the expected margin. Φ(z) is the chance that the margin ends up below z spreads from the expected one.": "Het resultaat volgt een klokvormige curve rond het verwachte verschil. Φ(z) is de kans dat het verschil uitkomt op minder dan z spreidingen van het verwachte verschil.",
+  "Shown percentages are rounded; the away win takes what is left so the three add up to 100%.": "De getoonde percentages zijn afgerond; de uitwinst krijgt de rest zodat het samen 100% is.",
 };
 export const PRED_FR = {
   "Prediction": "Pronostic", "How this prediction is made": "Comment ce pronostic est calculé",
@@ -32,4 +35,7 @@ export const PRED_FR = {
   "goals": "buts", "A draw is a margin between −0.5 and +0.5; the rest is split into a home and an away win.": "Un nul est un écart entre −0,5 et +0,5 ; le reste est réparti entre victoire à domicile et à l'extérieur.",
   "Home win": "Victoire à domicile", "Draw": "Nul", "Away win": "Victoire extérieur",
   "Not enough played games yet for the goal model (it needs 6).": "Pas encore assez de matchs joués pour le modèle de buts (6 requis).",
+  "spread of the goal difference in all played games of this league": "dispersion de la différence de buts dans tous les matchs joués de cette série",
+  "The result is assumed to follow a bell curve around the expected margin. Φ(z) is the chance that the margin ends up below z spreads from the expected one.": "Le résultat suit une courbe en cloche autour de l'écart attendu. Φ(z) est la probabilité que l'écart soit inférieur à z dispersions de l'écart attendu.",
+  "Shown percentages are rounded; the away win takes what is left so the three add up to 100%.": "Les pourcentages affichés sont arrondis ; la victoire extérieure prend le reste pour totaliser 100 %.",
 };
