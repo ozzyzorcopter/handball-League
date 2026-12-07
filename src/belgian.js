@@ -12,6 +12,7 @@ import { ErrorBoundary } from "./ErrorBoundary.js";
 import { LeagueTable } from "./LeagueTable.js";
 import { TeamDetail } from "./TeamDetail.js";
 import { LineupSheet } from "./LineupSheet.js";
+import { PredictionSheet } from "./PredictionSheet.js";
 import { CupView } from "./CupView.js";
 import { groupsOf, leagueForGroup } from "./groups.js";
 import { isCupLeague } from "./cupRounds.js";
@@ -318,6 +319,8 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
   const [tab, setTab]                 = useState(homeTab);
   const [lineup, setLineup]         = useState(null);
   useBackLayer(!!lineup, () => setLineup(null));
+  const [predict, setPredict]       = useState(null);
+  useBackLayer(!!predict, () => setPredict(null));
   useBackLayer(!!detail, () => setDetail(null));
   useBackLayer(tab !== homeTab, () => setTab(homeTab));
   const [settings, setSettings]       = useState({ baseWin: 47, baseDraw: 6, homeBonus: 10, rankBonus: 3, winScore: 30, lossScore: 25, drawScore: 25 });
@@ -426,7 +429,7 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
             fixtures={fixtures}
             ranking={ranking}
             onTeamClick={idx => setDetail({ idx })}
-            onMatchClick={f => setLineup(f)}
+            onMatchClick={f => setLineup(f)} onPredictClick={f => setPredict(f)}
             highlightTop={hlTop}
             highlightBottom={hlBot}
             confirmedTop={confirmedTop}
@@ -451,7 +454,7 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
             fixtures={fixtures}
             ranking={ranking}
             onTeamClick={idx => setDetail({ idx })}
-            onMatchClick={f => setLineup(f)}
+            onMatchClick={f => setLineup(f)} onPredictClick={f => setPredict(f)}
             highlightTop={hlTop}
             highlightBottom={hlBot}
             confirmedTop={confirmedTop}
@@ -482,7 +485,7 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
             onTeamClick={idx => setDetail({ idx })}
             onWeekChange={null}
             showPlayedPredictions
-            onMatchClick={f => setLineup(f)}
+            onMatchClick={f => setLineup(f)} onPredictClick={f => setPredict(f)}
           />
         )}
 
@@ -577,9 +580,10 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
           aliases={leagueState.scorerAliases || {}}
           archiveScorers={leagueScorers}
           phase="regular"
-          onMatchClick={f => setLineup(f)}
+          onMatchClick={f => setLineup(f)} onPredictClick={f => setPredict(f)}
         />
       )}
+      {predict && <PredictionSheet fixture={predict} teams={teams} fixtures={fixtures} onClose={() => setPredict(null)} />}
       {lineup && <LineupSheet fixture={lineup} teams={teams} leagueId={league.serieId} onClose={() => setLineup(null)} />}
     </div>
   );

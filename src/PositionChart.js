@@ -108,19 +108,6 @@ export function PositionChart({ teams, fixtures, mine }) {
         })}
       </svg>
       <div className="muted" style={{ fontSize: ".68rem", marginTop: ".3rem" }}>{t("Tap a team to highlight it. 1 = top of the table.")}</div>
-      <details style={{ marginTop: ".5rem" }}>
-        <summary className="muted" style={{ fontSize: ".72rem", cursor: "pointer" }}>{t("Show as table")}</summary>
-        <div className="tbl-wrap" style={{ marginTop: ".4rem" }}>
-          <table className="ltbl">
-            <thead><tr><th className="tl">{t("Team")}</th>{weeks.map((w, i) => <th key={w}>{i + 1}</th>)}</tr></thead>
-            <tbody>
-              {[...teams].sort((a, b) => ((pos[a.id] || [])[weeks.length - 1] || 99) - ((pos[b.id] || [])[weeks.length - 1] || 99)).map(tm => (
-                <tr key={tm.id}><td className="tl">{cleanTeamName(tm.name)}</td>{(pos[tm.id] || []).map((v, i) => <td key={i}>{v == null ? "–" : v}</td>)}</tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </details>
     </div>
   );
 }

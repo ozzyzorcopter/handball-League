@@ -63,6 +63,12 @@ export function ClubPicker({ data, follow, onClose }) {
       {club && (
         <>
           <div className="muted" style={{ fontSize: ".78rem", marginBottom: ".4rem" }}>{t("Choose the teams to follow. You can change this any time with ☆ in a table.")}</div>
+          <div style={{ display: "flex", gap: ".5rem", marginBottom: ".2rem" }}>
+            <button className="btn btn-ghost" style={{ fontSize: ".72rem", padding: ".2rem .6rem" }}
+              onClick={() => setPicked(Object.fromEntries(club.teams.map(x => [x.key, true])))}>{t("Select all")}</button>
+            <button className="btn btn-ghost" style={{ fontSize: ".72rem", padding: ".2rem .6rem" }}
+              onClick={() => setPicked({})}>{t("Deselect all")}</button>
+          </div>
           {club.teams.map(t => (
             <label key={t.key} className="mini-row" style={{ gap: ".6rem", padding: ".5rem 0", cursor: "pointer" }}>
               <input type="checkbox" checked={!!picked[t.key]} onChange={() => setPicked(p => ({ ...p, [t.key]: !p[t.key] }))} />

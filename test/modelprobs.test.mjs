@@ -1,7 +1,7 @@
 // modelProbs: Belgian leagues use the goal model, self-made leagues keep the settings-driven rank model.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { modelProbs, predictMatch, calcProbs } from "../src/probabilities.js";
+import { modelProbs, predictMatch, calcProbs, explainMatch } from "../src/probabilities.js";
 
 const teams = [0, 1, 2].map(i => ({ id: i, name: "T" + i, points: 0 }));
 const settings = { baseWin: 47, baseDraw: 6, homeBonus: 10, rankBonus: 3 };
@@ -32,4 +32,17 @@ test("goal mode ignores the probability sliders", () => {
 test("a manual override still wins", () => {
   const f = { ...pend, overrideOn: true, ovHW: "70", ovD: "10", ovAW: "20" };
   assert.deepEqual(modelProbs(f, teams, played, settings, "goal"), { homeWin: 70, draw: 10, awayWin: 20 });
+});
+
+test("explainMatch shows the numbers behind the prediction and agrees with predictMatch", () => {
+  const x = explainMatch(0, 1, teams, played);
+  const g = predictMatch(0, 1, teams, played);
+  assert.equal(x.nPlayed, 6);
+  assert.ok(Math.abs(x.eh - x.lgH * x.home.att * x.away.def) < 1e-9);
+  assert.ok(Math.abs(x.ea - x.lgA * x.away.att * x.home.def) < 1e-9);
+  assert.equal(Math.round(x.homeWin * 100), g.homeWin);
+  assert.equal(Math.round(x.draw * 100), g.draw);
+  assert.equal(x.home.n, 4);
+  assert.ok(Math.abs(x.home.w - 4 / 5) < 1e-9);   // K = 1 without a last-season prior
+  assert.equal(explainMatch(0, 1, teams, played.slice(0, 3)), null);
 });

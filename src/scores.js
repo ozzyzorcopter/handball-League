@@ -9,7 +9,7 @@ import { resolveRef } from "./tournament.js";
 import { ProbBar } from "./ProbBar.js";
 const { useState, useMemo, useRef, useEffect } = React;
 // ── SCORE ROW ─────────────────────────────────────────────────────────────────
-export function ScoreRow({ f, teams, liveP, settings, onConfirm, onUndo, onOverride, onTeamClick, onWeekChange, pred, onMatchClick }) {
+export function ScoreRow({ f, teams, liveP, settings, onConfirm, onUndo, onOverride, onTeamClick, onWeekChange, pred, onMatchClick, onPredictClick }) {
   const [hg, setHg] = useState("");
   const [ag, setAg] = useState("");
   const stamp = matchStamp(f) || (f.week ? "W" + f.week : null);
@@ -84,14 +84,18 @@ export function ScoreRow({ f, teams, liveP, settings, onConfirm, onUndo, onOverr
   const ovrTotal = (parseFloat(f.ovHW) || 0) + (parseFloat(f.ovD) || 0) + (parseFloat(f.ovAW) || 0);
   const ovrOk = !f.overrideOn || Math.abs(ovrTotal - 100) <= 0.5;
 
+  const openPred = readOnly && onPredictClick ? () => onPredictClick(f) : null;
+  const stopP = fn => e => { e.stopPropagation(); fn(); };
   return (
-    <div className="outcome" style={{ flexDirection: "column", alignItems: "stretch", gap: ".42rem" }}>
+    <div className={"outcome" + (openPred ? " clickable" : "")} style={{ flexDirection: "column", alignItems: "stretch", gap: ".42rem" }}
+      onClick={openPred || undefined}
+      {...(openPred ? { role: "button", tabIndex: 0, onKeyDown: e => { if (e.key === "Enter") openPred(); } } : {})}>
       <div style={{ display: "flex", alignItems: "center", gap: ".5rem", flexWrap: "wrap" }}>
         {badge}
         <div className="oteams">
-          <button className="otbtn" onClick={() => onTeamClick && onTeamClick(f.homeIdx)}>{hn}</button>
+          <button className="otbtn" onClick={stopP(() => onTeamClick && onTeamClick(f.homeIdx))}>{hn}</button>
           <span className="vs">vs</span>
-          <button className="otbtn" onClick={() => onTeamClick && onTeamClick(f.awayIdx)}>{an}</button>
+          <button className="otbtn" onClick={stopP(() => onTeamClick && onTeamClick(f.awayIdx))}>{an}</button>
         </div>
         {readOnly ? (
           <ProbBar h={probs.homeWin} d={probs.draw} a={probs.awayWin} eh={probs.eh} ea={probs.ea} />
@@ -308,7 +312,7 @@ export function MCTab({ teams, fixtures, settings, highlightTop, highlightBottom
 }
 
 // ── SCORES TAB ───────────────────────────────────────────────────────────────
-export function ScoresTab({ teams, fixtures, liveProbs, settings, onConfirm, onUndo, onOverride, onTeamClick, onWeekChange, showPlayedPredictions, onMatchClick }) {
+export function ScoresTab({ teams, fixtures, liveProbs, settings, onConfirm, onUndo, onOverride, onTeamClick, onWeekChange, showPlayedPredictions, onMatchClick, onPredictClick }) {
   const { t: tr } = useLang();
   const [selectedTeam, setSelectedTeam] = useState("all");
   const [selectedWeek, setSelectedWeek] = useState("all");
@@ -394,11 +398,11 @@ export function ScoresTab({ teams, fixtures, liveProbs, settings, onConfirm, onU
                   : (hasWeeks ? <div className="week-header">{tr("No date yet")}</div> : null)}
                 {gPending.map(f => (
                   <ScoreRow key={f.id} f={f} teams={teams} liveP={liveProbs[f.id]} pred={playedPreds[f.id]} settings={settings}
-                    onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} />
+                    onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} onPredictClick={onPredictClick} />
                 ))}
                 {gPlayed.map(f => (
                   <ScoreRow key={f.id} f={f} teams={teams} liveP={liveProbs[f.id]} pred={playedPreds[f.id]} settings={settings}
-                    onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} />
+                    onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} onPredictClick={onPredictClick} />
                 ))}
               </div>
             );
@@ -430,11 +434,11 @@ export function ScoresTab({ teams, fixtures, liveProbs, settings, onConfirm, onU
               {group.week == null && hasWeeks && <div className="week-header">{tr("No date yet")}</div>}
               {gPending.map(f => (
                 <ScoreRow key={f.id} f={f} teams={teams} liveP={liveProbs[f.id]} pred={playedPreds[f.id]} settings={settings}
-                  onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} />
+                  onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} onPredictClick={onPredictClick} />
               ))}
               {gPlayed.map(f => (
                 <ScoreRow key={f.id} f={f} teams={teams} liveP={liveProbs[f.id]} pred={playedPreds[f.id]} settings={settings}
-                  onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} />
+                  onConfirm={onConfirm} onUndo={onUndo} onOverride={onOverride} onTeamClick={onTeamClick} onWeekChange={onWeekChange} onMatchClick={onMatchClick} onPredictClick={onPredictClick} />
               ))}
             </div>
           );

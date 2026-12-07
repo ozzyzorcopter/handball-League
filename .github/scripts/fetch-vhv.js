@@ -952,7 +952,7 @@ const FULL_REFRESH_HOURS = 20;
 // Bump when the stored league format gains new fields (kick-off times, team ids, ...):
 // every league whose saved data has an older version is re-fetched once on the next run,
 // even if it is otherwise "quiet".
-const DATA_VERSION = 5;
+const DATA_VERSION = 6;
 
 // A cached line-up is fetched again when it can still change:
 //  - the page was empty when we looked (Clubee clubs fill it in hours or days later), or
@@ -1295,7 +1295,7 @@ async function main() {
           dist = haversineKm(hv, av) * ROAD_FACTOR;
           travelEstimated[f.awayIdx]++;
         }
-        travelKm[f.awayIdx] += dist;
+        travelKm[f.awayIdx] += dist * 2; // to the venue and back again
       }
       const travelRanking = teams
         .map((t, i) => ({ id: t.id, name: t.name, km: Math.round(travelKm[i]),

@@ -1,15 +1,15 @@
 import { cleanTeamName } from "./names.js";
 import { useLang } from "./i18n.js";
+import { PositionChart } from "./PositionChart.js";
 import { MEDALS } from "./config.js";
 import { calcStats } from "./standings.js";
 import { teamKey, useFollow } from "./follow.js";
 import { predictMatch } from "./probabilities.js";
 import { LeagueScorers } from "./panels.js";
 import { ProbBar } from "./ProbBar.js";
-import { PositionChart } from "./PositionChart.js";
 const { useState, useMemo } = React;
 // ── LEAGUE TABLE ──────────────────────────────────────────────────────────────
-export function LeagueTable({ teams, fixtures, ranking, onTeamClick, highlightTop, highlightBottom, confirmedTop, confirmedBottom, leagueId, aliases, archiveScorers, phaseTeams, phase, toughFullWidth, topSingleGamePlayers, travelRanking, followKey, hideScorers, section = "all", onMatchClick }) {
+export function LeagueTable({ teams, fixtures, ranking, onTeamClick, highlightTop, highlightBottom, confirmedTop, confirmedBottom, leagueId, aliases, archiveScorers, phaseTeams, phase, toughFullWidth, topSingleGamePlayers, travelRanking, followKey, hideScorers, section = "all", onMatchClick, onPredictClick }) {
   const rows = useMemo(() => calcStats(teams, fixtures, ranking), [teams, fixtures, ranking]);
   const follow = useFollow();
   const { t } = useLang();
@@ -74,12 +74,15 @@ export function LeagueTable({ teams, fixtures, ranking, onTeamClick, highlightTo
   }, [nextMatches, teams, fixtures]);
   const fmtShort = d => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); return m ? `${m[3]}/${m[2]}` : "—"; };
   const fmtMatchDate = fmtShort;
-  // A played game with a Clubee id opens the line-up sheet (keyboard and screen readers get a button role).
+  // A played game with a Clubee id opens the line-up sheet, a game yet to be played opens the prediction sheet
+  // (keyboard and screen readers get a button role).
   const rowOpen = f => {
-    const open = onMatchClick && f.gameId && f.played && f.homeScore != null && f.awayScore != null;
-    return open ? { className: "mini-row clickable", role: "button", tabIndex: 0, onClick: () => onMatchClick(f),
-      onKeyDown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onMatchClick(f); } } } : { className: "mini-row" };
+    const done = f.played && f.homeScore != null && f.awayScore != null;
+    const fn = done ? (onMatchClick && f.gameId ? onMatchClick : null) : (!f.played && onPredictClick ? onPredictClick : null);
+    return fn ? { className: "mini-row clickable", role: "button", tabIndex: 0, onClick: () => fn(f),
+      onKeyDown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fn(f); } } } : { className: "mini-row" };
   };
+
   const hasPlayed = fixtures.some(f => f.played && f.homeScore != null);
   const n = rows.length;
   const attackers = useMemo(() => rows.filter(r => r.P > 0).sort((a, b) => b.GF - a.GF || a.name.localeCompare(b.name)).slice(0, 3), [rows]);
@@ -605,7 +608,7 @@ export function LeagueTable({ teams, fixtures, ranking, onTeamClick, highlightTo
                   </div>
                   {rankingPanel === "travel" && (
                     <div className="ranking-expand">
-                      <div style={{ fontSize: ".72rem", color: "#8b93a5", marginBottom: ".5rem" }}>{t("Driving distance from each team's home venue to every away game played this season.")}</div>
+                      <div style={{ fontSize: ".72rem", color: "#8b93a5", marginBottom: ".5rem" }}>{t("Driving distance there and back, from each team's home venue to every away game played this season.")}</div>
                       {travelRanking.map((r, i) => (
                         <div key={r.id} className="mini-row">
                           <span className="mini-pos" style={{ minWidth: "1.8rem", color: i < 3 ? "#38bdf8" : "#7d8597" }}>{i < 3 ? MEDALS[i] : (i+1)+"."}</span>
@@ -755,7 +758,7 @@ export function LeagueTable({ teams, fixtures, ranking, onTeamClick, highlightTo
                 </div>
                 {rankingPanel === "travel" && (
                   <div className="ranking-expand">
-                    <div style={{ fontSize: ".72rem", color: "#8b93a5", marginBottom: ".5rem" }}>{t("Driving distance from each team's home venue to every away game played this season.")}</div>
+                    <div style={{ fontSize: ".72rem", color: "#8b93a5", marginBottom: ".5rem" }}>{t("Driving distance there and back, from each team's home venue to every away game played this season.")}</div>
                     {travelRanking.map((r, i) => (
                       <div key={r.id} className="mini-row">
                         <span className="mini-pos" style={{ minWidth: "1.8rem", color: i < 3 ? "#38bdf8" : "#7d8597" }}>{i < 3 ? MEDALS[i] : (i+1)+"."}</span>

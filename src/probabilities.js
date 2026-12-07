@@ -49,7 +49,9 @@ function normCdf(x) {
   const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
   return x > 0 ? 1 - p : p;
 }
-export function predictMatch(homeIdx, awayIdx, teams, fixtures) {
+// All the numbers behind a goal-model prediction (shown to the user when a coming game is opened).
+// Returns null while the league has fewer than 6 played games.
+export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
   const played = fixtures.filter(f => f.played && f.homeScore != null && f.awayScore != null && !isNaN(+f.homeScore) && !isNaN(+f.awayScore));
   if (played.length < 6 || !teams[homeIdx] || !teams[awayIdx]) return null;
   const lgH = played.reduce((a, f) => a + +f.homeScore, 0) / played.length;
@@ -70,12 +72,15 @@ export function predictMatch(homeIdx, awayIdx, teams, fixtures) {
       else if (f.awayIdx === idx) { gf += +f.awayScore; ga += +f.homeScore; n++; }
     });
     const pr = teams[idx] && teams[idx].prior;
-    const start = pr && isFinite(pr.att) && isFinite(pr.def)
-      ? { att: 1 + (pr.att - 1) * CARRY, def: 1 + (pr.def - 1) * CARRY } : { att: 1, def: 1 };
-    const w = n / (n + (pr ? K_PRIOR : K));
+    const hasPrior = !!(pr && isFinite(pr.att) && isFinite(pr.def));
+    const start = hasPrior ? { att: 1 + (pr.att - 1) * CARRY, def: 1 + (pr.def - 1) * CARRY } : { att: 1, def: 1 };
+    const k = pr ? K_PRIOR : K;
+    const w = n / (n + k);
+    const rawAtt = n ? gf / n / lg : null, rawDef = n ? ga / n / lg : null;
     return {
-      att: start.att + ((n ? gf / n / lg : start.att) - start.att) * w,
-      def: start.def + ((n ? ga / n / lg : start.def) - start.def) * w,
+      n, gfPg: n ? gf / n : null, gaPg: n ? ga / n : null, rawAtt, rawDef, start, hasPrior, k, w,
+      att: start.att + ((n ? rawAtt : start.att) - start.att) * w,
+      def: start.def + ((n ? rawDef : start.def) - start.def) * w,
     };
   };
   const h = rate(homeIdx), a = rate(awayIdx);
@@ -83,9 +88,14 @@ export function predictMatch(homeIdx, awayIdx, teams, fixtures) {
   const mu = eh - ea;
   const draw = normCdf((0.5 - mu) / sd) - normCdf((-0.5 - mu) / sd);
   const homeWin = 1 - normCdf((0.5 - mu) / sd);
+  return { nPlayed: played.length, lgH, lgA, lg, sd, home: h, away: a, eh, ea, mu, draw, homeWin, awayWin: Math.max(0, 1 - homeWin - draw) };
+}
+export function predictMatch(homeIdx, awayIdx, teams, fixtures) {
+  const x = explainMatch(homeIdx, awayIdx, teams, fixtures);
+  if (!x) return null;
   const pct = v => Math.round(v * 100);
-  const hw = pct(homeWin), dr = pct(draw);
-  return { homeWin: hw, draw: dr, awayWin: Math.max(0, 100 - hw - dr), eh: Math.round(eh), ea: Math.round(ea) };
+  const hw = pct(x.homeWin), dr = pct(x.draw);
+  return { homeWin: hw, draw: dr, awayWin: Math.max(0, 100 - hw - dr), eh: Math.round(x.eh), ea: Math.round(x.ea) };
 }
 // What the goal model would have predicted for a game that has been played, using
 // only games played on earlier dates (so the result itself never leaks in).

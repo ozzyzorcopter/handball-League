@@ -461,3 +461,9 @@ html[data-theme="light"] .subtab.on{filter:invert(1) hue-rotate(180deg);}
 .grp-bar{display:flex;gap:.4rem;overflow-x:auto;padding:.5rem .2rem;margin-bottom:.4rem;}
 .grp-chip{flex:0 0 auto;font:inherit;font-size:.78rem;font-weight:700;color:inherit;background:#0d0f14;border:1px solid #1c1f27;border-radius:999px;padding:.3rem .8rem;cursor:pointer;white-space:nowrap;}
 .grp-chip.on{color:#000;background:#fdda24;border-color:#fdda24;}
+/* ── Prediction sheet ────────────────────────────────────────────────────── */
+.pr-sec{font-family:'Syne',sans-serif;font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:#fdda24;margin:.9rem 0 .35rem;}
+.pr-p{font-size:.82rem;line-height:1.45;}
+.pr-calc{font-family:'DM Mono',monospace;font-size:.78rem;margin:.2rem 0;}
+.pr-note{font-size:.7rem;margin-top:.3rem;line-height:1.4;}
+.pr-tbl td,.pr-tbl th{font-size:.76rem;}

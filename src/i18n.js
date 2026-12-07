@@ -1,6 +1,7 @@
 // NL / FR / EN support. English text is the key.
 import { ThemeSwitch } from "./theme.js";
 import { TOURNEY_NL, TOURNEY_FR } from "./tourneyI18n.js";
+import { PRED_NL, PRED_FR } from "./predI18n.js";
 const { useState, useEffect } = React;
 
 // ── LANGUAGE (NL / FR / EN) ───────────────────────────────────────────────────
@@ -24,7 +25,7 @@ const I18N = {
     "Which club do you follow?": "Welke club volg je?", "Skip": "Overslaan", "Search": "Zoek in", "clubs": "clubs", "No club found.": "Geen club gevonden.",
     "Type to search all clubs.": "Typ om alle clubs te doorzoeken.", "Choose the teams to follow. You can change this any time with ☆ in a table.": "Kies de teams die je wilt volgen. Je kan dit altijd aanpassen met ☆ in een klassement.",
     "Follow selected": "Volg geselecteerde",
-    "Table": "Klassement", "Games": "Wedstrijden", "Players": "Spelers", "Cards & suspensions": "Kaarten & schorsingen", "Simulator": "Simulator", "Sim settings": "Sim-instellingen", "Home": "Start", "Settings": "Instellingen", "Title": "Titel", "Promotion": "Promotie", "Relegation": "Degradatie", "Avg pos.": "Gem. pos.", "Full grid": "Volledig raster", "Compact view": "Compact", "Close": "Sluiten", "Main navigation": "Hoofdmenu", "Stats": "Stats", "Position after each matchday": "Positie na elke speeldag", "Matchday": "Speeldag", "Tap a team to highlight it. 1 = top of the table.": "Tik op een team om het te markeren. 1 = bovenaan het klassement.", "Show as table": "Toon als tabel", "Results": "Resultaat", "Reset all": "Alles wissen", "what-if results applied": "scenario-uitslagen toegepast", "Set the result of upcoming games and see how the odds change. The real table and games stay untouched.": "Stel de uitslag van komende wedstrijden in en zie hoe de kansen veranderen. Het echte klassement en de echte wedstrijden blijven ongewijzigd.", "Overall": "Totaal", "No date yet": "Nog geen datum", "Teams": "Teams", "Leagues": "Reeksen", "Menu": "Menu", "You're offline. Showing the last saved data.": "Je bent offline. De laatst bewaarde gegevens worden getoond.", "Sim": "Sim", "Promo": "Promo", "Releg.": "Degr.",
+    "Table": "Klassement", "Games": "Wedstrijden", "Players": "Spelers", "Cards & suspensions": "Kaarten & schorsingen", "Simulator": "Simulator", "Sim settings": "Sim-instellingen", "Home": "Start", "Select all": "Alles selecteren", "Deselect all": "Alles deselecteren", "Settings": "Instellingen", "Title": "Titel", "Promotion": "Promotie", "Relegation": "Degradatie", "Avg pos.": "Gem. pos.", "Full grid": "Volledig raster", "Compact view": "Compact", "Close": "Sluiten", "Main navigation": "Hoofdmenu", "Stats": "Stats", "Position after each matchday": "Positie na elke speeldag", "Matchday": "Speeldag", "Tap a team to highlight it. 1 = top of the table.": "Tik op een team om het te markeren. 1 = bovenaan het klassement.", "Show as table": "Toon als tabel", "Results": "Resultaat", "Reset all": "Alles wissen", "what-if results applied": "scenario-uitslagen toegepast", "Set the result of upcoming games and see how the odds change. The real table and games stay untouched.": "Stel de uitslag van komende wedstrijden in en zie hoe de kansen veranderen. Het echte klassement en de echte wedstrijden blijven ongewijzigd.", "Overall": "Totaal", "No date yet": "Nog geen datum", "Teams": "Teams", "Leagues": "Reeksen", "Menu": "Menu", "You're offline. Showing the last saved data.": "Je bent offline. De laatst bewaarde gegevens worden getoond.", "Sim": "Sim", "Promo": "Promo", "Releg.": "Degr.",
     "Team": "Team", "Form": "Vorm", "🗓 Games last week": "🗓 Wedstrijden vorige week", "⏭ Games this week": "⏭ Wedstrijden deze week",
     "No games last week.": "Geen wedstrijden vorige week.", "No games this week.": "Geen wedstrijden deze week.",
     "Click a team name for match details": "Klik op een teamnaam voor details", "☆ follows a team (saved on this device)": "☆ volgt een team (bewaard op dit toestel)",
@@ -97,7 +98,7 @@ const I18N = {
     "Comparison for teams by other teams. Decided by total GD over Home and Away Fixture.": "Vergelijking van teams onderling. Bepaald door het totale doelsaldo in thuis- en uitwedstrijden.",
     "Number of wins by 1 or 2 goals.": "Aantal zeges met 1 of 2 doelpunten verschil.",
     "Draw = 3 pts · Loss 1GD = 2 pts · Loss 2GD = 1 pt.": "Gelijkspel = 3 ptn · Verlies met 1 doelpunt = 2 ptn · Verlies met 2 doelpunten = 1 pt.",
-    "Driving distance from each team's home venue to every away game played this season.": "Rijafstand van de thuishal van elk team naar elke uitwedstrijd dit seizoen.",
+    "Driving distance there and back, from each team's home venue to every away game played this season.": "Rijafstand heen en terug van de thuishal van elk team naar elke uitwedstrijd dit seizoen.",
     "No played games yet.": "Nog geen gespeelde wedstrijden.",
     "No data yet.": "Nog geen gegevens.",
     "Played": "Gespeeld",
@@ -124,7 +125,7 @@ const I18N = {
     "Which club do you follow?": "Quel club suivez-vous ?", "Skip": "Passer", "Search": "Rechercher parmi", "clubs": "clubs", "No club found.": "Aucun club trouvé.",
     "Type to search all clubs.": "Tapez pour chercher parmi tous les clubs.", "Choose the teams to follow. You can change this any time with ☆ in a table.": "Choisissez les équipes à suivre. Modifiable à tout moment avec ☆ dans un classement.",
     "Follow selected": "Suivre la sélection",
-    "Table": "Classement", "Games": "Matchs", "Players": "Joueurs", "Cards & suspensions": "Cartons & suspensions", "Simulator": "Simulateur", "Sim settings": "Paramètres sim.", "Home": "Accueil", "Settings": "Paramètres", "Title": "Titre", "Promotion": "Promotion", "Relegation": "Relégation", "Avg pos.": "Pos. moy.", "Full grid": "Grille complète", "Compact view": "Vue compacte", "Close": "Fermer", "Main navigation": "Menu principal", "Stats": "Stats", "Position after each matchday": "Position après chaque journée", "Matchday": "Journée", "Tap a team to highlight it. 1 = top of the table.": "Touchez une équipe pour la mettre en avant. 1 = tête du classement.", "Show as table": "Afficher en tableau", "Results": "Résultats", "Reset all": "Tout effacer", "what-if results applied": "résultats hypothétiques appliqués", "Set the result of upcoming games and see how the odds change. The real table and games stay untouched.": "Fixez le résultat des matchs à venir et voyez l'effet sur les chances. Le vrai classement et les vrais matchs ne changent pas.", "Overall": "Général", "No date yet": "Pas encore de date", "Teams": "Équipes", "Leagues": "Séries", "Menu": "Menu", "You're offline. Showing the last saved data.": "Hors ligne. Dernières données enregistrées affichées.", "Sim": "Sim", "Promo": "Promo", "Releg.": "Relég.",
+    "Table": "Classement", "Games": "Matchs", "Players": "Joueurs", "Cards & suspensions": "Cartons & suspensions", "Simulator": "Simulateur", "Sim settings": "Paramètres sim.", "Home": "Accueil", "Select all": "Tout sélectionner", "Deselect all": "Tout désélectionner", "Settings": "Paramètres", "Title": "Titre", "Promotion": "Promotion", "Relegation": "Relégation", "Avg pos.": "Pos. moy.", "Full grid": "Grille complète", "Compact view": "Vue compacte", "Close": "Fermer", "Main navigation": "Menu principal", "Stats": "Stats", "Position after each matchday": "Position après chaque journée", "Matchday": "Journée", "Tap a team to highlight it. 1 = top of the table.": "Touchez une équipe pour la mettre en avant. 1 = tête du classement.", "Show as table": "Afficher en tableau", "Results": "Résultats", "Reset all": "Tout effacer", "what-if results applied": "résultats hypothétiques appliqués", "Set the result of upcoming games and see how the odds change. The real table and games stay untouched.": "Fixez le résultat des matchs à venir et voyez l'effet sur les chances. Le vrai classement et les vrais matchs ne changent pas.", "Overall": "Général", "No date yet": "Pas encore de date", "Teams": "Équipes", "Leagues": "Séries", "Menu": "Menu", "You're offline. Showing the last saved data.": "Hors ligne. Dernières données enregistrées affichées.", "Sim": "Sim", "Promo": "Promo", "Releg.": "Relég.",
     "Team": "Équipe", "Form": "Forme", "🗓 Games last week": "🗓 Matchs de la semaine dernière", "⏭ Games this week": "⏭ Matchs de cette semaine",
     "No games last week.": "Aucun match la semaine dernière.", "No games this week.": "Aucun match cette semaine.",
     "Click a team name for match details": "Cliquez sur une équipe pour les détails", "☆ follows a team (saved on this device)": "☆ suit une équipe (enregistré sur cet appareil)",
@@ -197,7 +198,7 @@ const I18N = {
     "Comparison for teams by other teams. Decided by total GD over Home and Away Fixture.": "Comparaison des équipes entre elles. Déterminé par la différence de buts totale à domicile et à l'extérieur.",
     "Number of wins by 1 or 2 goals.": "Nombre de victoires à 1 ou 2 buts d'écart.",
     "Draw = 3 pts · Loss 1GD = 2 pts · Loss 2GD = 1 pt.": "Nul = 3 pts · Défaite à 1 but = 2 pts · Défaite à 2 buts = 1 pt.",
-    "Driving distance from each team's home venue to every away game played this season.": "Distance en voiture entre la salle de chaque équipe et chaque match à l'extérieur joué cette saison.",
+    "Driving distance there and back, from each team's home venue to every away game played this season.": "Distance en voiture aller-retour entre la salle de chaque équipe et chaque match à l'extérieur joué cette saison.",
     "No played games yet.": "Aucun match joué pour l'instant.",
     "No data yet.": "Pas encore de données.",
     "Played": "Joués",
@@ -220,7 +221,7 @@ function detectLang() {
   return LANGS.includes(nav) ? nav : "en";
 }
 // Tournament strings: existing keys (Teams, Team, Home, ...) keep their earlier translation.
-I18N.nl = { ...TOURNEY_NL, ...I18N.nl }; I18N.fr = { ...TOURNEY_FR, ...I18N.fr };
+I18N.nl = { ...TOURNEY_NL, ...PRED_NL, ...I18N.nl }; I18N.fr = { ...TOURNEY_FR, ...PRED_FR, ...I18N.fr };
 const langListeners = new Set();
 export function useLang() {
   const [lang, setLangState] = useState(detectLang);
