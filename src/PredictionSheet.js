@@ -82,7 +82,7 @@ export function PredictionSheet({ fixture, teams, fixtures, onClose }) {
               {t("Expected margin")}: <b>{n1(x.eh)} − {n1(x.ea)} = {n1(x.mu)}</b>
             </div>
             <div className="pr-p">
-              {t("Typical spread of results")}: <b>{n1(x.sd)}</b> {t("goals")} <span className="muted">({t("spread of the goal difference in all played games of this league")})</span>
+              {t("Typical spread of results")}: <b>{n1(x.sdRaw)} × 0.8 = {n1(x.sd)}</b> {t("goals")} <span className="muted">({t("spread of the goal difference in all played games of this league, times 0.8 because part of that spread is already explained by team strength")})</span>
             </div>
             <div className="pr-p">{t("The result is assumed to follow a bell curve around the expected margin. Φ(z) is the chance that the margin ends up below z spreads from the expected one.")}</div>
             <div className="pr-calc">{t("Home win")}: z = (0.5 − {n1(x.mu)}) / {n1(x.sd)} = {n2(x.zHi)} → 1 − Φ({n2(x.zHi)}) = 1 − {n3(x.cdfHi)} = <b>{pc(x.homeWin)}</b></div>

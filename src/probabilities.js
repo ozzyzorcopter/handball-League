@@ -49,6 +49,11 @@ function normCdf(x) {
   const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
   return x > 0 ? 1 - p : p;
 }
+// The goal difference of all played games varies partly because teams differ in strength, which the model
+// already counts separately; the spread left over for one game is about 80% of it (backtest, 1,474 games:
+// log-loss 0.649 at 100%, 0.644 at 80%).
+const SD_SCALE = 0.8;
+
 // All the numbers behind a goal-model prediction (shown to the user when a coming game is opened).
 // Returns null while the league has fewer than 6 played games.
 export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
@@ -59,7 +64,8 @@ export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
   const lg = (lgH + lgA) / 2;
   const gds = played.map(f => +f.homeScore - +f.awayScore);
   const mean = gds.reduce((a, b) => a + b, 0) / gds.length;
-  const sd = Math.max(5, Math.sqrt(gds.reduce((a, b) => a + (b - mean) * (b - mean), 0) / gds.length));
+  const sdRaw = Math.max(5, Math.sqrt(gds.reduce((a, b) => a + (b - mean) * (b - mean), 0) / gds.length));
+  const sd = sdRaw * SD_SCALE;
   // How strongly a team's attack/defence is pulled towards its starting point while it has few games.
   // Without a prior the starting point is the league average (K = 1: backtested on played games with
   // tools/backtest.mjs, 1 predicts clearly better than 4). With last season's strength (team.prior,
@@ -91,7 +97,7 @@ export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
   const draw = normCdf((0.5 - mu) / sd) - normCdf((-0.5 - mu) / sd);
   const homeWin = 1 - normCdf((0.5 - mu) / sd);
   const zHi = (0.5 - mu) / sd, zLo = (-0.5 - mu) / sd;
-  return { nPlayed: played.length, lgH, lgA, lg, sd, home: h, away: a, eh, ea, mu, draw, homeWin, awayWin: Math.max(0, 1 - homeWin - draw),
+  return { nPlayed: played.length, lgH, lgA, lg, sd, home: h, away: a, eh, ea, mu, sdRaw, draw, homeWin, awayWin: Math.max(0, 1 - homeWin - draw),
     zHi, zLo, cdfHi: normCdf(zHi), cdfLo: normCdf(zLo) };
 }
 export function predictMatch(homeIdx, awayIdx, teams, fixtures) {
