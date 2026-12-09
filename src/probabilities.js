@@ -54,11 +54,11 @@ function normCdf(x) {
 // log-loss 0.649 at 100%, 0.644 at 80%).
 const SD_SCALE = 0.8;
 
-// All the numbers behind a goal-model prediction (shown to the user when a coming game is opened).
+// The league-wide numbers and the per-team rating function behind every goal-model prediction.
 // Returns null while the league has fewer than 6 played games.
-export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
+function buildModel(teams, fixtures) {
   const played = fixtures.filter(f => f.played && f.homeScore != null && f.awayScore != null && !isNaN(+f.homeScore) && !isNaN(+f.awayScore));
-  if (played.length < 6 || !teams[homeIdx] || !teams[awayIdx]) return null;
+  if (played.length < 6) return null;
   const lgH = played.reduce((a, f) => a + +f.homeScore, 0) / played.length;
   const lgA = played.reduce((a, f) => a + +f.awayScore, 0) / played.length;
   const lg = (lgH + lgA) / 2;
@@ -73,9 +73,10 @@ export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
   const K = 1, K_PRIOR = 3, CARRY = 0.7;
   const rate = idx => {
     let gf = 0, ga = 0, n = 0, ra = 0, rd = 0;
+    let hn = 0, hgf = 0, hga = 0, an = 0, agf = 0, aga = 0; // home / away split, for display only
     played.forEach(f => {
-      if (f.homeIdx === idx) { gf += +f.homeScore; ga += +f.awayScore; n++; ra += +f.homeScore / lgH; rd += +f.awayScore / lgA; }
-      else if (f.awayIdx === idx) { gf += +f.awayScore; ga += +f.homeScore; n++; ra += +f.awayScore / lgA; rd += +f.homeScore / lgH; }
+      if (f.homeIdx === idx) { gf += +f.homeScore; ga += +f.awayScore; n++; ra += +f.homeScore / lgH; rd += +f.awayScore / lgA; hn++; hgf += +f.homeScore; hga += +f.awayScore; }
+      else if (f.awayIdx === idx) { gf += +f.awayScore; ga += +f.homeScore; n++; ra += +f.awayScore / lgA; rd += +f.homeScore / lgH; an++; agf += +f.awayScore; aga += +f.homeScore; }
     });
     const pr = teams[idx] && teams[idx].prior;
     const hasPrior = !!(pr && isFinite(pr.att) && isFinite(pr.def));
@@ -89,16 +90,32 @@ export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
       n, gfPg: n ? gf / n : null, gaPg: n ? ga / n : null, rawAtt, rawDef, start, hasPrior, k, w,
       att: start.att + ((n ? rawAtt : start.att) - start.att) * w,
       def: start.def + ((n ? rawDef : start.def) - start.def) * w,
+      hn, hgfPg: hn ? hgf / hn : null, hgaPg: hn ? hga / hn : null,
+      an, agfPg: an ? agf / an : null, agaPg: an ? aga / an : null,
     };
   };
-  const h = rate(homeIdx), a = rate(awayIdx);
+  return { nPlayed: played.length, lgH, lgA, lg, sdRaw, sd, rate };
+}
+
+// All the numbers behind a goal-model prediction (shown to the user when a coming game is opened).
+export function explainMatch(homeIdx, awayIdx, teams, fixtures) {
+  const m = buildModel(teams, fixtures);
+  if (!m || !teams[homeIdx] || !teams[awayIdx]) return null;
+  const { lgH, lgA, lg, sd, sdRaw } = m;
+  const h = m.rate(homeIdx), a = m.rate(awayIdx);
   const eh = lgH * h.att * a.def, ea = lgA * a.att * h.def;
   const mu = eh - ea;
   const draw = normCdf((0.5 - mu) / sd) - normCdf((-0.5 - mu) / sd);
   const homeWin = 1 - normCdf((0.5 - mu) / sd);
   const zHi = (0.5 - mu) / sd, zLo = (-0.5 - mu) / sd;
-  return { nPlayed: played.length, lgH, lgA, lg, sd, home: h, away: a, eh, ea, mu, sdRaw, draw, homeWin, awayWin: Math.max(0, 1 - homeWin - draw),
+  return { nPlayed: m.nPlayed, lgH, lgA, lg, sd, sdRaw, home: h, away: a, eh, ea, mu, draw, homeWin, awayWin: Math.max(0, 1 - homeWin - draw),
     zHi, zLo, cdfHi: normCdf(zHi), cdfLo: normCdf(zLo) };
+}
+// The numbers the goal model uses for every team of a league (the "Prediction numbers" table in the stats tab).
+export function modelStats(teams, fixtures) {
+  const m = buildModel(teams, fixtures);
+  if (!m) return null;
+  return { nPlayed: m.nPlayed, lgH: m.lgH, lgA: m.lgA, lg: m.lg, sdRaw: m.sdRaw, sd: m.sd, rows: teams.map((tm, i) => ({ id: tm.id, name: tm.name, ...m.rate(i) })) };
 }
 export function predictMatch(homeIdx, awayIdx, teams, fixtures) {
   const x = explainMatch(homeIdx, awayIdx, teams, fixtures);

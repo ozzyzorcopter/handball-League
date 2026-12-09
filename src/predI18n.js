@@ -18,6 +18,10 @@ export const PRED_NL = {
   "spread of the goal difference in all played games of this league, times 0.8 because part of that spread is already explained by team strength": "spreiding van het doelsaldo in alle gespeelde wedstrijden van deze reeks, maal 0,8 omdat een deel van die spreiding al door de sterkte van de ploegen verklaard wordt",
   "The result is assumed to follow a bell curve around the expected margin. Φ(z) is the chance that the margin ends up below z spreads from the expected one.": "Het resultaat volgt een klokvormige curve rond het verwachte verschil. Φ(z) is de kans dat het verschil uitkomt op minder dan z spreidingen van het verwachte verschil.",
   "Shown percentages are rounded; the away win takes what is left so the three add up to 100%.": "De getoonde percentages zijn afgerond; de uitwinst krijgt de rest zodat het samen 100% is.",
+  "Home games": "Thuis", "Away games": "Uit",
+  "📊 Prediction numbers": "📊 Cijfers voor de voorspelling", "Spread": "Spreiding", "Rating": "Rating",
+  "Scored per game": "Gescoord per wedstrijd", "Conceded per game": "Geslikt per wedstrijd",
+  "Scored and conceded are goals per game. Rating 1.00 = league average; attack above 1 scores more than average, defence above 1 concedes more. Few games pull a rating towards the league average (or last season's strength).": "Gescoord en geslikt zijn doelpunten per wedstrijd. Rating 1,00 = gemiddelde van de reeks; aanval boven 1 scoort meer dan gemiddeld, verdediging boven 1 slikt meer dan gemiddeld. Bij weinig wedstrijden wordt een rating naar het gemiddelde van de reeks (of de sterkte van vorig seizoen) getrokken.",
 };
 export const PRED_FR = {
   "Prediction": "Pronostic", "How this prediction is made": "Comment ce pronostic est calculé",
@@ -38,4 +42,8 @@ export const PRED_FR = {
   "spread of the goal difference in all played games of this league, times 0.8 because part of that spread is already explained by team strength": "dispersion de la différence de buts dans tous les matchs joués de cette série, fois 0,8 car une partie de cette dispersion s'explique déjà par la force des équipes",
   "The result is assumed to follow a bell curve around the expected margin. Φ(z) is the chance that the margin ends up below z spreads from the expected one.": "Le résultat suit une courbe en cloche autour de l'écart attendu. Φ(z) est la probabilité que l'écart soit inférieur à z dispersions de l'écart attendu.",
   "Shown percentages are rounded; the away win takes what is left so the three add up to 100%.": "Les pourcentages affichés sont arrondis ; la victoire extérieure prend le reste pour totaliser 100 %.",
+  "Home games": "À domicile", "Away games": "À l'extérieur",
+  "📊 Prediction numbers": "📊 Chiffres du pronostic", "Spread": "Dispersion", "Rating": "Cote",
+  "Scored per game": "Marqués par match", "Conceded per game": "Encaissés par match",
+  "Scored and conceded are goals per game. Rating 1.00 = league average; attack above 1 scores more than average, defence above 1 concedes more. Few games pull a rating towards the league average (or last season's strength).": "Marqués et encaissés sont des buts par match. Cote 1,00 = moyenne de la série ; une attaque au-dessus de 1 marque plus que la moyenne, une défense au-dessus de 1 encaisse plus. Avec peu de matchs, une cote est ramenée vers la moyenne de la série (ou la force de la saison passée).",
 };

@@ -1,7 +1,7 @@
 // modelProbs: Belgian leagues use the goal model, self-made leagues keep the settings-driven rank model.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { modelProbs, predictMatch, calcProbs, explainMatch } from "../src/probabilities.js";
+import { modelProbs, predictMatch, calcProbs, explainMatch, modelStats } from "../src/probabilities.js";
 
 const teams = [0, 1, 2].map(i => ({ id: i, name: "T" + i, points: 0 }));
 const settings = { baseWin: 47, baseDraw: 6, homeBonus: 10, rankBonus: 3 };
@@ -45,4 +45,14 @@ test("explainMatch shows the numbers behind the prediction and agrees with predi
   assert.equal(x.home.n, 4);
   assert.ok(Math.abs(x.home.w - 4 / 5) < 1e-9);   // K = 1 without a last-season prior
   assert.equal(explainMatch(0, 1, teams, played.slice(0, 3)), null);
+});
+
+test("modelStats gives the league numbers and one row per team that match explainMatch", () => {
+  const m = modelStats(teams, played);
+  assert.equal(m.rows.length, teams.length);
+  const x = explainMatch(0, 1, teams, played);
+  assert.ok(Math.abs(m.sd - x.sd) < 1e-9 && Math.abs(m.lgH - x.lgH) < 1e-9);
+  assert.ok(Math.abs(m.rows[0].att - x.home.att) < 1e-9);
+  assert.equal(m.rows[0].hn + m.rows[0].an, m.rows[0].n);
+  assert.equal(modelStats(teams, played.slice(0, 3)), null);
 });

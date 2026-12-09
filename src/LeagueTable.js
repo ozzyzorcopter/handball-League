@@ -6,6 +6,7 @@ import { calcStats } from "./standings.js";
 import { teamKey, useFollow } from "./follow.js";
 import { predictMatch } from "./probabilities.js";
 import { LeagueScorers } from "./panels.js";
+import { ModelStats } from "./ModelStats.js";
 import { ProbBar } from "./ProbBar.js";
 const { useState, useMemo } = React;
 // ── LEAGUE TABLE ──────────────────────────────────────────────────────────────
@@ -771,6 +772,7 @@ export function LeagueTable({ teams, fixtures, ranking, onTeamClick, highlightTo
               </div>
             </div>
           )}
+          <ModelStats teams={teams} fixtures={fixtures} order={rows.map(r => r.id)} />
         </>
       )}
     </div>
