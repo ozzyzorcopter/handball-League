@@ -1,0 +1,35 @@
+name: Probe game sheet (manual)
+
+# One-off diagnostic: saves the text of a match's gamesheet / roster / lineup / details pages
+# in probe/gamesheet/<id>/ and commits it, so it can be read without downloading an artifact.
+# Safe to delete the probe/ folder afterwards.
+on:
+  workflow_dispatch:
+    inputs:
+      game:
+        description: Clubee game id
+        default: "2852684"
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Probe
+        env:
+          PROBE_GAME: ${{ inputs.game }}
+        run: node .github/scripts/probe-gamesheet.js
+      - name: Commit the probe output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add probe/
+          git diff --cached --quiet && echo "No changes" || (git commit -m "chore: game sheet probe [$(date -u '+%Y-%m-%d %H:%M UTC')]" && git push)
