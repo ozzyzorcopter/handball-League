@@ -2,6 +2,7 @@
 import { ThemeSwitch } from "./theme.js";
 import { TOURNEY_NL, TOURNEY_FR } from "./tourneyI18n.js";
 import { PRED_NL, PRED_FR } from "./predI18n.js";
+import { TL_NL, TL_FR } from "./timelineI18n.js";
 const { useState, useEffect } = React;
 
 // ── LANGUAGE (NL / FR / EN) ───────────────────────────────────────────────────
@@ -221,7 +222,7 @@ function detectLang() {
   return LANGS.includes(nav) ? nav : "en";
 }
 // Tournament strings: existing keys (Teams, Team, Home, ...) keep their earlier translation.
-I18N.nl = { ...TOURNEY_NL, ...PRED_NL, ...I18N.nl }; I18N.fr = { ...TOURNEY_FR, ...PRED_FR, ...I18N.fr };
+I18N.nl = { ...TOURNEY_NL, ...PRED_NL, ...TL_NL, ...I18N.nl }; I18N.fr = { ...TOURNEY_FR, ...PRED_FR, ...TL_FR, ...I18N.fr };
 const langListeners = new Set();
 export function useLang() {
   const [lang, setLangState] = useState(detectLang);

@@ -815,6 +815,55 @@ function computeMuffins(scorers, gameIds, boxGames) {
   }
 }
 
+// ── GAME SHEET TIMELINE ─────────────────────────────────────────────────────────
+// The gamesheet page lists every event of a match: period, minute and second, type, team and player.
+// Stored compactly per game as rows [period, seconds, code, side, shirt, name(, raw type)] with side 0 = home, 1 = away.
+const SHEET_CODES = [
+  [/^goal$/i, "G"], [/^7-meter throw scored$/i, "S"], [/^7-meter throw missed$/i, "M"], [/^2'? ?exclusion$/i, "X"],
+  [/^timeout$/i, "T"], [/^yellow card$/i, "Y"], [/^red card$/i, "R"], [/^blue card$/i, "B"],
+];
+function sheetText(html) {
+  return decodeEntities(String(html || "").replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<\/(tr|p|div|li|h\d|table|section)>/gi, "\n").replace(/<\/t[dh]>/gi, " | ").replace(/<[^>]+>/g, " "))
+    .replace(/[ \t ]+/g, " ").replace(/\n\s*\n+/g, "\n").trim();
+}
+// text of the gamesheet page -> { home, away, events } (oldest event first), or null when the page has no game summary
+function parseSheetText(text) {
+  const at = text.indexOf("Game Summary");
+  if (at < 0) return null;
+  const head = text.slice(0, at).split("\n").map(l => l.trim()).filter(Boolean);
+  const sc = head.findIndex(l => /^\d+ : \d+$/.test(l));
+  const home = sc > 0 ? head[sc - 1] : null, away = sc >= 0 ? head[sc + 1] : null;
+  const lines = text.slice(at + "Game Summary".length).split("\n").map(l => l.trim()).filter(Boolean);
+  const isStart = i => /^(H|ET)\d$/.test(lines[i] || "") && /^\d+ ' \d+ ''$/.test(lines[i + 1] || "");
+  const events = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (!isStart(i)) continue;
+    const per = parseInt(lines[i].replace(/\D/g, "")) + (lines[i].startsWith("ET") ? 2 : 0);
+    const m = lines[i + 1].match(/^(\d+) ' (\d+) ''$/);
+    const label = lines[i + 2] || "";
+    const dash = label.indexOf(" - ");
+    const type = (dash >= 0 ? label.slice(0, dash) : label).trim(), team = dash >= 0 ? label.slice(dash + 3).trim() : "";
+    let j = i + 3; const extra = [];
+    while (j < lines.length && !isStart(j)) extra.push(lines[j++]);
+    const who = extra.join(" ").match(/#\s*(\d+)\s+(.*)$/);
+    const code = (SHEET_CODES.find(([re]) => re.test(type)) || [])[1] || "?";
+    const row = [per, parseInt(m[1]) * 60 + parseInt(m[2]), code, team === away && team !== home ? 1 : 0, who ? parseInt(who[1]) : null, who ? who[2].trim() : ""];
+    if (code === "?") row.push(type);
+    events.push(row);
+  }
+  events.reverse(); // the page lists the newest event first
+  return { home, away, events };
+}
+const timelineGoals = events => { const g = [0, 0]; for (const e of events) if (e[2] === "G" || e[2] === "S") g[e[3]]++; return g; };
+async function fetchGameTimeline(gameId) {
+  const url = `https://www.clubee.com/handballbelgium/games/${gameId}/gamesheet`;
+  try {
+    const html = await fetchHtmlSmart(url, h => /Game Summary/.test(h) || /<title>[^<]*- Match - /i.test(h) && /<\/html>/i.test(h));
+    return parseSheetText(sheetText(html)) || { home: null, away: null, events: [] };
+  } catch (e) { return null; } // could not fetch: try again next run
+}
+
 // ── VENUE / TRAVEL DISTANCE ─────────────────────────────────────────────────────
 // A team's home venue ("sporthal") address is shown on its game pages
 // ("Venue" section with a "Show the directions" map link). Both Apple Maps
@@ -1008,6 +1057,7 @@ function retryable(entry, f) {
 }
 const LINEUP_BACKFILL_PER_RUN = 2000; // effectively all; the time budget below is the real limit
 const LINEUP_BACKFILL_MINUTES = 20;
+const TIMELINE_MINUTES = 15;     // time budget per run for gamesheet pages (about 0.6 MB each), newest games first
 function brusselsDate(d = new Date()) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Brussels", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 }
@@ -1452,6 +1502,46 @@ async function main() {
     log(`Wrote line-ups for ${byLeague.size} league(s)`);
   } catch (e) { warn(`Could not write line-ups: ${e.message}`); }
 
+  // Match timelines (gamesheet page): newest played games first, within a time budget; data/timelines/<serieId>.json.
+  try {
+    const dir = path.join(root, "data", "timelines");
+    fs.mkdirSync(dir, { recursive: true });
+    const store = new Map(); // serieId -> { gameId: { e: rows, ok: true when the goals add up to the final score } }
+    const todo = [];
+    const today = brusselsDate();
+    for (const fed of Object.values(fresh.federations || {})) for (const lg of Object.values(fed)) {
+      const file = path.join(dir, `${lg.serieId}.json`);
+      let have = {};
+      try { have = JSON.parse(fs.readFileSync(file, "utf8")); } catch { /* none yet */ }
+      const mine = {};
+      store.set(String(lg.serieId), mine);
+      for (const f of lg.fixtures || []) {
+        if (!f.played || !f.gameId || f.homeScore == null || f.awayScore == null) continue;
+        const prev = have[f.gameId];
+        if (prev) mine[f.gameId] = prev;
+        const age = f.date ? (new Date(today) - new Date(f.date)) / 864e5 : 0;
+        // Missing, or incomplete and recent enough that Clubee may still be filling it in.
+        if (!prev || (!prev.ok && age <= 21)) todo.push({ serieId: String(lg.serieId), gameId: String(f.gameId), date: f.date || "", hs: +f.homeScore, as: +f.awayScore });
+      }
+    }
+    todo.sort((a, b) => b.date.localeCompare(a.date));
+    const deadline = Date.now() + TIMELINE_MINUTES * 60000;
+    let added = 0, tried = 0;
+    for (let i = 0; i < todo.length; i += 4) {
+      if (Date.now() > deadline) { warn(`Timelines: time budget reached, ${todo.length - i} game(s) left for the next run`); break; }
+      await Promise.all(todo.slice(i, i + 4).map(async t => {
+        tried++;
+        const got = await fetchGameTimeline(t.gameId);
+        if (!got) return;
+        const g = timelineGoals(got.events);
+        const entry = { e: got.events, ok: got.events.length > 0 && g[0] === t.hs && g[1] === t.as };
+        if (got.events.length || !store.get(t.serieId)[t.gameId]) { store.get(t.serieId)[t.gameId] = entry; added++; }
+      }));
+    }
+    for (const [id, obj] of store) if (Object.keys(obj).length) fs.writeFileSync(path.join(dir, `${id}.json`), JSON.stringify(obj));
+    log(`Timelines: ${added}/${tried} fetched this run, ${todo.length - tried} still to do`);
+  } catch (e) { warn(`Could not write timelines: ${e.message}`); }
+
   fs.writeFileSync(boxscoreCachePath, JSON.stringify(boxCache, null, 2));
   const totalCached = Object.keys(boxCache.games).length;
   log(`Boxscore cache: ${totalCached} game(s) total (was ${cachedGameCount} before this run)`);
@@ -1473,7 +1563,7 @@ async function main() {
   if (bad > 0 && bad === results.length) process.exit(1);
 }
 
-module.exports = { computeMuffins, makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
+module.exports = { sheetText, parseSheetText, timelineGoals, computeMuffins, makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
 if (require.main === module) {
   main().catch(err => { console.error(err); process.exit(1); });
 }

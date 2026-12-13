@@ -4,6 +4,7 @@ import { DATA_BASE } from "./vhvData.js";
 import { useLang } from "./i18n.js";
 import { cleanTeamName } from "./names.js";
 import { matchStamp } from "./weeks.js";
+import { MatchTimeline } from "./MatchTimeline.js";
 const { useState, useEffect } = React;
 
 const cache = new Map();   // league id -> Promise of { gameId: [homeTeam, awayTeam] } (or null)
@@ -62,6 +63,7 @@ function TeamBlock({ team, name, score, win }) {
 export function LineupSheet({ fixture, teams, leagueId, onClose }) {
   const { t } = useLang();
   const [data, setData] = useState(undefined);   // undefined = loading, null = unavailable
+  const [view, setView] = useState("lineup");     // "lineup" | "timeline"
   useEffect(() => {
     let dead = false;
     if (!leagueId || !fixture.gameId) { setData(null); return; }
@@ -77,7 +79,7 @@ export function LineupSheet({ fixture, teams, leagueId, onClose }) {
       <div className="detail-panel lu-panel" role="dialog" aria-modal="true" aria-label={t("Line-up")}>
         <div className="sheet-grip"><span /></div>
         <div className="detail-h">
-          <h3>{t("Line-up")}</h3>
+          <h3>{view === "timeline" ? t("Timeline") : t("Line-up")}</h3>
           <button className="detail-close" aria-label={t("Close")} onClick={onClose}>✕</button>
         </div>
         <div className="lu-head">
@@ -86,15 +88,21 @@ export function LineupSheet({ fixture, teams, leagueId, onClose }) {
           <span className="lu-hn">{an}</span>
         </div>
         {matchStamp(fixture) && <div className="muted lu-when">{matchStamp(fixture)}</div>}
-        {data === undefined && <div className="muted" style={{ padding: "1rem 0" }}>{t("Loading…")}</div>}
-        {data === null && <div className="muted" style={{ padding: "1rem 0" }}>{t("No line-up available for this game yet.")}</div>}
-        {data && (
+        <div className="tl-tabs" role="tablist">
+          {[["lineup", "Line-up"], ["timeline", "Timeline"]].map(([k, l]) => (
+            <button key={k} role="tab" aria-selected={view === k} className={view === k ? "on" : ""} onClick={() => setView(k)}>{t(l)}</button>
+          ))}
+        </div>
+        {view === "timeline" && <MatchTimeline fixture={fixture} leagueId={leagueId} hn={hn} an={an} />}
+        {view === "lineup" && data === undefined && <div className="muted" style={{ padding: "1rem 0" }}>{t("Loading…")}</div>}
+        {view === "lineup" && data === null && <div className="muted" style={{ padding: "1rem 0" }}>{t("No line-up available for this game yet.")}</div>}
+        {view === "lineup" && data && (
           <div className="lu-cols">
             {data[0] && <TeamBlock team={data[0]} name={hn} score={hs} win={hs > as_} />}
             {data[1] && <TeamBlock team={data[1]} name={an} score={as_} win={as_ > hs} />}
           </div>
         )}
-        <div className="muted lu-legend">G {t("goals")} · 7m {t("scored / taken")} · 🟨 {t("yellow")} · 2′ {t("2 minutes")} · 🟦 {t("blue")} · 🟥 {t("red")}</div>
+        {view === "lineup" && <div className="muted lu-legend">G {t("goals")} · 7m {t("scored / taken")} · 🟨 {t("yellow")} · 2′ {t("2 minutes")} · 🟦 {t("blue")} · 🟥 {t("red")}</div>}
       </div>
     </>
   );

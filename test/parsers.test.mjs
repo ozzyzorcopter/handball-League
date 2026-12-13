@@ -205,3 +205,17 @@ test("muffins: matches played without a card or suspension", () => {
   assert.equal(by("D").muffins, 2); assert.equal(by("D").muffinsApprox, true);
   assert.equal(by("E").muffins, undefined);
 });
+
+test("gamesheet timeline: real page text of 2852684 gives every event, oldest first, adding up to 30-28", () => {
+  const { parseSheetText, timelineGoals } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
+  const text = fs.readFileSync(new URL("./fixtures/clubee/gamesheet-2852684.txt", import.meta.url), "utf8").replace(/ /g, " ");
+  const r = parseSheetText(text);
+  assert.equal(r.home, "Roeselare D3 M VHV 1 (Senior M)");
+  assert.equal(r.events.length, 70);
+  assert.deepEqual(timelineGoals(r.events), [30, 28]);
+  assert.deepEqual(r.events[0], [1, 67, "G", 1, 15, "Q... V..."]);
+  assert.deepEqual(r.events[2], [1, 108, "Y", 1, 15, "Q... V..."]);
+  assert.deepEqual(r.events.at(-1), [2, 3540, "G", 1, 8, "A... P..."]);
+  assert.equal(r.events.filter(e => e[2] === "T").length, 4);
+  assert.equal(parseSheetText("a page without the summary"), null);
+});
