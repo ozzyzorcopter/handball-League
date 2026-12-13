@@ -780,6 +780,41 @@ async function fetchGameLineup(gameId) {
   } catch (e) { console.log(`[DBG lineup ${gameId}] page not fetched: ${e.message}`); return null; }
 }
 
+// 🧁 Muffins: one for every match a player played without a card or suspension (yellow, 2 min, blue, red).
+// The season table gives the totals (matches played, cards); the games with a line-up give the cards per game.
+// A player with no cards at all has played muffins = matches. Otherwise the line-ups tell in how many games the
+// cards fell; cards that are missing from the line-ups we have must fall in at least 1 and at most
+// "missing" further games. When that is not settled the lower number is stored with muffinsApprox = true.
+function computeMuffins(scorers, gameIds, boxGames) {
+  const box = new Map(); // "player|||club" -> { cardGames, cards }
+  for (const id of gameIds) {
+    const g = boxGames[id];
+    if (!g || !g.players) continue;
+    for (const p of g.players) {
+      if (!(p.matchesPlayed > 0)) continue;
+      const c = (p.yellowCards || 0) + (p.twoMinSuspensions || 0) + (p.blueCards || 0) + (p.redCards || 0);
+      const key = `${p.player}|||${p.club}`;
+      const e = box.get(key) || { cardGames: 0, cards: 0 };
+      if (c > 0) e.cardGames++;
+      e.cards += c;
+      box.set(key, e);
+    }
+  }
+  for (const s of scorers) {
+    delete s.muffins; delete s.muffinsApprox;
+    const mp = s.matchesPlayed;
+    if (!(mp > 0)) continue;
+    const total = (s.yellowCards || 0) + (s.twoMinSuspensions || 0) + (s.blueCards || 0) + (s.redCards || 0);
+    if (total === 0) { s.muffins = mp; continue; }
+    const b = box.get(`${s.player}|||${s.club}`) || { cardGames: 0, cards: 0 };
+    const missing = total - b.cards;
+    const lo = b.cardGames + (missing > 0 ? 1 : 0);
+    const hi = Math.min(mp, b.cardGames + Math.max(missing, 0));
+    s.muffins = Math.max(0, mp - Math.max(lo, hi));
+    if (lo !== hi) s.muffinsApprox = true;
+  }
+}
+
 // ── VENUE / TRAVEL DISTANCE ─────────────────────────────────────────────────────
 // A team's home venue ("sporthal") address is shown on its game pages
 // ("Venue" section with a "Show the directions" map link). Both Apple Maps
@@ -952,7 +987,7 @@ const FULL_REFRESH_HOURS = 20;
 // Bump when the stored league format gains new fields (kick-off times, team ids, ...):
 // every league whose saved data has an older version is re-fetched once on the next run,
 // even if it is otherwise "quiet".
-const DATA_VERSION = 6;
+const DATA_VERSION = 7;
 
 // A cached line-up is fetched again when it can still change:
 //  - the page was empty when we looked (Clubee clubs fill it in hours or days later), or
@@ -1221,6 +1256,7 @@ async function main() {
         const p = g.players.find(x => x.player === s.player && x.club === s.club);
         if (p && p.matchesPlayed > 0) s.lastGameGoals = p.goals; else delete s.lastGameGoals;   // listed with 0 matches played = did not play
       }
+      computeMuffins(scorers, playedWithGameId.map(f => f.gameId), boxCache.games);
       const topSingleGamePlayers = Array.from(playerGameLog.entries())
         .map(([key, entries]) => {
           const [player, club] = key.split("|||");
@@ -1437,7 +1473,7 @@ async function main() {
   if (bad > 0 && bad === results.length) process.exit(1);
 }
 
-module.exports = { makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
+module.exports = { computeMuffins, makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
 if (require.main === module) {
   main().catch(err => { console.error(err); process.exit(1); });
 }

@@ -22,6 +22,9 @@ export const PRED_NL = {
   "📊 Prediction numbers": "📊 Cijfers voor de voorspelling", "Spread": "Spreiding", "Rating": "Rating",
   "Scored per game": "Gescoord per wedstrijd", "Conceded per game": "Geslikt per wedstrijd",
   "Scored and conceded are goals per game. Rating 1.00 = league average; attack above 1 scores more than average, defence above 1 concedes more. Few games pull a rating towards the league average (or last season's strength).": "Gescoord en geslikt zijn doelpunten per wedstrijd. Rating 1,00 = gemiddelde van de reeks; aanval boven 1 scoort meer dan gemiddeld, verdediging boven 1 slikt meer dan gemiddeld. Bij weinig wedstrijden wordt een rating naar het gemiddelde van de reeks (of de sterkte van vorig seizoen) getrokken.",
+  "Muffins": "Muffins", "🧁 Muffins": "🧁 Muffins", "Muffins: matches played without a card or suspension": "Muffins: wedstrijden gespeeld zonder kaart of schorsing",
+  "One muffin for every match played without a card or suspension.": "Eén muffin voor elke gespeelde wedstrijd zonder kaart of schorsing.",
+  "≥ = not every line-up is known yet, so the real number can be higher.": "≥ = nog niet elke opstelling is bekend, dus het echte aantal kan hoger zijn.",
 };
 export const PRED_FR = {
   "Prediction": "Pronostic", "How this prediction is made": "Comment ce pronostic est calculé",
@@ -46,4 +49,7 @@ export const PRED_FR = {
   "📊 Prediction numbers": "📊 Chiffres du pronostic", "Spread": "Dispersion", "Rating": "Cote",
   "Scored per game": "Marqués par match", "Conceded per game": "Encaissés par match",
   "Scored and conceded are goals per game. Rating 1.00 = league average; attack above 1 scores more than average, defence above 1 concedes more. Few games pull a rating towards the league average (or last season's strength).": "Marqués et encaissés sont des buts par match. Cote 1,00 = moyenne de la série ; une attaque au-dessus de 1 marque plus que la moyenne, une défense au-dessus de 1 encaisse plus. Avec peu de matchs, une cote est ramenée vers la moyenne de la série (ou la force de la saison passée).",
+  "Muffins": "Muffins", "🧁 Muffins": "🧁 Muffins", "Muffins: matches played without a card or suspension": "Muffins : matchs joués sans carton ni exclusion",
+  "One muffin for every match played without a card or suspension.": "Un muffin pour chaque match joué sans carton ni exclusion.",
+  "≥ = not every line-up is known yet, so the real number can be higher.": "≥ = toutes les compositions ne sont pas encore connues, le vrai nombre peut donc être plus élevé.",
 };

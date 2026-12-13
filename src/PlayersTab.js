@@ -33,6 +33,7 @@ export function PlayersTab({ scorers, teams, aliases }) {
     two: list.some(s => s.twoMinSuspensions > 0),
     bc: list.some(s => s.blueCards > 0),
     rc: list.some(s => s.redCards > 0),
+    muf: list.some(s => s.muffins != null),
   };
 
   const clubs = useMemo(() => [...new Set(list.map(s => s.club).filter(Boolean))].sort((x, y) => x.localeCompare(y)), [list]);
@@ -45,6 +46,7 @@ export function PlayersTab({ scorers, teams, aliases }) {
       return { ...s, g, last: (mode === "overall" || mode === "all") ? s.lastGameGoals : null };
     });
     if (mode === "open" || mode === "seven") r = r.filter(s => s.g > 0);
+    if (mode === "muffins") r = r.filter(s => s.muffins != null);
     if (mode === "cards") r = r.filter(s => s.yellowCards > 0 || s.twoMinSuspensions > 0 || s.blueCards > 0 || s.redCards > 0);
     return r;
   }, [list, mode]);
@@ -53,6 +55,7 @@ export function PlayersTab({ scorers, teams, aliases }) {
     g: s => s.g, mp: s => num(s.matchesPlayed), avg: s => (s.matchesPlayed > 0 ? s.g / s.matchesPlayed : 0),
     seven: s => num(s.sevenMScored), yc: s => num(s.yellowCards), two: s => num(s.twoMinSuspensions),
     bc: s => num(s.blueCards), rc: s => num(s.redCards),
+    muf: s => (s.muffins != null ? s.muffins : -1),
   };
   const view = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -61,6 +64,8 @@ export function PlayersTab({ scorers, teams, aliases }) {
     if (sort) {
       const f = get[sort.key];
       r = [...r].sort((x, y) => (sort.dir === "asc" ? f(x) - f(y) : f(y) - f(x)) || byName(x, y));
+    } else if (mode === "muffins") {
+      r = [...r].sort((x, y) => get.muf(y) - get.muf(x) || get.mp(y) - get.mp(x) || y.g - x.g || byName(x, y));
     } else if (mode === "cards") {
       r = [...r].sort((x, y) => get.two(y) - get.two(x) || get.yc(y) - get.yc(x) || get.rc(y) - get.rc(x) || get.bc(y) - get.bc(x) || byName(x, y));
     } else {
@@ -78,13 +83,13 @@ export function PlayersTab({ scorers, teams, aliases }) {
 
   // Which columns the current chip shows: overall = everything, a chip = only its own stat.
   const showAll = mode === "overall";
-  const showG = mode !== "cards";
+  const showG = mode !== "cards" && mode !== "muffins";
   const showCards = showAll || mode === "cards";
   const sh = {
-    mp: cols.mp && showAll, seven: cols.seven && showAll,
+    mp: cols.mp && (showAll || mode === "muffins"), muf: cols.muf && (showAll || mode === "muffins"), seven: cols.seven && showAll,
     yc: cols.yc && showCards, two: cols.two && showCards, bc: cols.bc && showCards, rc: cols.rc && showCards,
   };
-  const chips = [["overall", "Overall"], ["all", "All goals"], ...(hasSeven ? [["open", "Excl. 7m"], ["seven", "7m only"]] : []), ...(hasCards ? [["cards", "Cards & suspensions"]] : [])];
+  const chips = [["overall", "Overall"], ["all", "All goals"], ...(hasSeven ? [["open", "Excl. 7m"], ["seven", "7m only"]] : []), ...(hasCards ? [["cards", "Cards & suspensions"]] : []), ...(cols.muf ? [["muffins", "🧁 Muffins"]] : [])];
   const MAX = 25;
   const shown = expanded ? view : view.slice(0, MAX);
   const gTitle = mode === "open" ? "Goals excluding 7m" : mode === "seven" ? "7m goals" : "Goals (goals in last game)";
@@ -122,10 +127,11 @@ export function PlayersTab({ scorers, teams, aliases }) {
       </div>
 
       <div className="mini-box" style={{ marginTop: ".8rem" }}>
-        <div className="mini-ttl" style={{ color: mode === "cards" ? "#f87171" : "#fbbf24", marginBottom: ".6rem" }}>
-          {mode === "cards" ? "🟨 " + t("Cards & suspensions") : "⚽ " + t(mode === "open" ? "Goals excluding 7m" : mode === "seven" ? "7m goals" : "Players")}
+        <div className="mini-ttl" style={{ color: mode === "cards" ? "#f87171" : mode === "muffins" ? "#f59e0b" : "#fbbf24", marginBottom: ".6rem" }}>
+          {mode === "muffins" ? "🧁 " + t("Muffins") : mode === "cards" ? "🟨 " + t("Cards & suspensions") : "⚽ " + t(mode === "open" ? "Goals excluding 7m" : mode === "seven" ? "7m goals" : "Players")}
           <span className="muted" style={{ fontWeight: 400, fontSize: ".72rem", marginLeft: ".5rem" }}>{view.length}</span>
         </div>
+        {mode === "muffins" && <div className="muted" style={{ fontSize: ".72rem", margin: "-.3rem 0 .6rem", lineHeight: 1.4 }}>{t("One muffin for every match played without a card or suspension.")} {t("≥ = not every line-up is known yet, so the real number can be higher.")}</div>}
         {view.length === 0 ? (
           <div className="muted" style={{ fontSize: ".8rem" }}>{t("No players match.")}</div>
         ) : (
@@ -137,7 +143,8 @@ export function PlayersTab({ scorers, teams, aliases }) {
                   <th className="tl">{t("Player")}</th>
                   {showG && <Th k="g" cls="tpts" title={gTitle}>G</Th>}
                   {sh.mp && <Th k="mp" title="Matches played">MP</Th>}
-                  {sh.mp && <Th k="avg" title="Goals per game">Avg</Th>}
+                  {sh.mp && !(mode === "muffins") && <Th k="avg" title="Goals per game">Avg</Th>}
+                  {sh.muf && <Th k="muf" title="Muffins: matches played without a card or suspension">🧁</Th>}
                   {sh.seven && <Th k="seven" title="7m scored / attempted">7m</Th>}
                   {sh.yc && <Th k="yc" title="Yellow cards">🟨</Th>}
                   {sh.two && <Th k="two" title="2-minute suspensions">2'</Th>}
@@ -160,7 +167,8 @@ export function PlayersTab({ scorers, teams, aliases }) {
                       </td>
                     )}
                     {sh.mp && <td>{s.matchesPlayed > 0 ? s.matchesPlayed : ""}</td>}
-                    {sh.mp && <td>{s.matchesPlayed > 0 ? (s.g / s.matchesPlayed).toFixed(2) : ""}</td>}
+                    {sh.mp && !(mode === "muffins") && <td>{s.matchesPlayed > 0 ? (s.g / s.matchesPlayed).toFixed(2) : ""}</td>}
+                    {sh.muf && <td className={mode === "muffins" ? "tpts" : undefined} style={mode === "muffins" ? { color: "#f59e0b" } : undefined}>{s.muffins != null ? (s.muffinsApprox ? "≥" : "") + s.muffins : ""}</td>}
                     {sh.seven && <td>{(s.sevenMScored > 0 || s.sevenMMissed > 0) ? `${s.sevenMScored || 0}/${(s.sevenMScored || 0) + (s.sevenMMissed || 0)}` : ""}</td>}
                     {sh.yc && <td>{s.yellowCards > 0 ? s.yellowCards : ""}</td>}
                     {sh.two && <td>{s.twoMinSuspensions > 0 ? s.twoMinSuspensions : ""}</td>}

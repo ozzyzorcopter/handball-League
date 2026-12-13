@@ -7,7 +7,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { createRequire } from "node:module";
-const { parseStatsHtml, parseLineupHtml, parseLineupFull, parseStandingsHtml, parseGamesHtml, extractFlightGames, extractGameTimes, fixturesFromFlight } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
+const { computeMuffins, parseStatsHtml, parseLineupHtml, parseLineupFull, parseStandingsHtml, parseGamesHtml, extractFlightGames, extractGameTimes, fixturesFromFlight } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
 
 const standingsHtml = `<table><tbody>
 <tr><th>#</th><th>Club</th></tr>
@@ -181,4 +181,27 @@ test("a link to a game sub page still starts a card", () => {
   const { fixtures } = parseGamesHtml(card(7, "Club A", "Club B"), rank, new Map());
   assert.equal(fixtures.length, 1);
   assert.deepEqual([fixtures[0].gameId, fixtures[0].homeScore, fixtures[0].awayScore], ["7", 10, 8]);
+});
+
+test("muffins: matches played without a card or suspension", () => {
+  const P = (player, mp, yc, two) => ({ player, club: "C", matchesPlayed: mp, yellowCards: yc, twoMinSuspensions: two, blueCards: 0, redCards: 0 });
+  const box = {
+    g1: { players: [P("A", 1, 0, 1), P("B", 1, 1, 0), P("D", 1, 0, 0)] },
+    g2: { players: [P("A", 1, 1, 1), P("B", 1, 0, 0), P("D", 1, 0, 0)] },
+    g3: { players: [P("A", 1, 0, 0), P("B", 1, 0, 0), P("D", 1, 0, 0)] },
+  };
+  const scorers = [
+    P("A", 3, 1, 2),   // cards in g1 and g2 only (3 cards seen in the box): 1 muffin, exact
+    P("B", 5, 1, 0),   // 3 line-ups known, 5 games played, the one card is in g1: 4 muffins
+    P("C", 4, 0, 0),   // no cards at all: 4 muffins
+    P("D", 4, 2, 0),   // 2 cards, none in the line-ups we have: 1 or 2 games with cards -> at least 2 muffins, approximate
+    P("E", 0, 0, 0),   // did not play
+  ];
+  computeMuffins(scorers, ["g1", "g2", "g3"], box);
+  const by = n => scorers.find(s => s.player === n);
+  assert.equal(by("A").muffins, 1); assert.equal(by("A").muffinsApprox, undefined);
+  assert.equal(by("B").muffins, 4); assert.equal(by("B").muffinsApprox, undefined);
+  assert.equal(by("C").muffins, 4);
+  assert.equal(by("D").muffins, 2); assert.equal(by("D").muffinsApprox, true);
+  assert.equal(by("E").muffins, undefined);
 });
