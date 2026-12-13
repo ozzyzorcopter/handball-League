@@ -306523,6 +306523,13 @@
         }
       ]
     },
+    "2849755": {
+      "date": "2026-12-12",
+      "leagueId": "18710",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
     "2849761": {
       "date": "2026-09-12",
       "leagueId": "18710",
@@ -370512,7 +370519,7 @@
       "leagueId": "18712",
       "players": [],
       "failed": true,
-      "tries": 192
+      "tries": 193
     },
     "2850066": {
       "date": "2026-09-12",
@@ -473237,7 +473244,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 96
+      "tries": 97
     },
     "2850400": {
       "date": "2026-11-21",
@@ -490316,6 +490323,13 @@
         }
       ]
     },
+    "2850459": {
+      "date": "2026-12-12",
+      "leagueId": "18715",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
     "2850461": {
       "date": "2026-10-17",
       "leagueId": "18715",
@@ -494460,7 +494474,7 @@
       "leagueId": "18715",
       "players": [],
       "failed": true,
-      "tries": 27
+      "tries": 28
     },
     "2850485": {
       "date": "2026-09-12",
@@ -519310,7 +519324,7 @@
       "leagueId": "18723",
       "players": [],
       "failed": true,
-      "tries": 13
+      "tries": 14
     },
     "2850583": {
       "date": "2026-09-06",
@@ -591772,7 +591786,7 @@
       "leagueId": "18718",
       "players": [],
       "failed": true,
-      "tries": 49
+      "tries": 50
     },
     "2850784": {
       "date": "2026-09-27",
@@ -622999,7 +623013,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 188
+      "tries": 189
     },
     "2850855": {
       "date": "2026-09-12",
@@ -652386,7 +652400,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 215
+      "tries": 216
     },
     "2850920": {
       "date": "2026-09-05",
@@ -757364,7 +757378,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 192
+      "tries": 193
     },
     "2851359": {
       "date": "2026-09-20",
@@ -768201,7 +768215,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 144
+      "tries": 145
     },
     "2851379": {
       "date": "2026-09-12",
@@ -796923,7 +796937,7 @@
       "leagueId": "18729",
       "players": [],
       "failed": true,
-      "tries": 3
+      "tries": 4
     },
     "2851444": {
       "date": "2026-09-20",
@@ -817148,7 +817162,7 @@
       "leagueId": "18713",
       "players": [],
       "failed": true,
-      "tries": 32
+      "tries": 33
     },
     "2851497": {
       "date": "2026-12-12",
@@ -952370,6 +952384,475 @@
         }
       ]
     },
+    "2852082": {
+      "date": "2026-12-13",
+      "leagueId": "18740",
+      "players": [
+        {
+          "player": "Tony Braham",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lea Grandry",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Roman Poncin",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emilie Fontaine",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Thao Lambert",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sonam Colin",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Léo Vivroux",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nelson Pirard",
+          "club": "Sprimont U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Louis Demonceau",
+          "club": "Sprimont U14 Lg",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Thomas Bodson",
+          "club": "Sprimont U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Mathieu Fontaine",
+          "club": "Sprimont U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Charly Demonceau",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Maori Budroni",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Augustin Chapeau",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Léo Reenaers",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Menyar Menchaoui",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Judith Hossay",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Bastien Roland",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Aldo Bisconti Crivanos",
+          "club": "Union Beynoise U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Sprimont U14 Lg",
+          "players": [
+            {
+              "n": 1,
+              "name": "Tony Braham",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 2,
+              "name": "Lea Grandry",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "Roman Poncin",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Emilie Fontaine",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Thao Lambert",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Sonam Colin",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Léo Vivroux",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Nelson Pirard",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Louis Demonceau",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Thomas Bodson",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Mathieu Fontaine",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Stéphane Grandry",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
+        },
+        {
+          "club": "Union Beynoise U14 Lg",
+          "players": [
+            {
+              "n": 2,
+              "name": "Charly Demonceau",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "Maori Budroni",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Augustin Chapeau",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Léo Reenaers",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Menyar Menchaoui",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Judith Hossay",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Bastien Roland",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Aldo Bisconti Crivanos",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Caroline Fohn",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
+        }
+      ]
+    },
     "2852083": {
       "date": "2026-09-12",
       "leagueId": "18740",
@@ -955310,6 +955793,571 @@
             }
           ],
           "staff": [],
+          "captain": ""
+        }
+      ]
+    },
+    "2852089": {
+      "date": "2026-12-13",
+      "leagueId": "18740",
+      "players": [
+        {
+          "player": "Hugo DECLERCQ",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Florian Loré",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Astou CAMARA",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Radon Marlaire",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "M... P...",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Antonio MAINARDI",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sandro Ressaissi",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Alessandro Castrogiovanni",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Maxime Peterkenne",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Julio Busuito",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Maher ABID",
+          "club": "Flémalle U14 Lg",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jil Erler",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ida Kever",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Robin Leleux",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Oscar Müllem",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jule Bong",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Stian Raaff",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Fabian Münch",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Josua Luchte",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Silvio Koch",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lévio Van de Voorde",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Leni Dethier",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Julian Delnoy",
+          "club": "Eupen U14 Lg 2",
+          "goals": 0,
+          "matchesPlayed": 0,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Flémalle U14 Lg",
+          "players": [
+            {
+              "n": 1,
+              "name": "Hugo DECLERCQ",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Florian Loré",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 6,
+              "name": "Astou CAMARA",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Radon Marlaire",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "M... P...",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Antonio MAINARDI",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 11,
+              "name": "Sandro Ressaissi",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Alessandro Castrogiovanni",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Maxime Peterkenne",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "Julio Busuito",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Maher ABID",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Constant Tordi",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
+        },
+        {
+          "club": "Eupen U14 Lg 2",
+          "players": [
+            {
+              "n": 2,
+              "name": "Jil Erler",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Ida Kever",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Robin Leleux",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Oscar Müllem",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Jule Bong",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Stian Raaff",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Fabian Münch",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 17,
+              "name": "Josua Luchte",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Silvio Koch",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 27,
+              "name": "Lévio Van de Voorde",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 34,
+              "name": "Leni Dethier",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 35,
+              "name": "Julian Delnoy",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Sébastien Münch",
+              "role": "Head Coach"
+            },
+            {
+              "name": "O... L...",
+              "role": "Head Coach"
+            }
+          ],
           "captain": ""
         }
       ]
@@ -974910,7 +975958,7 @@
       "leagueId": "18740",
       "players": [],
       "failed": true,
-      "tries": 48
+      "tries": 49
     },
     "2852139": {
       "date": "2026-09-12",
@@ -1185947,7 +1186995,7 @@
       "leagueId": "18723",
       "players": [],
       "failed": true,
-      "tries": 6
+      "tries": 7
     },
     "2952327": {
       "date": "2026-11-29",
@@ -1198809,7 +1199857,7 @@
       "leagueId": "18734",
       "players": [],
       "failed": true,
-      "tries": 49
+      "tries": 50
     },
     "3012894": {
       "date": "2026-12-05",
@@ -1209245,21 +1210293,21 @@
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 121
+      "tries": 122
     },
     "3053562": {
       "date": "2027-01-23",
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 121
+      "tries": 122
     },
     "3053564": {
       "date": "2027-01-30",
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 121
+      "tries": 122
     },
     "3054152": {
       "date": "2026-01-16",
