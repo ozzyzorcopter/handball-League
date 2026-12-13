@@ -823,9 +823,16 @@ const SHEET_CODES = [
   [/^timeout$/i, "T"], [/^yellow card$/i, "Y"], [/^red card$/i, "R"], [/^blue card$/i, "B"],
 ];
 function sheetText(html) {
-  return decodeEntities(String(html || "").replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<\/(tr|p|div|li|h\d|table|section)>/gi, "\n").replace(/<\/t[dh]>/gi, " | ").replace(/<[^>]+>/g, " "))
-    .replace(/[ \t ]+/g, " ").replace(/\n\s*\n+/g, "\n").trim();
+  // Not decodeEntities(): that one flattens every line break, and the parser needs them.
+  const named = { amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">" };
+  return String(html || "").replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<\/(tr|p|div|li|h\d|table|section)>/gi, "\n").replace(/<\/t[dh]>/gi, " | ").replace(/<[^>]+>/g, " ")
+    .replace(/&(?:#x([0-9a-f]+)|#(\d+)|([a-z]+));/gi, (m, hex, dec, name) => {
+      if (hex) return String.fromCodePoint(parseInt(hex, 16));
+      if (dec) return String.fromCodePoint(parseInt(dec, 10));
+      return Object.prototype.hasOwnProperty.call(named, name.toLowerCase()) ? named[name.toLowerCase()] : " ";
+    })
+    .replace(/[ \t\u00a0]+/g, " ").replace(/\n\s*\n+/g, "\n").trim();
 }
 // text of the gamesheet page -> { home, away, events } (oldest event first), or null when the page has no game summary
 function parseSheetText(text) {
@@ -862,6 +869,52 @@ async function fetchGameTimeline(gameId) {
     const html = await fetchHtmlSmart(url, h => /Game Summary/.test(h) || /<title>[^<]*- Match - /i.test(h) && /<\/html>/i.test(h));
     return parseSheetText(sheetText(html)) || { home: null, away: null, events: [] };
   } catch (e) { return null; } // could not fetch: try again next run
+}
+
+// Fetches missing match timelines for played games and writes data/timelines/<serieId>.json.
+// leagues: [{ serieId, fixtures }]. Used by the normal fetch (small budget) and by backfill-timelines.js (long budget).
+async function fillTimelines(leagues, minutes) {
+  const dir = path.join(root, "data", "timelines");
+  fs.mkdirSync(dir, { recursive: true });
+  const store = new Map(); // serieId -> { gameId: { e: rows, ok: goals add up to the final score, v: parser version } }
+  const todo = [];
+  const today = brusselsDate();
+  for (const lg of leagues) {
+    const file = path.join(dir, `${lg.serieId}.json`);
+    let have = {};
+    try { have = JSON.parse(fs.readFileSync(file, "utf8")); } catch { /* none yet */ }
+    const mine = {};
+    store.set(String(lg.serieId), mine);
+    for (const f of lg.fixtures || []) {
+      if (!f.played || !f.gameId || f.homeScore == null || f.awayScore == null) continue;
+      const prev = have[f.gameId];
+      if (prev) mine[f.gameId] = prev;
+      const age = f.date ? (new Date(today) - new Date(f.date)) / 864e5 : 0;
+      // Missing; or an empty entry from an older parser (v < 2); or incomplete and recent enough that Clubee may still be filling it in.
+      const stale = prev && !(prev.e && prev.e.length) && prev.v !== 2;
+      if (!prev || stale || (!prev.ok && age <= 21)) todo.push({ serieId: String(lg.serieId), gameId: String(f.gameId), date: f.date || "", hs: +f.homeScore, as: +f.awayScore });
+    }
+  }
+  todo.sort((a, b) => b.date.localeCompare(a.date));
+  const save = () => { for (const [id, obj] of store) if (Object.keys(obj).length) fs.writeFileSync(path.join(dir, `${id}.json`), JSON.stringify(obj)); };
+  const deadline = Date.now() + minutes * 60000;
+  let added = 0, tried = 0, withEvents = 0;
+  for (let i = 0; i < todo.length; i += 4) {
+    if (Date.now() > deadline) { warn(`Timelines: time budget reached, ${todo.length - i} game(s) left for the next run`); break; }
+    await Promise.all(todo.slice(i, i + 4).map(async t => {
+      tried++;
+      const got = await fetchGameTimeline(t.gameId);
+      if (!got) return;
+      const g = timelineGoals(got.events);
+      const entry = { e: got.events, ok: got.events.length > 0 && g[0] === t.hs && g[1] === t.as, v: 2 };
+      const had = store.get(t.serieId)[t.gameId];
+      if (entry.e.length || !(had && had.e && had.e.length)) { store.get(t.serieId)[t.gameId] = entry; added++; }
+      if (entry.e.length) withEvents++;
+    }));
+    if (tried % 200 < 4) { save(); log(`Timelines: ${tried}/${todo.length} tried, ${withEvents} with events`); }
+  }
+  save();
+  log(`Timelines: ${added}/${tried} fetched this run (${withEvents} with events), ${todo.length - tried} still to do`);
 }
 
 // ── VENUE / TRAVEL DISTANCE ─────────────────────────────────────────────────────
@@ -1504,42 +1557,7 @@ async function main() {
 
   // Match timelines (gamesheet page): newest played games first, within a time budget; data/timelines/<serieId>.json.
   try {
-    const dir = path.join(root, "data", "timelines");
-    fs.mkdirSync(dir, { recursive: true });
-    const store = new Map(); // serieId -> { gameId: { e: rows, ok: true when the goals add up to the final score } }
-    const todo = [];
-    const today = brusselsDate();
-    for (const fed of Object.values(fresh.federations || {})) for (const lg of Object.values(fed)) {
-      const file = path.join(dir, `${lg.serieId}.json`);
-      let have = {};
-      try { have = JSON.parse(fs.readFileSync(file, "utf8")); } catch { /* none yet */ }
-      const mine = {};
-      store.set(String(lg.serieId), mine);
-      for (const f of lg.fixtures || []) {
-        if (!f.played || !f.gameId || f.homeScore == null || f.awayScore == null) continue;
-        const prev = have[f.gameId];
-        if (prev) mine[f.gameId] = prev;
-        const age = f.date ? (new Date(today) - new Date(f.date)) / 864e5 : 0;
-        // Missing, or incomplete and recent enough that Clubee may still be filling it in.
-        if (!prev || (!prev.ok && age <= 21)) todo.push({ serieId: String(lg.serieId), gameId: String(f.gameId), date: f.date || "", hs: +f.homeScore, as: +f.awayScore });
-      }
-    }
-    todo.sort((a, b) => b.date.localeCompare(a.date));
-    const deadline = Date.now() + TIMELINE_MINUTES * 60000;
-    let added = 0, tried = 0;
-    for (let i = 0; i < todo.length; i += 4) {
-      if (Date.now() > deadline) { warn(`Timelines: time budget reached, ${todo.length - i} game(s) left for the next run`); break; }
-      await Promise.all(todo.slice(i, i + 4).map(async t => {
-        tried++;
-        const got = await fetchGameTimeline(t.gameId);
-        if (!got) return;
-        const g = timelineGoals(got.events);
-        const entry = { e: got.events, ok: got.events.length > 0 && g[0] === t.hs && g[1] === t.as };
-        if (got.events.length || !store.get(t.serieId)[t.gameId]) { store.get(t.serieId)[t.gameId] = entry; added++; }
-      }));
-    }
-    for (const [id, obj] of store) if (Object.keys(obj).length) fs.writeFileSync(path.join(dir, `${id}.json`), JSON.stringify(obj));
-    log(`Timelines: ${added}/${tried} fetched this run, ${todo.length - tried} still to do`);
+    await fillTimelines(Object.values(fresh.federations || {}).flatMap(fed => Object.values(fed)), TIMELINE_MINUTES);
   } catch (e) { warn(`Could not write timelines: ${e.message}`); }
 
   fs.writeFileSync(boxscoreCachePath, JSON.stringify(boxCache, null, 2));
@@ -1563,7 +1581,7 @@ async function main() {
   if (bad > 0 && bad === results.length) process.exit(1);
 }
 
-module.exports = { sheetText, parseSheetText, timelineGoals, computeMuffins, makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
+module.exports = { fillTimelines, sheetText, parseSheetText, timelineGoals, computeMuffins, makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
 if (require.main === module) {
   main().catch(err => { console.error(err); process.exit(1); });
 }

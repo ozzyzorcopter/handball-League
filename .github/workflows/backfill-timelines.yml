@@ -1,0 +1,48 @@
+name: Backfill match timelines
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Time budget in minutes (the job stops itself after this; max 330)"
+        type: string
+        default: "300"
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  backfill:
+    # Own group, so the regular fetch runs never cancel it (and it never cancels them).
+    concurrency:
+      group: backfill-timelines
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Fetch missing timelines
+        env:
+          MINUTES: ${{ inputs.minutes }}
+        run: node .github/scripts/backfill-timelines.js
+
+      # Runs even if the job is cancelled or fails, so what was fetched is kept.
+      # The regular fetch pushes to the same branch, so rebase before pushing.
+      - name: Commit timelines
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/timelines
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "chore: backfill timelines [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "$(git rev-parse --abbrev-ref HEAD)" && git push && exit 0
+            sleep 5
+          done
+          exit 1

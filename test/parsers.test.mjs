@@ -219,3 +219,16 @@ test("gamesheet timeline: real page text of 2852684 gives every event, oldest fi
   assert.equal(r.events.filter(e => e[2] === "T").length, 4);
   assert.equal(parseSheetText("a page without the summary"), null);
 });
+
+test("gamesheet timeline: the same page as HTML (one <div> per line) gives the same events as the converted text", () => {
+  const { sheetText, parseSheetText } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
+  const text = fs.readFileSync(new URL("./fixtures/clubee/gamesheet-2852684.txt", import.meta.url), "utf8").replace(/ /g, " ");
+  const esc = l => l.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/'/g, "&#x27;");
+  const html = "<html><head><style>.a{}</style><script>var x=1;</script></head><body>" +
+    text.split("\n").map(l => `<div><span>${esc(l)}</span></div>`).join("") + "</body></html>";
+  const a = parseSheetText(text), b = parseSheetText(sheetText(html));
+  assert.ok(b, "page with a Game Summary must parse");
+  assert.equal(b.events.length, 70);
+  assert.deepEqual(b.events, a.events);
+  assert.equal(b.home, a.home);
+});
