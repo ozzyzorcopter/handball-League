@@ -11,6 +11,7 @@
 const DATE = /^\d{4}-\d{2}-\d{2}/;
 const WINDOW_GAP = 6;
 const LATE_NAMES = { 1: "Final", 2: "Semi-finals", 4: "Quarter-finals", 8: "Round of 16" };
+const LATE_ORDER = ["Round of 16", "Quarter-finals", "Semi-finals", "Final"], LATE_SIZES = [8, 4, 2, 1];
 const EARLY_NAMES = { 1: "1/16 finals", 2: "1/32 finals", 3: "1/64 finals" };
 
 function dayNum(d) {
@@ -67,6 +68,13 @@ export function buildCupRounds(fixtures) {
     }
   }
   if (lateRounds[0] && !lateRounds[0].key && lateRounds[0].list.length === 8) lateRounds[0].key = "Round of 16";
+  // The federation bracket always starts at the 1/8 finals. A first window that the count-based naming did not
+  // call "Round of 16" (for example a single game already published, which looked like a Final) is named by
+  // position instead, when the window sizes fit the bracket (8, 4, 2, 1 games at most).
+  if (lateRounds.length && lateRounds.length <= LATE_ORDER.length && lateRounds[0].key !== "Round of 16"
+      && lateRounds.every((r, i) => r.list.length <= LATE_SIZES[i])) {
+    lateRounds.forEach((r, i) => { r.key = LATE_ORDER[i]; });
+  }
   lateRounds.forEach((r, i) => { if (!r.key) r.key = "Round " + (i + 1); });
 
   // Qualifying rounds: stage counted backwards from the federation rounds
