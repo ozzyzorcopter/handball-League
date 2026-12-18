@@ -312703,7 +312703,7 @@
       "leagueId": "18710",
       "players": [],
       "failed": true,
-      "tries": 1
+      "tries": 2
     },
     "2849761": {
       "date": "2026-09-12",
@@ -378325,7 +378325,7 @@
       "leagueId": "18712",
       "players": [],
       "failed": true,
-      "tries": 243
+      "tries": 244
     },
     "2850066": {
       "date": "2026-09-12",
@@ -481050,7 +481050,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 145
+      "tries": 146
     },
     "2850400": {
       "date": "2026-11-21",
@@ -498134,7 +498134,7 @@
       "leagueId": "18715",
       "players": [],
       "failed": true,
-      "tries": 8
+      "tries": 9
     },
     "2850461": {
       "date": "2026-10-17",
@@ -502616,7 +502616,7 @@
       "leagueId": "18715",
       "players": [],
       "failed": true,
-      "tries": 35
+      "tries": 36
     },
     "2850485": {
       "date": "2026-09-12",
@@ -600558,7 +600558,7 @@
       "leagueId": "18718",
       "players": [],
       "failed": true,
-      "tries": 51
+      "tries": 52
     },
     "2850784": {
       "date": "2026-09-27",
@@ -631785,7 +631785,7 @@
       "leagueId": "18720",
       "players": [],
       "failed": true,
-      "tries": 237
+      "tries": 238
     },
     "2850855": {
       "date": "2026-09-12",
@@ -766150,7 +766150,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 197
+      "tries": 198
     },
     "2851359": {
       "date": "2026-09-20",
@@ -776987,7 +776987,7 @@
       "leagueId": "18716",
       "players": [],
       "failed": true,
-      "tries": 149
+      "tries": 150
     },
     "2851379": {
       "date": "2026-09-12",
@@ -806382,7 +806382,7 @@
       "leagueId": "18729",
       "players": [],
       "failed": true,
-      "tries": 4
+      "tries": 5
     },
     "2851444": {
       "date": "2026-09-20",
@@ -826607,7 +826607,7 @@
       "leagueId": "18713",
       "players": [],
       "failed": true,
-      "tries": 39
+      "tries": 40
     },
     "2851497": {
       "date": "2026-12-12",
@@ -990900,7 +990900,7 @@
       "leagueId": "18740",
       "players": [],
       "failed": true,
-      "tries": 97
+      "tries": 98
     },
     "2852138": {
       "date": "2026-12-13",
@@ -1188922,6 +1188922,13 @@
         }
       ]
     },
+    "2853814": {
+      "date": "2026-12-13",
+      "leagueId": "18745",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
     "2853855": {
       "date": "2026-09-19",
       "leagueId": "18744",
@@ -1203490,7 +1203497,7 @@
       "leagueId": "18723",
       "players": [],
       "failed": true,
-      "tries": 7
+      "tries": 8
     },
     "2952327": {
       "date": "2026-11-29",
@@ -1216352,7 +1216359,7 @@
       "leagueId": "18734",
       "players": [],
       "failed": true,
-      "tries": 51
+      "tries": 52
     },
     "3012894": {
       "date": "2026-12-05",
@@ -1218265,12 +1218272,2135 @@
         }
       ]
     },
+    "3018554": {
+      "date": "2026-11-07",
+      "leagueId": "18701",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
     "3018555": {
       "date": "2026-11-05",
       "leagueId": "18701",
       "players": [],
       "failed": true,
       "tries": 7
+    },
+    "3018556": {
+      "date": "2026-11-05",
+      "leagueId": "18701",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
+    "3018557": {
+      "date": "2026-11-07",
+      "leagueId": "18701",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
+    "3018558": {
+      "date": "2026-11-07",
+      "leagueId": "18701",
+      "players": [],
+      "failed": true,
+      "tries": 1
+    },
+    "3018559": {
+      "date": "2026-11-08",
+      "leagueId": "18701",
+      "players": [
+        {
+          "player": "Alexia Theodosiadis",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nina Thevissen",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lucie Babendreyer",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Célina Gehlen",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lea Hennen",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Marie Amormino",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 11,
+          "matchesPlayed": 1,
+          "sevenMScored": 6,
+          "sevenMMissed": 1,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Dana Neicken",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "N... K...",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lina Greven",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Delia Hirschberg",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Carole Metzler",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nike Meyer",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jil Reuter",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Kaye Kriescher",
+          "club": "Eynatten-Raeren Cup W",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Khaty Ikalulu",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "L... V...",
+          "club": "AtomiX Cup W",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sien Buelens",
+          "club": "AtomiX Cup W",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Geertje Hutsebaut",
+          "club": "AtomiX Cup W",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Padmé Van Nieuwenbergh",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jana Stroobants",
+          "club": "AtomiX Cup W",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ona Vanrusselt",
+          "club": "AtomiX Cup W",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Romy Hayette",
+          "club": "AtomiX Cup W",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Hanne Zwaenepoel",
+          "club": "AtomiX Cup W",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emma Henderix",
+          "club": "AtomiX Cup W",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Mirre Leheu",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Femke Buelens",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jente Vertommen",
+          "club": "AtomiX Cup W",
+          "goals": 8,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Katell Cornu",
+          "club": "AtomiX Cup W",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Vanessa Verhelst",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Eynatten-Raeren Cup W",
+          "players": [
+            {
+              "n": 1,
+              "name": "Alexia Theodosiadis",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "Nina Thevissen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Lucie Babendreyer",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Célina Gehlen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Lea Hennen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 11,
+              "name": "Marie Amormino",
+              "g": 11,
+              "s7": 6,
+              "m7": 1,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Dana Neicken",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "N... K...",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Lina Greven",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Delia Hirschberg",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 22,
+              "name": "Carole Metzler",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 27,
+              "name": "Nike Meyer",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 44,
+              "name": "Jil Reuter",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 73,
+              "name": "Kaye Kriescher",
+              "g": 6,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Bruno Thevissen",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Caroline Fohn",
+              "role": "Physiotherapist"
+            },
+            {
+              "name": "Céline Clermont",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": "Kaye Kriescher"
+        },
+        {
+          "club": "AtomiX Cup W",
+          "players": [
+            {
+              "n": 1,
+              "name": "Khaty Ikalulu",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "L... V...",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Sien Buelens",
+              "g": 6,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Geertje Hutsebaut",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Padmé Van Nieuwenbergh",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 17,
+              "name": "Jana Stroobants",
+              "g": 4,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Ona Vanrusselt",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Romy Hayette",
+              "g": 4,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Hanne Zwaenepoel",
+              "g": 1,
+              "s7": 1,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 28,
+              "name": "Emma Henderix",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 29,
+              "name": "Mirre Leheu",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 39,
+              "name": "Femke Buelens",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 42,
+              "name": "Jente Vertommen",
+              "g": 8,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 44,
+              "name": "Katell Cornu",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 99,
+              "name": "Vanessa Verhelst",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Gerrit Vertommen",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": ""
+        }
+      ]
+    },
+    "3018560": {
+      "date": "2026-11-08",
+      "leagueId": "18701",
+      "players": [
+        {
+          "player": "Lucie Mors",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Eva Xhonneux",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Chantal Dormann",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Cara Weyres",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lara Beyer",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Shana Thielmanns",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Janina Willems",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Liese Muziek",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Luka Vorstenbosch",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Giulia Addis",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Erika Bearzatto",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nolwen Dattolico",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emma Lucca",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jodie Nüchtern",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Karen Schultze",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ilona Le Brigand",
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Louise Willemans",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Evelien Claessens",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 5,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Tine Iven",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sudem Uyar",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Greetje Swennen",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Thara Sillah",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lotte Waelbers",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Charlotte Willemans",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Fien Hermans",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Yuna Moors",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lies Valkeneers",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lili Soponyai",
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 1,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "KTSV Eupen Damen 1 Pokal",
+          "players": [
+            {
+              "n": 5,
+              "name": "Lucie Mors",
+              "g": 6,
+              "s7": 1,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Eva Xhonneux",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Chantal Dormann",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Cara Weyres",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Lara Beyer",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Shana Thielmanns",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Janina Willems",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "Liese Muziek",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 17,
+              "name": "Luka Vorstenbosch",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Giulia Addis",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 20,
+              "name": "Erika Bearzatto",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 23,
+              "name": "Nolwen Dattolico",
+              "g": 4,
+              "s7": 1,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 29,
+              "name": "Emma Lucca",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 34,
+              "name": "Jodie Nüchtern",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 62,
+              "name": "Karen Schultze",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 83,
+              "name": "Ilona Le Brigand",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Marc Nüchtern",
+              "role": "Team Manager"
+            },
+            {
+              "name": "Marco Demonthy",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Lynn Buerschaper",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Nele Falkenberg",
+              "role": "Massager"
+            }
+          ],
+          "captain": ""
+        },
+        {
+          "club": "Handbal Hestia Bilzen Beker van België Dames",
+          "players": [
+            {
+              "n": 1,
+              "name": "Louise Willemans",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 2,
+              "name": "Evelien Claessens",
+              "g": 5,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Tine Iven",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 13,
+              "name": "Sudem Uyar",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Greetje Swennen",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "Thara Sillah",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Lotte Waelbers",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 20,
+              "name": "Charlotte Willemans",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 26,
+              "name": "Fien Hermans",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 28,
+              "name": "Yuna Moors",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 30,
+              "name": "Lies Valkeneers",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 97,
+              "name": "Lili Soponyai",
+              "g": 4,
+              "s7": 1,
+              "m7": 1,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Jo Delpire",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Indra Gerets",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": ""
+        }
+      ]
+    },
+    "3020395": {
+      "date": "2026-12-01",
+      "leagueId": "18701",
+      "players": [
+        {
+          "player": "Gaëlle Frenay",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Aline Delle Vedove",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sophie Jamotton",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Marion Brehl",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Charlotte Vrancken",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Laura Martin",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lauralyne Meyer",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Nell Peeters",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Camille Himberlin",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Alexia Issaa",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Juliette Maes",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Elisa Déom",
+          "club": "Union Beynoise Handball Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Kato De Backer",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Estelle Ghijsens",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Margo Van Trier",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lize Putzeys",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Karen Macours",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Alissia Vrancx",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Oona Lipsonen",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Yade Put",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 2,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Femke Mathijs",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Hanne Bielen",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Marie Carabin",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Bo Hogenboom",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Birta Rún Grétarsdóttir",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 7,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Hannelore Baeyens",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Hanne Scheepers",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Louise Evens",
+          "club": "HB Sint-Truiden Cup",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "Union Beynoise Handball Cup",
+          "players": [
+            {
+              "n": 3,
+              "name": "Gaëlle Frenay",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Aline Delle Vedove",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Sophie Jamotton",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Marion Brehl",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Charlotte Vrancken",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "Laura Martin",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Lauralyne Meyer",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 20,
+              "name": "Nell Peeters",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 26,
+              "name": "Camille Himberlin",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 33,
+              "name": "Alexia Issaa",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 73,
+              "name": "Juliette Maes",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 99,
+              "name": "Elisa Déom",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Claudia Fohn",
+              "role": "Goalkeeper Coach"
+            },
+            {
+              "name": "Roy Pironet",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Aurore Rigo",
+              "role": "Staff"
+            },
+            {
+              "name": "Andrea Cervi",
+              "role": "Physiotherapist"
+            },
+            {
+              "name": "Richard Gérard",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": ""
+        },
+        {
+          "club": "HB Sint-Truiden Cup",
+          "players": [
+            {
+              "n": 3,
+              "name": "Kato De Backer",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Estelle Ghijsens",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 5,
+              "name": "Margo Van Trier",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 6,
+              "name": "Lize Putzeys",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Karen Macours",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 8,
+              "name": "Alissia Vrancx",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Oona Lipsonen",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Yade Put",
+              "g": 3,
+              "s7": 2,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Femke Mathijs",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 14,
+              "name": "Hanne Bielen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 17,
+              "name": "Marie Carabin",
+              "g": 6,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 20,
+              "name": "Bo Hogenboom",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 22,
+              "name": "Birta Rún Grétarsdóttir",
+              "g": 7,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 29,
+              "name": "Hannelore Baeyens",
+              "g": 4,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 33,
+              "name": "Hanne Scheepers",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 48,
+              "name": "Louise Evens",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Ben Van Belleghem",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Tom Simons",
+              "role": "Head Coach"
+            }
+          ],
+          "captain": "Estelle Ghijsens"
+        }
+      ]
     },
     "3020772": {
       "date": "2026-10-18",
@@ -1226222,6 +1228352,702 @@
         }
       ]
     },
+    "3047214": {
+      "date": "2026-12-14",
+      "leagueId": "18701",
+      "players": [
+        {
+          "player": "Khaty Ikalulu",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "L... V...",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Anna-Lena Roelants",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Sien Buelens",
+          "club": "AtomiX Cup W",
+          "goals": 8,
+          "matchesPlayed": 1,
+          "sevenMScored": 4,
+          "sevenMMissed": 0,
+          "yellowCards": 1,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Padmé Van Nieuwenbergh",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jana Stroobants",
+          "club": "AtomiX Cup W",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Ona Vanrusselt",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Romy Hayette",
+          "club": "AtomiX Cup W",
+          "goals": 3,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Hanne Zwaenepoel",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emma Henderix",
+          "club": "AtomiX Cup W",
+          "goals": 4,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Mirre Leheu",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Femke Buelens",
+          "club": "AtomiX Cup W",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Jente Vertommen",
+          "club": "AtomiX Cup W",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 1,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Katell Cornu",
+          "club": "AtomiX Cup W",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Vanessa Verhelst",
+          "club": "AtomiX Cup W",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lore Goeman",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 2,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Emma Cools",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Britt Van Hout",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Marie Dalemans",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 1,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lisa Dierickx",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Siwar Ammar",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Mante Van Damme",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 6,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 1,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lotte Verbelen",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Lanya Van Tieghem",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 1,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Caro De Witte",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Rune Struylaart",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "M... K...",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 0,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        },
+        {
+          "player": "Kaelyn Pauwels",
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "goals": 2,
+          "matchesPlayed": 1,
+          "sevenMScored": 0,
+          "sevenMMissed": 0,
+          "yellowCards": 0,
+          "twoMinSuspensions": 0,
+          "blueCards": 0,
+          "redCards": 0
+        }
+      ],
+      "lineup": [
+        {
+          "club": "AtomiX Cup W",
+          "players": [
+            {
+              "n": 1,
+              "name": "Khaty Ikalulu",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 3,
+              "name": "L... V...",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Anna-Lena Roelants",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 9,
+              "name": "Sien Buelens",
+              "g": 8,
+              "s7": 4,
+              "m7": 0,
+              "yc": 1,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Padmé Van Nieuwenbergh",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 17,
+              "name": "Jana Stroobants",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Ona Vanrusselt",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Romy Hayette",
+              "g": 3,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 21,
+              "name": "Hanne Zwaenepoel",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 28,
+              "name": "Emma Henderix",
+              "g": 4,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 29,
+              "name": "Mirre Leheu",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 39,
+              "name": "Femke Buelens",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 42,
+              "name": "Jente Vertommen",
+              "g": 6,
+              "s7": 1,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 44,
+              "name": "Katell Cornu",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 99,
+              "name": "Vanessa Verhelst",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Gerrit Vertommen",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Joke Nysen",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Jonas Naveld",
+              "role": "Assistant Coach"
+            }
+          ],
+          "captain": ""
+        },
+        {
+          "club": "DHC Waasmunster Beker Van Belgie",
+          "players": [
+            {
+              "n": 2,
+              "name": "Lore Goeman",
+              "g": 2,
+              "s7": 2,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 4,
+              "name": "Emma Cools",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 7,
+              "name": "Britt Van Hout",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 10,
+              "name": "Marie Dalemans",
+              "g": 1,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 11,
+              "name": "Lisa Dierickx",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 12,
+              "name": "Siwar Ammar",
+              "g": 6,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 15,
+              "name": "Mante Van Damme",
+              "g": 6,
+              "s7": 0,
+              "m7": 1,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 16,
+              "name": "Lotte Verbelen",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 18,
+              "name": "Lanya Van Tieghem",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 1,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 19,
+              "name": "Caro De Witte",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 20,
+              "name": "Rune Struylaart",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 33,
+              "name": "M... K...",
+              "g": 0,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            },
+            {
+              "n": 44,
+              "name": "Kaelyn Pauwels",
+              "g": 2,
+              "s7": 0,
+              "m7": 0,
+              "yc": 0,
+              "m2": 0,
+              "bc": 0,
+              "rc": 0
+            }
+          ],
+          "staff": [
+            {
+              "name": "Eddy De Vlieger",
+              "role": "Head Coach"
+            },
+            {
+              "name": "Thijs De Both",
+              "role": "Assistant Coach"
+            },
+            {
+              "name": "Birte Van Hout",
+              "role": "Goalkeeper Coach"
+            },
+            {
+              "name": "Celine Al Chihabi",
+              "role": "Second assistant coach"
+            }
+          ],
+          "captain": ""
+        }
+      ]
+    },
     "3047218": {
       "date": "2026-11-28",
       "leagueId": "18714",
@@ -1226788,21 +1229614,21 @@
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 122
+      "tries": 123
     },
     "3053562": {
       "date": "2027-01-23",
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 122
+      "tries": 123
     },
     "3053564": {
       "date": "2027-01-30",
       "leagueId": "18726",
       "players": [],
       "failed": true,
-      "tries": 122
+      "tries": 123
     },
     "3053731": {
       "date": "2026-12-17",
