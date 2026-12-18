@@ -38,6 +38,8 @@ test("cup labels disappear from team names", () => {
   assert.equal(cleanTeamName("Jeunesse Jemeppe Lotto Cup"), "Jeunesse Jemeppe");
   assert.equal(cleanTeamName("DHC Waasmunster Beker Van Belgie"), "DHC Waasmunster");
   assert.equal(cleanTeamName("HVH 't Noorden"), "HVH 't Noorden");
+  assert.equal(cleanTeamName("DHC Waasmunster beker van belgië"), "DHC Waasmunster");   // Clubee writes it in lower case too
+  assert.equal(cleanTeamName("Atomix Cup W (senior F)"), "Atomix");
 });
 
 test("winners of the last round are listed in the next phase until it is drawn", () => {
@@ -47,4 +49,18 @@ test("winners of the last round are listed in the next phase until it is drawn",
   assert.equal(next.label.key, "Round of 16");
   assert.deepEqual(next.teams, [0, 3]);
   assert.equal(next.open, 1);
+});
+
+test("a single federation game already published is the Round of 16, not the Final", () => {
+  const rounds = buildCupRounds([
+    fx(0, 1, "2026-09-26", 25, 20), fx(2, 3, "2026-09-26", 21, 20),   // 1/16 finals
+    fx(0, 2, "2026-11-05", 24, 34),                                   // first federation game; the rest is not published yet
+  ]);
+  assert.deepEqual(rounds.map(r => r.label.key), ["1/16 finals", "Round of 16"]);
+});
+
+test("rounds of 8, 4, 2 and 1 games are named from the end", () => {
+  const g = (n, date) => Array.from({ length: n }, (_, i) => fx(2 * i, 2 * i + 1, date));
+  const rounds = buildCupRounds([...g(8, "2026-11-10"), ...g(4, "2026-12-15"), ...g(2, "2027-02-10"), ...g(1, "2027-03-20")]);
+  assert.deepEqual(rounds.map(r => r.label.key), ["Round of 16", "Quarter-finals", "Semi-finals", "Final"]);
 });

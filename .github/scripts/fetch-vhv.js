@@ -492,6 +492,28 @@ function makePairPicker(ranking) {
   };
 }
 
+// A cup lists in its standings only the teams of the first rounds; clubs that enter later (the national
+// teams at the 1/8 finals) are missing there, so their games used to be skipped ("no team match").
+// For a cup league, teams that appear in the games but not in the standings are added (zero stats).
+function isCupName(name) { return /\bcup\b/i.test(String(name || "")) && !/super\s*cup/i.test(String(name || "")); }
+function addCupTeams(ranking, flightGames) {
+  const added = [];
+  for (const g of flightGames.values()) {
+    for (const [full, short] of [[g.homeName, g.homeShort], [g.awayName, g.awayShort]]) {
+      const raw = String(full || "").trim();
+      if (!raw || /^bye\b/i.test(raw)) continue;
+      const resolve = makeTeamResolver(ranking.map(r => r.name));
+      if (resolve(raw) >= 0 || (short && resolve(short) >= 0)) continue;
+      const name = raw.replace(/\s*\([^)]*\)\s*$/, "").trim();
+      if (!name) continue;
+      const last = ranking[ranking.length - 1];
+      ranking.push({ pos: ranking.length + 1, name, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0, points: 0, logoKey: "", group: last ? last.group : 0 });
+      added.push(name);
+    }
+  }
+  return added;
+}
+
 // Games built from the data Clubee embeds in the page (the same list the cards are drawn from):
 // used for every game the card reader did not find, so a change in the card markup cannot make
 // games disappear. ids = game ids to add.
@@ -1205,6 +1227,10 @@ async function main() {
           if (res.ok) { rawGames = await res.text(); flightGames = extractFlightGames(rawGames); }
         } catch { /* embedded data is optional */ }
       }
+      if (isCupName(cfg.name)) {
+        const addedTeams = addCupTeams(ranking, flightGames);
+        if (addedTeams.length) log(`    Cup: ${addedTeams.length} team(s) in the games but not in the standings, added: ${addedTeams.join(", ")}`);
+      }
       let times = extractGameTimes(rawGames);
       // Kick-off times also come from the embedded game list (works even if the id/start_date layout changes).
       for (const [id, g] of flightGames) if (!times.has(id) && g.date) times.set(id, { date: g.date, time: g.time || "00:00" });
@@ -1581,7 +1607,7 @@ async function main() {
   if (bad > 0 && bad === results.length) process.exit(1);
 }
 
-module.exports = { fillTimelines, sheetText, parseSheetText, timelineGoals, computeMuffins, makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
+module.exports = { addCupTeams, isCupName, fillTimelines, sheetText, parseSheetText, timelineGoals, computeMuffins, makeTeamResolver, fixturesFromFlight, parseVenueAddress, parseStatsHtml, parseLineupHtml, parseLineupFull, LEAGUES, refreshReason, extractGameTimes, extractFlightGames, parseStandingsHtml, parseGamesHtml, decodeFlight, DATA_VERSION };
 if (require.main === module) {
   main().catch(err => { console.error(err); process.exit(1); });
 }

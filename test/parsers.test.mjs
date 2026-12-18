@@ -232,3 +232,18 @@ test("gamesheet timeline: the same page as HTML (one <div> per line) gives the s
   assert.deepEqual(b.events, a.events);
   assert.equal(b.home, a.home);
 });
+
+test("cup: teams that are in the games but not in the standings are added, known teams are not duplicated", () => {
+  const { addCupTeams, isCupName } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
+  const row = (pos, name) => ({ pos, name, played: 0, won: 0, drawn: 0, lost: 0, gf: 0, ga: 0, points: 0, logoKey: "", group: 0 });
+  const ranking = [row(1, "Besox Izegem Cup W"), row(2, "Thor Cup W")];
+  const games = new Map([
+    ["1", { homeName: "Besox Izegem Cup W", awayName: "Sasja HC Hoboken Cup W" }],
+    ["2", { homeName: "Sasja HC Hoboken Cup W", awayName: "Thor Cup W" }],
+    ["3", { homeName: "Bye", awayName: "Thor Cup W" }],
+  ]);
+  assert.deepEqual(addCupTeams(ranking, games), ["Sasja HC Hoboken Cup W"]);
+  assert.equal(ranking.length, 3);
+  assert.deepEqual(addCupTeams(ranking, games), []);
+  assert.ok(isCupName("Lotto Cup Women") && !isCupName("Supercup Men") && !isCupName("First Division Women"));
+});

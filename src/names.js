@@ -25,7 +25,7 @@ const TEAM_CODE_TOKEN = /^[A-Z0-9]+(-[A-Z0-9]+)?$/;
 
 // Cup competitions append their own label to every team ("Kwanten Arena Cup M", "Jeunesse Jemeppe Lotto Cup",
 // "DHC Waasmunster Beker Van Belgie", "United Brussels HC Sélection Coupe Dames"): drop it for display.
-const CUP_SUFFIX = /\s+(?:Lotto\s+Cup|Cup|Pokal|Coupe(?:\s+Dames)?|Beker\s+[Vv]an\s+Belgi[eë](?:\s+Dames)?)$/;
+const CUP_SUFFIX = /\s+(?:Lotto\s+Cup|Cup|Pokal|Coupe(?:\s+Dames)?|Beker\s+[Vv]an\s+Belgi[eë](?:\s+Dames)?)$/i;
 
 export function cleanTeamName(name) {
   if (!name) return name;
