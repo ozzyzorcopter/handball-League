@@ -14,7 +14,7 @@ test("qualifying rounds are staged backwards from the federation rounds", () => 
     fx(0, 6, "2026-11-07"), fx(7, 8, "2026-11-07"), fx(9, 10, "2026-11-08"), fx(11, 12, "2026-11-08"),
     fx(13, 14, "2026-11-08"), fx(15, 16, "2026-11-08"), fx(17, 18, "2026-11-08"), fx(19, 20, "2026-11-08"),
   ]);
-  assert.deepEqual(rounds.map(r => r.label.key), ["1/64 finals", "1/32 finals", "1/16 finals", "Round of 16"]);
+  assert.deepEqual(rounds.map(r => r.label.key), ["1/64 finals", "1/32 finals", "1/16 finals", "1/8 finals"]);
   assert.deepEqual(rounds.map(r => r.count), [1, 2, 2, 8]);
 });
 
@@ -46,28 +46,28 @@ test("winners of the last round are listed in the next phase until it is drawn",
   const rounds = buildCupRounds([fx(0, 1, "2026-10-10", 30, 20), fx(2, 3, "2026-10-10", 20, 25), fx(4, 5, "2026-10-11")]);
   const next = nextPhase(rounds);
   assert.equal(rounds[0].label.key, "1/16 finals");
-  assert.equal(next.label.key, "Round of 16");
+  assert.equal(next.label.key, "1/8 finals");
   assert.deepEqual(next.teams, [0, 3]);
   assert.equal(next.open, 1);
 });
 
-test("a single federation game already published is the Round of 16, not the Final", () => {
+test("a single federation game already published is the 1/8 finals, not the Final", () => {
   const rounds = buildCupRounds([
     fx(0, 1, "2026-09-26", 25, 20), fx(2, 3, "2026-09-26", 21, 20),   // 1/16 finals
     fx(0, 2, "2026-11-05", 24, 34),                                   // first federation game; the rest is not published yet
   ]);
-  assert.deepEqual(rounds.map(r => r.label.key), ["1/16 finals", "Round of 16"]);
+  assert.deepEqual(rounds.map(r => r.label.key), ["1/16 finals", "1/8 finals"]);
 });
 
 test("rounds of 8, 4, 2 and 1 games are named from the end", () => {
   const g = (n, date) => Array.from({ length: n }, (_, i) => fx(2 * i, 2 * i + 1, date));
   const rounds = buildCupRounds([...g(8, "2026-11-10"), ...g(4, "2026-12-15"), ...g(2, "2027-02-10"), ...g(1, "2027-03-20")]);
-  assert.deepEqual(rounds.map(r => r.label.key), ["Round of 16", "Quarter-finals", "Semi-finals", "Final"]);
+  assert.deepEqual(rounds.map(r => r.label.key), ["1/8 finals", "1/4 finals", "1/2 finals", "Final"]);
 });
 
-test("a postponed Round of 16 game played weeks later stays in the Round of 16", () => {
+test("a postponed Round of 16 game played weeks later stays in the 1/8 finals", () => {
   const g = (n, date, from = 0) => Array.from({ length: n }, (_, i) => fx(from + 2 * i, from + 2 * i + 1, date));
   const rounds = buildCupRounds([...g(7, "2026-11-07"), ...g(1, "2026-12-01", 40), ...g(4, "2026-12-14", 60)]);
-  assert.deepEqual(rounds.map(r => r.label.key), ["Round of 16", "Quarter-finals"]);
+  assert.deepEqual(rounds.map(r => r.label.key), ["1/8 finals", "1/4 finals"]);
   assert.deepEqual(rounds.map(r => r.count), [8, 4]);
 });

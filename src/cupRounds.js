@@ -10,8 +10,8 @@
 //    has no later game yet are the 1/16 finals. 1/16 -> 1/32 -> 1/64; anything older is a qualifying round.
 const DATE = /^\d{4}-\d{2}-\d{2}/;
 const WINDOW_GAP = 6;
-const LATE_NAMES = { 1: "Final", 2: "Semi-finals", 4: "Quarter-finals", 8: "Round of 16" };
-const LATE_ORDER = ["Round of 16", "Quarter-finals", "Semi-finals", "Final"], LATE_SIZES = [8, 4, 2, 1];
+const LATE_NAMES = { 1: "Final", 2: "1/2 finals", 4: "1/4 finals", 8: "1/8 finals" };
+const LATE_ORDER = ["1/8 finals", "1/4 finals", "1/2 finals", "Final"], LATE_SIZES = [8, 4, 2, 1];
 const EARLY_NAMES = { 1: "1/16 finals", 2: "1/32 finals", 3: "1/64 finals" };
 
 function dayNum(d) {
@@ -85,11 +85,11 @@ export function buildCupRounds(fixtures) {
       else break;
     }
   }
-  if (lateRounds[0] && !lateRounds[0].key && lateRounds[0].list.length === 8) lateRounds[0].key = "Round of 16";
+  if (lateRounds[0] && !lateRounds[0].key && lateRounds[0].list.length === 8) lateRounds[0].key = "1/8 finals";
   // The federation bracket always starts at the 1/8 finals. A first window that the count-based naming did not
-  // call "Round of 16" (for example a single game already published, which looked like a Final) is named by
+  // call "1/8 finals" (for example a single game already published, which looked like a Final) is named by
   // position instead, when the window sizes fit the bracket (8, 4, 2, 1 games at most).
-  if (lateRounds.length && lateRounds.length <= LATE_ORDER.length && lateRounds[0].key !== "Round of 16"
+  if (lateRounds.length && lateRounds.length <= LATE_ORDER.length && lateRounds[0].key !== "1/8 finals"
       && lateRounds.every((r, i) => r.list.length <= LATE_SIZES[i])) {
     lateRounds.forEach((r, i) => { r.key = LATE_ORDER[i]; });
   }
@@ -167,7 +167,7 @@ export function aliveTeams(rounds) {
 // in the last round. null when there is no next phase (the final) or nothing is decided yet.
 const NEXT_PHASE = {
   "Qualifying round": "1/64 finals", "1/64 finals": "1/32 finals", "1/32 finals": "1/16 finals",
-  "1/16 finals": "Round of 16", "Round of 16": "Quarter-finals", "Quarter-finals": "Semi-finals", "Semi-finals": "Final",
+  "1/16 finals": "1/8 finals", "1/8 finals": "1/4 finals", "1/4 finals": "1/2 finals", "1/2 finals": "Final",
 };
 export function nextPhase(rounds) {
   const last = rounds[rounds.length - 1];
