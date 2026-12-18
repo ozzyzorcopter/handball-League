@@ -58,7 +58,25 @@ export function buildCupRounds(fixtures) {
     windows[windows.length - 1].push(f);
     prev = d;
   }
-  const lateRounds = windows.map(list => ({ list, key: null }));
+  // The bracket has 8, 4, 2, 1 games. Fill the rounds in order with whole date windows, so a postponed game
+  // played weeks later (the 8th Round of 16 game on 1 December) stays in its own round. A round may be
+  // incomplete (games not published yet) but only the last one. When the windows do not fit, fall back below.
+  let filled = null;
+  {
+    const rounds = [];
+    let w = 0, fits = windows.length > 0;
+    for (let r = 0; r < LATE_SIZES.length && w < windows.length && fits; r++) {
+      const cur = [];
+      while (w < windows.length && cur.length < LATE_SIZES[r]) {
+        if (cur.length + windows[w].length > LATE_SIZES[r]) { fits = false; break; }
+        cur.push(...windows[w++]);
+      }
+      if (fits) rounds.push({ list: cur, key: LATE_ORDER[r] });
+    }
+    if (fits && w === windows.length) filled = rounds;
+  }
+  const lateRounds = filled || windows.map(list => ({ list, key: null }));
+  if (filled) { /* named above */ } else {
   let k = lateRounds.length - 1;
   if (k >= 0 && LATE_NAMES[lateRounds[k].list.length]) {
     lateRounds[k].key = LATE_NAMES[lateRounds[k].list.length];
@@ -74,6 +92,7 @@ export function buildCupRounds(fixtures) {
   if (lateRounds.length && lateRounds.length <= LATE_ORDER.length && lateRounds[0].key !== "Round of 16"
       && lateRounds.every((r, i) => r.list.length <= LATE_SIZES[i])) {
     lateRounds.forEach((r, i) => { r.key = LATE_ORDER[i]; });
+  }
   }
   lateRounds.forEach((r, i) => { if (!r.key) r.key = "Round " + (i + 1); });
 

@@ -64,3 +64,10 @@ test("rounds of 8, 4, 2 and 1 games are named from the end", () => {
   const rounds = buildCupRounds([...g(8, "2026-11-10"), ...g(4, "2026-12-15"), ...g(2, "2027-02-10"), ...g(1, "2027-03-20")]);
   assert.deepEqual(rounds.map(r => r.label.key), ["Round of 16", "Quarter-finals", "Semi-finals", "Final"]);
 });
+
+test("a postponed Round of 16 game played weeks later stays in the Round of 16", () => {
+  const g = (n, date, from = 0) => Array.from({ length: n }, (_, i) => fx(from + 2 * i, from + 2 * i + 1, date));
+  const rounds = buildCupRounds([...g(7, "2026-11-07"), ...g(1, "2026-12-01", 40), ...g(4, "2026-12-14", 60)]);
+  assert.deepEqual(rounds.map(r => r.label.key), ["Round of 16", "Quarter-finals"]);
+  assert.deepEqual(rounds.map(r => r.count), [8, 4]);
+});
