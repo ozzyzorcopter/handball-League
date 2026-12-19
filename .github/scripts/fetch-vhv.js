@@ -1508,6 +1508,9 @@ async function main() {
   for (const r of allResults) {
     if (!r.ok) {
       results.push({ id: r.cfg.id, name: r.cfg.name, ok: false, error: r.error });
+      // Keep last run's data, so a Clubee hiccup does not remove the league from the app.
+      const prev = prevLeagues.get(String(r.cfg.id));
+      if (prev) (fresh.federations[r.cfg.federation] ||= {})[r.cfg.id] = prev;
       continue;
     }
     if (r.reuse) {
