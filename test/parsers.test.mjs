@@ -7,7 +7,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { createRequire } from "node:module";
-const { computeMuffins, parseStatsHtml, parseLineupHtml, parseLineupFull, parseStandingsHtml, parseGamesHtml, extractFlightGames, extractGameTimes, fixturesFromFlight } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
+const { computeMuffins, parseStatsHtml, parseLineupHtml, parseLineupFull, parseStandingsHtml, parseGamesHtml, extractFlightGames, extractGameTimes, fixturesFromFlight, makeTeamResolver } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
 
 const standingsHtml = `<table><tbody>
 <tr><th>#</th><th>Club</th></tr>
@@ -246,4 +246,20 @@ test("cup: teams that are in the games but not in the standings are added, known
   assert.equal(ranking.length, 3);
   assert.deepEqual(addCupTeams(ranking, games), []);
   assert.ok(isCupName("Lotto Cup Women") && !isCupName("Supercup Men") && !isCupName("First Division Women"));
+});
+
+test("team resolver: a club's second team is not matched to its first team", () => {
+  const resolve = makeTeamResolver(["Villers-Amay Promo Lg", "Eynatten-Raeren Promo Lg 1", "Eynatten-Raeren Promo Lg 2", "Sprimont Promo Lg"]);
+  assert.equal(resolve("Villers-Amay Promo Lg 2 (Senior M)"), -1);
+  assert.equal(resolve("Villers-Amay Promo Lg (Senior M)"), 0);
+  assert.equal(resolve("Eynatten-Raeren Promo Lg 2"), 2);
+  assert.equal(resolve("Sprimont"), 3);
+});
+
+test("flight games: played only with a score (postponed and 'completed' without score stay pending)", () => {
+  const ranking = [{ name: "A", group: 0 }, { name: "B", group: 0 }];
+  const g = (id, x) => [id, { homeName: "A", awayName: "B", date: "2020-01-01", ...x }];
+  const flight = new Map([g("1", { score1: 25, score2: 20, completed: true }), g("2", { score1: null, score2: null }), g("3", { completed: true, score1: null, score2: null })]);
+  const out = fixturesFromFlight(flight, ranking, ["1", "2", "3"]);
+  assert.deepEqual(out.map(f => [f.played, f.homeScore]), [[true, 25], [false, null], [false, null]]);
 });

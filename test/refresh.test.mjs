@@ -62,3 +62,6 @@ test("embedded Clubee game data (real sample) gives ids, score, time and venue c
   assert.equal(g.get("5").time, null, "00:00 means no time known");
   assert.equal(extractFlightGames("<html></html>").size, 0);
 });
+test("old postponed game -> no refresh every run", () => {
+  assert.equal(refreshReason(mk([{ date: "2026-09-01T20:00:00", played: false }]), NOW), null);
+});

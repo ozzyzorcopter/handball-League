@@ -11,220 +11,67 @@ const root        = process.cwd();
 const boxscoreCachePath = path.join(root, "boxscore-cache.json");
 const venueCachePath = path.join(root, "venue-cache.json");
 
-const LEAGUES = [
-  { id: "19333", name: "Supercup Men", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/19333/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/19333/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/19333/seasons/0" },
-  { id: "19334", name: "Supercup Women", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/19334/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/19334/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/19334/seasons/0" },
-  { id: "18700", name: "Lotto Cup Men", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18700/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18700/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18700/seasons/0" },
-  { id: "18701", name: "Lotto Cup Women", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18701/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18701/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18701/seasons/0" },
-  { id: "18702", name: "First Division Men", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18702/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18702/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18702/seasons/0" },
-  { id: "18703", name: "Second Division Men", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18703/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18703/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18703/seasons/0" },
-  { id: "18704", name: "First Division Women", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18704/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18704/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18704/seasons/0" },
-  { id: "18705", name: "Division 1 Women Reserves", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18705/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18705/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18705/seasons/0" },
-  { id: "18706", name: "Second Division Women", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18706/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18706/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18706/seasons/0" },
-  { id: "18743", name: "Friendly Games", federation: "URBH-KBHB", division: "National",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18743/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18743/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18743/seasons/0" },
-  { id: "18692", name: "D1 LFH Men", federation: "LFH", division: "Seniors",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18692/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18692/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18692/seasons/0" },
-  { id: "18693", name: "D1 LFH Women", federation: "LFH", division: "Seniors",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18693/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18693/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18693/seasons/0" },
-  { id: "18698", name: "Promo Liège Men", federation: "LFH", division: "Seniors",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18698/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18698/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18698/seasons/0" },
-  { id: "18694", name: "U18 Men", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18694/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18694/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18694/seasons/0" },
-  { id: "18695", name: "U18 Women", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18695/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18695/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18695/seasons/0" },
-  { id: "18739", name: "U16 Men", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18739/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18739/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18739/seasons/0" },
-  { id: "18696", name: "U16 Liège Women", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18696/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18696/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18696/seasons/0" },
-  { id: "18744", name: "U16 Brabant", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18744/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18744/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18744/seasons/0" },
-  { id: "18740", name: "U14 Men", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18740/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18740/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18740/seasons/0" },
-  { id: "18697", name: "U14 Women", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18697/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18697/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18697/seasons/0" },
-  { id: "18745", name: "U14 Brabant", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18745/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18745/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18745/seasons/0" },
-  { id: "18746", name: "U12 Brabant", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18746/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18746/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18746/seasons/0" },
-  { id: "18741", name: "U12 Liège", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18741/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18741/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18741/seasons/0" },
-  { id: "18742", name: "U10 Liège", federation: "LFH", division: "Jeunes",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18742/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18742/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18742/seasons/0" },
-  { id: "18707", name: "Liga Heren 1", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18707/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18707/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18707/seasons/0" },
-  { id: "18708", name: "Liga Heren 2", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18708/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18708/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18708/seasons/0" },
-  { id: "18709", name: "Liga Heren 3", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18709/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18709/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18709/seasons/0" },
-  { id: "18710", name: "Liga Dames", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18710/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18710/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18710/seasons/0" },
-  { id: "18711", name: "Heren Regio AVB", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18711/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18711/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18711/seasons/0" },
-  { id: "18712", name: "Heren Regio Limburg", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18712/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18712/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18712/seasons/0" },
-  { id: "18713", name: "Heren Regio OWv", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18713/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18713/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18713/seasons/0" },
-  { id: "18714", name: "Dames Regio AVB", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18714/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18714/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18714/seasons/0" },
-  { id: "18715", name: "Dames Regio Limburg", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18715/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18715/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18715/seasons/0" },
-  { id: "18716", name: "Dames Regio OWv", federation: "VHV", division: "Senioren",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18716/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18716/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18716/seasons/0" },
-  { id: "18718", name: "U18 Jongens", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18718/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18718/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18718/seasons/0" },
-  { id: "18738", name: "U18 Meisjes", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18738/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18738/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18738/seasons/0" },
-  { id: "18717", name: "VHV Q-Tornooien J18", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18717/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18717/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18717/seasons/0" },
-  { id: "18720", name: "U16 Jongens", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18720/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18720/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18720/seasons/0" },
-  { id: "18723", name: "U16 Meisjes", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18723/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18723/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18723/seasons/0" },
-  { id: "18719", name: "VHV Q-Tornooien JM16", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18719/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18719/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18719/seasons/0" },
-  { id: "18722", name: "VHV Q-Tornooien M16", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18722/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18722/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18722/seasons/0" },
-  { id: "18721", name: "Beker Regio JM16", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18721/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18721/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18721/seasons/0" },
-  { id: "18724", name: "Beker Regio M16", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18724/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18724/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18724/seasons/0" },
-  { id: "18726", name: "U14 Jongens", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18726/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18726/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18726/seasons/0" },
-  { id: "18729", name: "U14 Meisjes", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18729/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18729/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18729/seasons/0" },
-  { id: "18725", name: "VHV Q-Tornooien JM14", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18725/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18725/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18725/seasons/0" },
-  { id: "18728", name: "VHV Q-Tornooien M14", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18728/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18728/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18728/seasons/0" },
-  { id: "18727", name: "Beker Regio JM14", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18727/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18727/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18727/seasons/0" },
-  { id: "18730", name: "Beker M14", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18730/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18730/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18730/seasons/0" },
-  { id: "18731", name: "U12 Jongens", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18731/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18731/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18731/seasons/0" },
-  { id: "18733", name: "U12 Meisjes", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18733/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18733/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18733/seasons/0" },
-  { id: "18732", name: "Beker Regio JM12", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18732/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18732/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18732/seasons/0" },
-  { id: "18734", name: "Beker Regio M12", federation: "VHV", division: "Jeugd",
-    standingsUrl: "https://www.clubee.com/handballbelgium/standings-371073v4/leagues/18734/seasons/0",
-    gamesUrl:     "https://www.clubee.com/handballbelgium/games-371075v4/leagues/18734/seasons/0",
-    statsUrl:     "https://www.clubee.com/handballbelgium/stats-371072v4/leagues/18734/seasons/0" },
-];
+// [Clubee league id, name, federation, division]; the page URLs are built from the id.
+const LEAGUES = ([
+  ["19333", "Supercup Men", "URBH-KBHB", "National"],
+  ["19334", "Supercup Women", "URBH-KBHB", "National"],
+  ["18700", "Lotto Cup Men", "URBH-KBHB", "National"],
+  ["18701", "Lotto Cup Women", "URBH-KBHB", "National"],
+  ["18702", "First Division Men", "URBH-KBHB", "National"],
+  ["18703", "Second Division Men", "URBH-KBHB", "National"],
+  ["18704", "First Division Women", "URBH-KBHB", "National"],
+  ["18705", "Division 1 Women Reserves", "URBH-KBHB", "National"],
+  ["18706", "Second Division Women", "URBH-KBHB", "National"],
+  ["18743", "Friendly Games", "URBH-KBHB", "National"],
+  ["18692", "D1 LFH Men", "LFH", "Seniors"],
+  ["18693", "D1 LFH Women", "LFH", "Seniors"],
+  ["18698", "Promo Liège Men", "LFH", "Seniors"],
+  ["18694", "U18 Men", "LFH", "Jeunes"],
+  ["18695", "U18 Women", "LFH", "Jeunes"],
+  ["18739", "U16 Men", "LFH", "Jeunes"],
+  ["18696", "U16 Liège Women", "LFH", "Jeunes"],
+  ["18744", "U16 Brabant", "LFH", "Jeunes"],
+  ["18740", "U14 Men", "LFH", "Jeunes"],
+  ["18697", "U14 Women", "LFH", "Jeunes"],
+  ["18745", "U14 Brabant", "LFH", "Jeunes"],
+  ["18746", "U12 Brabant", "LFH", "Jeunes"],
+  ["18741", "U12 Liège", "LFH", "Jeunes"],
+  ["18742", "U10 Liège", "LFH", "Jeunes"],
+  ["18707", "Liga Heren 1", "VHV", "Senioren"],
+  ["18708", "Liga Heren 2", "VHV", "Senioren"],
+  ["18709", "Liga Heren 3", "VHV", "Senioren"],
+  ["18710", "Liga Dames", "VHV", "Senioren"],
+  ["18711", "Heren Regio AVB", "VHV", "Senioren"],
+  ["18712", "Heren Regio Limburg", "VHV", "Senioren"],
+  ["18713", "Heren Regio OWv", "VHV", "Senioren"],
+  ["18714", "Dames Regio AVB", "VHV", "Senioren"],
+  ["18715", "Dames Regio Limburg", "VHV", "Senioren"],
+  ["18716", "Dames Regio OWv", "VHV", "Senioren"],
+  ["18718", "U18 Jongens", "VHV", "Jeugd"],
+  ["18738", "U18 Meisjes", "VHV", "Jeugd"],
+  ["18717", "VHV Q-Tornooien J18", "VHV", "Jeugd"],
+  ["18720", "U16 Jongens", "VHV", "Jeugd"],
+  ["18723", "U16 Meisjes", "VHV", "Jeugd"],
+  ["18719", "VHV Q-Tornooien JM16", "VHV", "Jeugd"],
+  ["18722", "VHV Q-Tornooien M16", "VHV", "Jeugd"],
+  ["18721", "Beker Regio JM16", "VHV", "Jeugd"],
+  ["18724", "Beker Regio M16", "VHV", "Jeugd"],
+  ["18726", "U14 Jongens", "VHV", "Jeugd"],
+  ["18729", "U14 Meisjes", "VHV", "Jeugd"],
+  ["18725", "VHV Q-Tornooien JM14", "VHV", "Jeugd"],
+  ["18728", "VHV Q-Tornooien M14", "VHV", "Jeugd"],
+  ["18727", "Beker Regio JM14", "VHV", "Jeugd"],
+  ["18730", "Beker M14", "VHV", "Jeugd"],
+  ["18731", "U12 Jongens", "VHV", "Jeugd"],
+  ["18733", "U12 Meisjes", "VHV", "Jeugd"],
+  ["18732", "Beker Regio JM12", "VHV", "Jeugd"],
+  ["18734", "Beker Regio M12", "VHV", "Jeugd"],
+]).map(([id, name, federation, division]) => ({
+  id, name, federation, division,
+  standingsUrl: `https://www.clubee.com/handballbelgium/standings-371073v4/leagues/${id}/seasons/0`,
+  gamesUrl:     `https://www.clubee.com/handballbelgium/games-371075v4/leagues/${id}/seasons/0`,
+  statsUrl:     `https://www.clubee.com/handballbelgium/stats-371072v4/leagues/${id}/seasons/0`,
+}));
 
 
 // ── UTILS ─────────────────────────────────────────────────────────────────────
@@ -257,15 +104,16 @@ async function fetchHtmlSmart(url, looksComplete, attempts = 3) {
 
 // HTML text -> plain text. Handles named entities and numeric ones in decimal and hex form
 // (React writes an apostrophe as &#x27;, so "HVH 't Noorden" must not turn into "HVH  t Noorden").
+const NAMED_ENTITIES = { amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">" };
+function decodeEntityRefs(s) {
+  return s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|([a-z]+));/gi, (m, hex, dec, name) => {
+    if (hex) return String.fromCodePoint(parseInt(hex, 16));
+    if (dec) return String.fromCodePoint(parseInt(dec, 10));
+    return Object.prototype.hasOwnProperty.call(NAMED_ENTITIES, name.toLowerCase()) ? NAMED_ENTITIES[name.toLowerCase()] : " ";
+  });
+}
 function decodeEntities(s) {
-  const named = { amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">" };
-  return s.replace(/<[^>]+>/g, " ")
-    .replace(/&(?:#x([0-9a-f]+)|#(\d+)|([a-z]+));/gi, (m, hex, dec, name) => {
-      if (hex) return String.fromCodePoint(parseInt(hex, 16));
-      if (dec) return String.fromCodePoint(parseInt(dec, 10));
-      return Object.prototype.hasOwnProperty.call(named, name.toLowerCase()) ? named[name.toLowerCase()] : " ";
-    })
-    .replace(/\s+/g, " ").trim();
+  return decodeEntityRefs(s.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 }
 
 // Club logo <img> URLs for the same team can differ between pages (Next.js
@@ -439,15 +287,19 @@ function extractGameTimes(html) {
   return times;
 }
 
+// Club name without "(division)" and words like HC / handbal: "HC Visé BM (Senior M)" -> "visé bm".
+// Also the venue-cache key, so different divisions of one club share a venue.
+function coreClubName(name) {
+  return name
+    .replace(/\([^)]*\)/g, "")
+    .replace(/\b(handbalclub|handbal|hbc|hv|hc|khc|hvh|hbv)\b/gi, "")
+    .replace(/\s+/g, " ").trim().toLowerCase();
+}
+const venueKey = coreClubName;
+
 // Maps a Clubee team name to its index in the standings list (exact, flat, club-core and prefix matches).
 function makeTeamResolver(teamNames) {
   const nameIdx   = new Map(teamNames.map((n, i) => [n.toLowerCase(), i]));
-  function coreClubName(name) {
-    return name
-      .replace(/\([^)]*\)/g, "")
-      .replace(/\b(handbalclub|handbal|hbc|hv|hc|khc|hvh|hbv)\b/gi, "")
-      .replace(/\s+/g, " ").trim().toLowerCase();
-  }
   const coreIdx = new Map(teamNames.map((n, i) => [coreClubName(n), i]));
 
   return function resolveTeam(raw) {
@@ -461,7 +313,11 @@ function makeTeamResolver(teamNames) {
     const core = coreClubName(clean);
     if (core && coreIdx.has(core)) return coreIdx.get(core);
     for (const [sc, idx] of coreIdx) {
-      if (core && sc && (sc.startsWith(core) || core.startsWith(sc))) return idx;
+      if (!core || !sc || !(sc.startsWith(core) || core.startsWith(sc))) continue;
+      // "Villers-Amay Promo Lg 2" is another team of the club, not "Villers-Amay Promo Lg"
+      const rest = (core.length > sc.length ? core.slice(sc.length) : sc.slice(core.length)).trim();
+      if (/^(\d+|[a-h]|i{1,3}|iv)$/i.test(rest)) continue;
+      return idx;
     }
     return -1;
   };
@@ -520,7 +376,6 @@ function addCupTeams(ranking, flightGames) {
 function fixturesFromFlight(flightGames, ranking, ids, startCounter = 0) {
   const resolve = makeTeamResolver(ranking.map(r => r.name));
   const pick = makePairPicker(ranking);
-  const today = new Date().toISOString().slice(0, 10);
   const out = [];
   let counter = startCounter;
   for (const id of ids) {
@@ -534,9 +389,10 @@ function fixturesFromFlight(flightGames, ranking, ids, startCounter = 0) {
       continue;
     }
     [hi, ai] = pick(hi, ai);
+    // played = has a score; a past game without one is postponed or still waiting for its result
     const both = g.score1 != null && g.score2 != null;
-    const hasResult = !!(g.completed || (both && (+g.score1 > 0 || +g.score2 > 0)));
-    const played = hasResult || !!(g.date && g.date < today);
+    const hasResult = both && !!(g.completed || +g.score1 > 0 || +g.score2 > 0);
+    const played = hasResult;
     out.push({
       id: `f${counter++}`, gameId: String(id),
       homeIdx: hi, awayIdx: ai,
@@ -598,10 +454,8 @@ function parseGamesHtml(html, ranking, times) {
     const dateM = card.match(/<p[^>]*>\s*(\d{2})\.(\d{2})\.(\d{4})\s*<\/p>/) || stripText(card).match(/(\d{2})\.(\d{2})\.(\d{4})/);
     const date  = dateM ? `${dateM[3]}-${dateM[2]}-${dateM[1]}` : ((times && times.get(gameId) && times.get(gameId).date) || null);
 
-    // A game is played if: (a) score entered in h3, OR (b) game date is in the past
-    const today = new Date().toISOString().slice(0, 10); // "YYYY-MM-DD"
-    const pastDate = date && date < today;
-    const played    = !!(scoreM || pastDate);
+    // played = has a score; a past game without one is postponed or still waiting for its result
+    const played    = !!scoreM;
     const homeScore = scoreM ? parseInt(scoreM[1]) : null;
     const awayScore = scoreM ? parseInt(scoreM[2]) : null;
 
@@ -846,14 +700,8 @@ const SHEET_CODES = [
 ];
 function sheetText(html) {
   // Not decodeEntities(): that one flattens every line break, and the parser needs them.
-  const named = { amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">" };
-  return String(html || "").replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<\/(tr|p|div|li|h\d|table|section)>/gi, "\n").replace(/<\/t[dh]>/gi, " | ").replace(/<[^>]+>/g, " ")
-    .replace(/&(?:#x([0-9a-f]+)|#(\d+)|([a-z]+));/gi, (m, hex, dec, name) => {
-      if (hex) return String.fromCodePoint(parseInt(hex, 16));
-      if (dec) return String.fromCodePoint(parseInt(dec, 10));
-      return Object.prototype.hasOwnProperty.call(named, name.toLowerCase()) ? named[name.toLowerCase()] : " ";
-    })
+  return decodeEntityRefs(String(html || "").replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<\/(tr|p|div|li|h\d|table|section)>/gi, "\n").replace(/<\/t[dh]>/gi, " | ").replace(/<[^>]+>/g, " "))
     .replace(/[ \t\u00a0]+/g, " ").replace(/\n\s*\n+/g, "\n").trim();
 }
 // text of the gamesheet page -> { home, away, events } (oldest event first), or null when the page has no game summary
@@ -966,18 +814,6 @@ function parseVenueAddress(html) {
   }
 }
 
-// Groups divisions of the same club under one venue-cache key (e.g. "Thor
-// D3 M" and "Thor D2 W" almost always share the same sporthal), so we don't
-// re-fetch/re-geocode the same address once per division. Deliberately
-// duplicated from parseGamesHtml's local coreClubName rather than sharing a
-// reference, to avoid touching that already-working function.
-function venueKey(teamName) {
-  return teamName
-    .replace(/\([^)]*\)/g, "")
-    .replace(/\b(handbalclub|handbal|hbc|hv|hc|khc|hvh|hbv)\b/gi, "")
-    .replace(/\s+/g, " ").trim().toLowerCase();
-}
-
 // Geocoding via OpenStreetMap's free Nominatim API. No API key needed, but
 // their usage policy requires a descriptive User-Agent and caps requests at
 // ~1/sec — we respect that by only calling this for addresses not already
@@ -987,7 +823,9 @@ async function geocodeOnce(query) {
   try {
     const res = await fetch(url, {
       headers: { "User-Agent": "handball-League-fetcher/1.0 (https://github.com/ozzyzorcopter/handball-League)" },
+      signal: AbortSignal.timeout(30000),
     });
+    if (!res.ok) return null;
     const data = await res.json();
     if (Array.isArray(data) && data.length > 0) {
       return { lat: parseFloat(data[0].lat), lon: parseFloat(data[0].lon) };
@@ -1035,7 +873,7 @@ async function drivingDistanceKm(a, b) {
   return throttledRouteCall(async () => {
     const url = `https://router.project-osrm.org/route/v1/driving/${a.lon},${a.lat};${b.lon},${b.lat}?overview=false`;
     try {
-      const res = await fetch(url);
+      const res = await fetch(url, { signal: AbortSignal.timeout(30000) });
       const data = await res.json();
       if (data && data.code === "Ok" && data.routes && data.routes[0]) {
         return data.routes[0].distance / 1000; // meters → km
@@ -1111,7 +949,7 @@ const FULL_REFRESH_HOURS = 20;
 // Bump when the stored league format gains new fields (kick-off times, team ids, ...):
 // every league whose saved data has an older version is re-fetched once on the next run,
 // even if it is otherwise "quiet".
-const DATA_VERSION = 7;
+const DATA_VERSION = 8;
 
 // A cached line-up is fetched again when it can still change:
 //  - the page was empty when we looked (Clubee clubs fill it in hours or days later), or
@@ -1144,12 +982,14 @@ function refreshReason(prev, now = new Date()) {
   const today = brusselsDate(now);
   const yesterday = brusselsDate(new Date(now.getTime() - 86400e3));
   const inTwoDays = brusselsDate(new Date(now.getTime() + 2 * 86400e3));
+  const twoWeeksAgo = brusselsDate(new Date(now.getTime() - 14 * 86400e3));
   for (const f of prev.fixtures) {
     const d = f.date && f.date.slice(0, 10);
     if (!d) continue;
     if (d === today || d === yesterday) return "game today/yesterday";
     if (!f.played && d > today && d <= inTwoDays) return "game soon (time may change)";
-    if (!f.played && d < today) return "result pending";
+    // only recent ones: an old postponed game would otherwise refetch the league every run
+    if (!f.played && d < today && d >= twoWeeksAgo) return "result pending";
   }
   return null;
 }
@@ -1223,7 +1063,7 @@ async function main() {
       let flightGames = extractFlightGames(rawGames);
       if (flightGames.size === 0) {
         try {
-          const res = await fetch(cfg.gamesUrl, { headers: { "User-Agent": "Mozilla/5.0 (compatible; LeagueSim/1.0)" } });
+          const res = await fetch(cfg.gamesUrl, { headers: { "User-Agent": "Mozilla/5.0 (compatible; LeagueSim/1.0)" }, signal: AbortSignal.timeout(30000) });
           if (res.ok) { rawGames = await res.text(); flightGames = extractFlightGames(rawGames); }
         } catch { /* embedded data is optional */ }
       }
@@ -1292,7 +1132,7 @@ async function main() {
       for (const f of fixtures) {
         const g = flightGames.get(String(f.gameId));
         if (!g) continue;
-        if (g.cancelled) f.cancelled = true;
+        if (g.cancelled) { f.cancelled = true; f.played = true; } // never played: keep it out of the simulator
         if (teams[f.homeIdx] && g.homeId != null && teams[f.homeIdx].clubeeId == null) teams[f.homeIdx].clubeeId = g.homeId;
         if (teams[f.awayIdx] && g.awayId != null && teams[f.awayIdx].clubeeId == null) teams[f.awayIdx].clubeeId = g.awayId;
         if (g.venue && teams[f.homeIdx]) {
@@ -1504,6 +1344,9 @@ async function main() {
   for (const r of allResults) {
     if (!r.ok) {
       results.push({ id: r.cfg.id, name: r.cfg.name, ok: false, error: r.error });
+      // Keep last run's data, so a Clubee hiccup does not remove the league from the app.
+      const prev = prevLeagues.get(String(r.cfg.id));
+      if (prev) (fresh.federations[r.cfg.federation] ||= {})[r.cfg.id] = prev;
       continue;
     }
     if (r.reuse) {
@@ -1586,7 +1429,7 @@ async function main() {
     await fillTimelines(Object.values(fresh.federations || {}).flatMap(fed => Object.values(fed)), TIMELINE_MINUTES);
   } catch (e) { warn(`Could not write timelines: ${e.message}`); }
 
-  fs.writeFileSync(boxscoreCachePath, JSON.stringify(boxCache, null, 2));
+  fs.writeFileSync(boxscoreCachePath, JSON.stringify(boxCache)); // not pretty-printed: half the size (30 -> 14 MB)
   const totalCached = Object.keys(boxCache.games).length;
   log(`Boxscore cache: ${totalCached} game(s) total (was ${cachedGameCount} before this run)`);
 

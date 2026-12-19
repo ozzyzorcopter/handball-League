@@ -355,8 +355,7 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
     return initTeams.map((t, i) => ({ ...t, points: t.points + earned[i] }));
   }, [initTeams, fixtures, ranking]);
 
-  const pending = fixtures.filter(f => !f.played);
-  const played  = fixtures.filter(f => f.played);
+  const pending = useMemo(() => fixtures.filter(f => !f.played), [fixtures]);
 
   const liveProbs = useMemo(() => {
     const m = {};
@@ -378,7 +377,7 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
   const simUpcoming = useMemo(() => {
     const ids = new Set(pending.map(f => f.id));
     return simFixtures.filter(f => ids.has(f.id));
-  }, [simFixtures, pending.length]); // eslint-disable-line
+  }, [simFixtures, pending]);
   const nWhatIf = Object.keys(whatIf).length;
   const simKey = JSON.stringify(whatIf) + JSON.stringify(ovr);
   const simConfirm = (id, hs, as) => setWhatIf(w => ({ ...w, [id]: { hs, as } }));
@@ -434,12 +433,6 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
             highlightBottom={hlBot}
             confirmedTop={confirmedTop}
             confirmedBottom={confirmedBottom}
-            leagueId={leagueScorers ? null : null}
-            aliases={leagueState.scorerAliases || {}}
-            archiveScorers={leagueScorers}
-            phaseTeams={null}
-            phase="regular"
-            toughFullWidth={false}
             topSingleGamePlayers={topSingleGamePlayers}
             travelRanking={travelRanking}
             followKey={String(league.serieId ?? league.id)}
@@ -459,12 +452,6 @@ function BelgianLeagueInner({ league, onBack, poolBar = null }) {
             highlightBottom={hlBot}
             confirmedTop={confirmedTop}
             confirmedBottom={confirmedBottom}
-            leagueId={leagueScorers ? null : null}
-            aliases={leagueState.scorerAliases || {}}
-            archiveScorers={leagueScorers}
-            phaseTeams={null}
-            phase="regular"
-            toughFullWidth={false}
             topSingleGamePlayers={topSingleGamePlayers}
             travelRanking={travelRanking}
             followKey={String(league.serieId ?? league.id)}
