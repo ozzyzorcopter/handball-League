@@ -989,7 +989,9 @@ async function geocodeOnce(query) {
   try {
     const res = await fetch(url, {
       headers: { "User-Agent": "handball-League-fetcher/1.0 (https://github.com/ozzyzorcopter/handball-League)" },
+      signal: AbortSignal.timeout(30000),
     });
+    if (!res.ok) return null;
     const data = await res.json();
     if (Array.isArray(data) && data.length > 0) {
       return { lat: parseFloat(data[0].lat), lon: parseFloat(data[0].lon) };
@@ -1037,7 +1039,7 @@ async function drivingDistanceKm(a, b) {
   return throttledRouteCall(async () => {
     const url = `https://router.project-osrm.org/route/v1/driving/${a.lon},${a.lat};${b.lon},${b.lat}?overview=false`;
     try {
-      const res = await fetch(url);
+      const res = await fetch(url, { signal: AbortSignal.timeout(30000) });
       const data = await res.json();
       if (data && data.code === "Ok" && data.routes && data.routes[0]) {
         return data.routes[0].distance / 1000; // meters → km
@@ -1227,7 +1229,7 @@ async function main() {
       let flightGames = extractFlightGames(rawGames);
       if (flightGames.size === 0) {
         try {
-          const res = await fetch(cfg.gamesUrl, { headers: { "User-Agent": "Mozilla/5.0 (compatible; LeagueSim/1.0)" } });
+          const res = await fetch(cfg.gamesUrl, { headers: { "User-Agent": "Mozilla/5.0 (compatible; LeagueSim/1.0)" }, signal: AbortSignal.timeout(30000) });
           if (res.ok) { rawGames = await res.text(); flightGames = extractFlightGames(rawGames); }
         } catch { /* embedded data is optional */ }
       }
