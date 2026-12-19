@@ -461,7 +461,11 @@ function makeTeamResolver(teamNames) {
     const core = coreClubName(clean);
     if (core && coreIdx.has(core)) return coreIdx.get(core);
     for (const [sc, idx] of coreIdx) {
-      if (core && sc && (sc.startsWith(core) || core.startsWith(sc))) return idx;
+      if (!core || !sc || !(sc.startsWith(core) || core.startsWith(sc))) continue;
+      // "Villers-Amay Promo Lg 2" is another team of the club, not "Villers-Amay Promo Lg"
+      const rest = (core.length > sc.length ? core.slice(sc.length) : sc.slice(core.length)).trim();
+      if (/^(\d+|[a-h]|i{1,3}|iv)$/i.test(rest)) continue;
+      return idx;
     }
     return -1;
   };
@@ -1111,7 +1115,7 @@ const FULL_REFRESH_HOURS = 20;
 // Bump when the stored league format gains new fields (kick-off times, team ids, ...):
 // every league whose saved data has an older version is re-fetched once on the next run,
 // even if it is otherwise "quiet".
-const DATA_VERSION = 7;
+const DATA_VERSION = 8;
 
 // A cached line-up is fetched again when it can still change:
 //  - the page was empty when we looked (Clubee clubs fill it in hours or days later), or

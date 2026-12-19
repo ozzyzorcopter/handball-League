@@ -7,7 +7,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { createRequire } from "node:module";
-const { computeMuffins, parseStatsHtml, parseLineupHtml, parseLineupFull, parseStandingsHtml, parseGamesHtml, extractFlightGames, extractGameTimes, fixturesFromFlight } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
+const { computeMuffins, parseStatsHtml, parseLineupHtml, parseLineupFull, parseStandingsHtml, parseGamesHtml, extractFlightGames, extractGameTimes, fixturesFromFlight, makeTeamResolver } = createRequire(import.meta.url)("../.github/scripts/fetch-vhv.js");
 
 const standingsHtml = `<table><tbody>
 <tr><th>#</th><th>Club</th></tr>
@@ -246,4 +246,12 @@ test("cup: teams that are in the games but not in the standings are added, known
   assert.equal(ranking.length, 3);
   assert.deepEqual(addCupTeams(ranking, games), []);
   assert.ok(isCupName("Lotto Cup Women") && !isCupName("Supercup Men") && !isCupName("First Division Women"));
+});
+
+test("team resolver: a club's second team is not matched to its first team", () => {
+  const resolve = makeTeamResolver(["Villers-Amay Promo Lg", "Eynatten-Raeren Promo Lg 1", "Eynatten-Raeren Promo Lg 2", "Sprimont Promo Lg"]);
+  assert.equal(resolve("Villers-Amay Promo Lg 2 (Senior M)"), -1);
+  assert.equal(resolve("Villers-Amay Promo Lg (Senior M)"), 0);
+  assert.equal(resolve("Eynatten-Raeren Promo Lg 2"), 2);
+  assert.equal(resolve("Sprimont"), 3);
 });
