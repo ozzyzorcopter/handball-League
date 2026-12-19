@@ -1595,7 +1595,7 @@ async function main() {
     await fillTimelines(Object.values(fresh.federations || {}).flatMap(fed => Object.values(fed)), TIMELINE_MINUTES);
   } catch (e) { warn(`Could not write timelines: ${e.message}`); }
 
-  fs.writeFileSync(boxscoreCachePath, JSON.stringify(boxCache, null, 2));
+  fs.writeFileSync(boxscoreCachePath, JSON.stringify(boxCache)); // not pretty-printed: half the size (30 -> 14 MB)
   const totalCached = Object.keys(boxCache.games).length;
   log(`Boxscore cache: ${totalCached} game(s) total (was ${cachedGameCount} before this run)`);
 
