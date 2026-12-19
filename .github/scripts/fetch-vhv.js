@@ -524,7 +524,6 @@ function addCupTeams(ranking, flightGames) {
 function fixturesFromFlight(flightGames, ranking, ids, startCounter = 0) {
   const resolve = makeTeamResolver(ranking.map(r => r.name));
   const pick = makePairPicker(ranking);
-  const today = new Date().toISOString().slice(0, 10);
   const out = [];
   let counter = startCounter;
   for (const id of ids) {
@@ -538,9 +537,10 @@ function fixturesFromFlight(flightGames, ranking, ids, startCounter = 0) {
       continue;
     }
     [hi, ai] = pick(hi, ai);
+    // played = has a score; a past game without one is postponed or still waiting for its result
     const both = g.score1 != null && g.score2 != null;
-    const hasResult = !!(g.completed || (both && (+g.score1 > 0 || +g.score2 > 0)));
-    const played = hasResult || !!(g.date && g.date < today);
+    const hasResult = both && !!(g.completed || +g.score1 > 0 || +g.score2 > 0);
+    const played = hasResult;
     out.push({
       id: `f${counter++}`, gameId: String(id),
       homeIdx: hi, awayIdx: ai,
@@ -602,10 +602,8 @@ function parseGamesHtml(html, ranking, times) {
     const dateM = card.match(/<p[^>]*>\s*(\d{2})\.(\d{2})\.(\d{4})\s*<\/p>/) || stripText(card).match(/(\d{2})\.(\d{2})\.(\d{4})/);
     const date  = dateM ? `${dateM[3]}-${dateM[2]}-${dateM[1]}` : ((times && times.get(gameId) && times.get(gameId).date) || null);
 
-    // A game is played if: (a) score entered in h3, OR (b) game date is in the past
-    const today = new Date().toISOString().slice(0, 10); // "YYYY-MM-DD"
-    const pastDate = date && date < today;
-    const played    = !!(scoreM || pastDate);
+    // played = has a score; a past game without one is postponed or still waiting for its result
+    const played    = !!scoreM;
     const homeScore = scoreM ? parseInt(scoreM[1]) : null;
     const awayScore = scoreM ? parseInt(scoreM[2]) : null;
 
@@ -1148,12 +1146,14 @@ function refreshReason(prev, now = new Date()) {
   const today = brusselsDate(now);
   const yesterday = brusselsDate(new Date(now.getTime() - 86400e3));
   const inTwoDays = brusselsDate(new Date(now.getTime() + 2 * 86400e3));
+  const twoWeeksAgo = brusselsDate(new Date(now.getTime() - 14 * 86400e3));
   for (const f of prev.fixtures) {
     const d = f.date && f.date.slice(0, 10);
     if (!d) continue;
     if (d === today || d === yesterday) return "game today/yesterday";
     if (!f.played && d > today && d <= inTwoDays) return "game soon (time may change)";
-    if (!f.played && d < today) return "result pending";
+    // only recent ones: an old postponed game would otherwise refetch the league every run
+    if (!f.played && d < today && d >= twoWeeksAgo) return "result pending";
   }
   return null;
 }
@@ -1296,7 +1296,7 @@ async function main() {
       for (const f of fixtures) {
         const g = flightGames.get(String(f.gameId));
         if (!g) continue;
-        if (g.cancelled) f.cancelled = true;
+        if (g.cancelled) { f.cancelled = true; f.played = true; } // never played: keep it out of the simulator
         if (teams[f.homeIdx] && g.homeId != null && teams[f.homeIdx].clubeeId == null) teams[f.homeIdx].clubeeId = g.homeId;
         if (teams[f.awayIdx] && g.awayId != null && teams[f.awayIdx].clubeeId == null) teams[f.awayIdx].clubeeId = g.awayId;
         if (g.venue && teams[f.homeIdx]) {

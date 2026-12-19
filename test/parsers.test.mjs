@@ -255,3 +255,11 @@ test("team resolver: a club's second team is not matched to its first team", () 
   assert.equal(resolve("Eynatten-Raeren Promo Lg 2"), 2);
   assert.equal(resolve("Sprimont"), 3);
 });
+
+test("flight games: played only with a score (postponed and 'completed' without score stay pending)", () => {
+  const ranking = [{ name: "A", group: 0 }, { name: "B", group: 0 }];
+  const g = (id, x) => [id, { homeName: "A", awayName: "B", date: "2020-01-01", ...x }];
+  const flight = new Map([g("1", { score1: 25, score2: 20, completed: true }), g("2", { score1: null, score2: null }), g("3", { completed: true, score1: null, score2: null })]);
+  const out = fixturesFromFlight(flight, ranking, ["1", "2", "3"]);
+  assert.deepEqual(out.map(f => [f.played, f.homeScore]), [[true, 25], [false, null], [false, null]]);
+});
