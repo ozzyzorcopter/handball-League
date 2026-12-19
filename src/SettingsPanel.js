@@ -3,15 +3,14 @@ import { useLang } from "./i18n.js";
 const { useState } = React;
 // ── PAT SETTINGS ─────────────────────────────────────────────────────────────
 export function PATSettings() {
-  const [pat, setPat] = useState(() => localStorage.getItem(GITHUB_PAT_KEY) || "");
+  const [pat, setPat] = useState(() => { try { return localStorage.getItem(GITHUB_PAT_KEY) || ""; } catch { return ""; } });
   const [saved, setSaved] = useState(false);
 
   function save() {
-    if (pat.trim()) {
-      localStorage.setItem(GITHUB_PAT_KEY, pat.trim());
-    } else {
-      localStorage.removeItem(GITHUB_PAT_KEY);
-    }
+    try {
+      if (pat.trim()) localStorage.setItem(GITHUB_PAT_KEY, pat.trim());
+      else localStorage.removeItem(GITHUB_PAT_KEY);
+    } catch { return; } // storage blocked (private mode): nothing saved
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   }
@@ -30,7 +29,7 @@ export function PATSettings() {
         {saved ? "✓ Saved" : "Save PAT"}
       </button>
       {pat && (
-        <button className="btn-rm" onClick={() => { setPat(""); localStorage.removeItem(GITHUB_PAT_KEY); }}>✕</button>
+        <button className="btn-rm" onClick={() => { setPat(""); try { localStorage.removeItem(GITHUB_PAT_KEY); } catch {} }}>✕</button>
       )}
     </div>
   );

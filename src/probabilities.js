@@ -81,7 +81,7 @@ function buildModel(teams, fixtures) {
     const pr = teams[idx] && teams[idx].prior;
     const hasPrior = !!(pr && isFinite(pr.att) && isFinite(pr.def));
     const start = hasPrior ? { att: 1 + (pr.att - 1) * CARRY, def: 1 + (pr.def - 1) * CARRY } : { att: 1, def: 1 };
-    const k = pr ? K_PRIOR : K;
+    const k = hasPrior ? K_PRIOR : K;
     const w = n / (n + k);
     // Every game is judged against the average of its own venue (home goals against the home average,
     // away goals against the away average), so a team with many home games is not flattered.
